@@ -28,12 +28,13 @@ TIMEOUT = (5.0, 20.0)  # (connect, read) seconds
 
 
 class FetchError(Exception):
-    """Network problem or non-200 answer. ``status`` is set for HTTP errors."""
+    """Network problem or non-200 answer. ``status`` and ``body`` are set for HTTP errors."""
 
-    def __init__(self, reason: str, status: int | None = None) -> None:
+    def __init__(self, reason: str, status: int | None = None, body: str = '') -> None:
         super().__init__(reason)
         self.reason = reason
         self.status = status
+        self.body = body
 
 
 def unsecure_url(url: str) -> str:
@@ -56,7 +57,7 @@ def fetch(url: str, *, timeout: tuple[float, float] = TIMEOUT) -> requests.Respo
         raise FetchError(str(e)) from e
 
     if response.status_code != 200:
-        raise FetchError(f"{response.status_code} - {response.reason}", status=response.status_code)
+        raise FetchError(f"{response.status_code} - {response.reason}", status=response.status_code, body=response.text)
     return response
 
 
@@ -378,13 +379,31 @@ class SimBrief:
         try:
             text = fetch(self.xml_url).text
         except FetchError as e:
-            if e.status == 400:  # SimBrief answer for an unknown pilot ID
-                raise OfpRefused("Error: is your pilotID correct?", e.reason) from e
+            if e.status == 400:
+                raise self._answer_400(e) from e
             raise OfpError("Error trying to connect to SimBrief", e.reason) from e
         try:
             return ET.fromstring(text)
         except ET.ParseError as e:
             raise OfpError("Error parsing XML", e) from e
+
+    @staticmethod
+    def _answer_400(error: FetchError) -> OfpError:
+        """SimBrief answers 400 + a small xml for every refusal, only its text tells them apart:
+        'Error: Unknown UserID' (wrong ID) or 'Error: No flight plan on file for the specified user'
+        (nothing to fetch yet: the normal state before the user creates the OFP).
+        Anything else is treated as temporary: never lock the user out on a text we do not know."""
+        try:
+            status = ET.fromstring(error.body).findtext('fetch/status') or ''
+        except ET.ParseError:
+            status = error.body.strip()[:100]
+        detail = f"{error.reason} - {status}" if status else error.reason
+        text = status.lower()
+        if 'unknown userid' in text:
+            return OfpRefused("Error: is your pilotID correct?", detail)
+        if 'no flight plan' in text:
+            return OfpError("No OFP on SimBrief yet: create one", detail)
+        return OfpError("SimBrief refused the request", detail)
 
     @staticmethod
     def _airports(ofp: ET.Element) -> tuple[str, str]:
