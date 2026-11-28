@@ -1,4 +1,7 @@
 # SimBrief2Zibo for X-Plane 12
+
+![Simbrief2Zibo widgets](docs/images/widgets.jpg)
+
 Fetch latest user OFP Data from SimBrief and creates the file ZIBO B737-800 modified and LevelUp B737NG Series require for the UPLINK and CO ROUTE features.
 
 ## Features
@@ -54,11 +57,13 @@ I implemented LIDO and the layouts for airlines which have B738 in service today
 - THY
 - UAL 2018
 
-AAL and QFA apparently have no descent wind info in their OFP.
+**AAL** has no descent winds section at all in its OFP (checked on a real OFP: the only winds in it are the per-waypoint ones of the navigation log), so the UPLINK descent winds are left blank. QFA apparently has none either.
 
 ### D-ATIS Widget
 This plugin has a Digital ATIS widget.
 It displays latest D-ATIS for departure and destination in airports equipped with it.
+
+The D-ATIS comes from [atis.guru](https://atis.guru), which only keeps what a user has requested there, so the widget shows when it was collected and how old it is. A month-old text is not a current ATIS.
 
 ## Requirements
 - MacOS 10.14, Windows 7 and Linux kernel 4.0 and above
@@ -75,9 +80,13 @@ It displays latest D-ATIS for departure and destination in airports equipped wit
 If you wish to keep using previous versions (you really shouldn't), use previous versions**
 
 ## Installation
-Just copy or move the file _PI_SimBrief2Zibo.py_ to the folder:
+Copy or move the whole folder _PI_SimBrief2Zibo_ to:
 
     X-Plane/Resources/plugins/PythonPlugins/
+
+> [!IMPORTANT]
+> Since version 2.4 the plugin is a folder (_PI_SimBrief2Zibo.py_, a _scripts_ package and _version.txt_), not a single file.
+> **Delete the old _PI_SimBrief2Zibo.py_ from _PythonPlugins_** before installing it, or two copies of the plugin will be loaded.
 
 > [!NOTE]
 > XPPython3 will create the _PythonPlugins_ folder the first time XP12 runs with the plugin installed.
