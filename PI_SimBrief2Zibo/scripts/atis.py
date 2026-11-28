@@ -1,16 +1,22 @@
 """D-ATIS from a public web service (HTML scraping)."""
 
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from enum import StrEnum
 from html import unescape
 
 from . import log
 from .simbrief import FetchError, fetch
 
+# A D-ATIS older than this is flagged in the widget: a month old text is not a current ATIS
+WARN_AFTER = timedelta(hours=6)
+
 
 class DatisService(StrEnum):
     GURU = 'atis.guru'
+    # As of 2026-11-28 atis.rudicloud.com and atis.report are offline, probably for good.
+    # Their code (url and parsing) is kept just in case: the parsing was never checked
+    # against real pages, only atis.guru has samples (see tests/data/atis).
     RUDICLOUD = 'atis.rudicloud.com'
     REPORT = 'atis.report'
 
@@ -74,18 +80,24 @@ def parse_stamp(service: DatisService, html: str, section: str) -> str | None:
     return html[html.find('>', subtitle) + 1:html.find('<', subtitle)].strip() or None
 
 
-def describe_age(stamp: str, now: datetime | None = None) -> str:
-    """'2026-11-28 09:09 UTC' -> '40 min ago' / '3 h ago' / '12 days ago'; '' if stamp is not understood"""
+def describe_stamp(stamp: str, now: datetime | None = None) -> str:
+    """The collection time and how old it is, for the info line. '' if stamp is not understood.
+
+    '2026-11-28 09:09 UTC' -> '0909Z (15 min old)'  or '0909Z (3 h old)'
+    older than WARN_AFTER  -> '20 Oct 0802Z (*** MORE THAN 6 HOURS OLD ***)'
+    (the date is shown only when it is not today, to keep the line short)
+    """
     try:
         then = datetime.strptime(stamp, '%Y-%m-%d %H:%M UTC').replace(tzinfo=UTC)
     except ValueError:
         return ''
-    minutes = max(0, int(((now or datetime.now(UTC)) - then).total_seconds() // 60))
-    if minutes < 90:
-        return f"{minutes} min ago"
-    if minutes < 48 * 60:
-        return f"{minutes // 60} h ago"
-    return f"{minutes // 1440} days ago"
+    now = now or datetime.now(UTC)
+    age = max(timedelta(0), now - then)
+    when = f"{then:%H%M}Z" if then.date() == now.date() else f"{then:%d %b %H%M}Z"
+    if age > WARN_AFTER:
+        return f"{when} (*** MORE THAN {WARN_AFTER // timedelta(hours=1)} HOURS OLD ***)"
+    minutes = int(age.total_seconds() // 60)
+    return f"{when} ({minutes} min old)" if minutes < 90 else f"{when} ({minutes // 60} h old)"
 
 
 def fetch_atis(service: DatisService, icao: str, section: str) -> AtisResult:

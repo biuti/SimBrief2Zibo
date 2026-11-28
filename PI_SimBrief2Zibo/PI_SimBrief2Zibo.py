@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 from .scripts import __version__, create_command, log, xp
-from .scripts.atis import AtisResult, DatisService, describe_age, fetch_atis
+from .scripts.atis import AtisResult, DatisService, describe_stamp, fetch_atis
 from .scripts.dref import Dref
 from .scripts.simbrief import FlightInfo, OfpResult, SimBrief
 from .scripts.widget import AtisWindow, DetailsWindow, wrap_lines
@@ -44,6 +44,8 @@ AIRCRAFTS = (
 # Flight loop interval: positive numbers are seconds, 0 disabled, negative numbers are cycles
 DEFAULT_SCHEDULE = 15
 QUERY_SCHEDULE = 3  # while a SimBrief request is running
+
+# atis.guru is the only D-ATIS service online (the others are kept in scripts/atis.py, see the comment there)
 DATIS: DatisService | None = DatisService.GURU  # None: no D-ATIS widget
 
 DETAILS_POS = (100, 400)
@@ -318,6 +320,10 @@ class PythonInterface:
         self.datis_task = self.executor.submit(fetch_atis, DATIS, icao, section)
 
     def show_datis_result(self, result: AtisResult) -> None:
+        log.debug(
+            "D-ATIS %s %s: %s, collected %s", result.icao, result.section,
+            "no text" if result.text is None else f"{len(result.text)} chars", result.stamp
+        )
         if result.error:
             self.datis_message = "Error retrieving D-ATIS"
             log.error("D-ATIS error for %s: %s", result.icao, result.error)
@@ -325,12 +331,9 @@ class PythonInterface:
             # no D-ATIS available for the station
             self.datis_message = f"D-ATIS not available for {result.icao}"
         else:
-            if result.stamp:
-                # the service keeps the last D-ATIS a user asked for: say how old it is
-                age = describe_age(result.stamp)
-                self.datis_message = f"{result.icao} D-ATIS, {result.stamp}{f' ({age})' if age else ''}:"
-            else:
-                self.datis_message = f"{datetime.now(UTC):%H%M}Z - {result.icao} D-ATIS:"
+            # the service keeps the last D-ATIS a user asked for: the info line must say how old it is
+            status = describe_stamp(result.stamp) if result.stamp else ''
+            self.datis_message = f"{result.icao} D-ATIS {status or f'{datetime.now(UTC):%H%M}Z'}:"
             self.datis_content = wrap_lines(result.text, self.datis.content_width)
 
     # ---- flight loop ----------------------------------------------------------------
