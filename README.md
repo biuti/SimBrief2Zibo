@@ -49,6 +49,7 @@ During the flight the plugin goes in a standby mode to not interfere with the fl
 
 ### Recognized OFP Layouts
 I implemented LIDO and the layouts for airlines which have B738 in service today or recently:
+- AAL
 - ACA
 - DAL
 - KLM
@@ -57,7 +58,8 @@ I implemented LIDO and the layouts for airlines which have B738 in service today
 - THY
 - UAL 2018
 
-**AAL** has no descent winds section at all in its OFP (checked on a real OFP: the only winds in it are the per-waypoint ones of the navigation log), so the UPLINK descent winds are left blank. QFA apparently has none either.
+> [!NOTE]
+> **AAL** has no descent winds section at all in its OFP (checked on a real OFP: the only winds in it are the per-waypoint ones of the navigation log), so the UPLINK descent winds are left blank. QFA apparently has none either.
 
 ### D-ATIS Widget
 This plugin has a Digital ATIS widget.
@@ -67,17 +69,17 @@ The D-ATIS comes from [atis.guru](https://atis.guru), which only keeps what a us
 
 ## Requirements
 - MacOS 10.14, Windows 7 and Linux kernel 4.0 and above
-(tested using macOS 12.7.6)
+(tested using macOS 14.8.9)
 - X-Plane **12.4 and above** (not tested with previous versions, may work) 
-- pbuckner's [XPPython3 plugin **4.6.0 or above**](https://xppython3.readthedocs.io/en/latest/index.html) (tested using version 4.6.1)
+- pbuckner's [XPPython3 plugin **4.8.0 or above**](https://xppython3.readthedocs.io/en/latest/index.html) (tested using version 4.8.0)
 - [Zibo B737-800 Modified](https://forums.x-plane.org/index.php?/forums/forum/384-zibo-b738-800-modified/) for X-Plane 12 **ver. 4.04** and above (**may be compatible with some previous versions**) or [LevelUp B737NG Series](https://forum.thresholdx.net/files/file/3865-levelup-737ng-series/) for X-Plane 12 **ver. U1 and U2**
 
 > [!NOTE]
-> **(*) Latest XPPython3 [plugin version (4.3.0 and above)](https://xppython3.readthedocs.io/en/latest/index.html) will contain all python needed libraries, so it won't be necessary to install Python on the machine anymore. Read carefully XPPython3 plugin documentation**
+> **(*) [XPPython3](https://xppython3.readthedocs.io/en/latest/index.html) now contains all python needed libraries, so it won't be necessary to install Python on the machine anymore. Read carefully XPPython3 plugin documentation**
 
 > [!IMPORTANT]
-> **Starting from version 2.0, SimBrief2Zibo requires XPPython3 version 4.6.0 or above!\
-If you wish to keep using previous versions (you really shouldn't), use previous versions**
+> **Starting from version 2.4, SimBrief2Zibo requires XPPython3 version 4.8.0 or above!\
+If you wish to keep using previous versions (you really shouldn't), use previous versions of the plugin**
 
 ## Installation
 Copy or move the whole folder _PI_SimBrief2Zibo_ to:
@@ -87,6 +89,26 @@ Copy or move the whole folder _PI_SimBrief2Zibo_ to:
 > [!IMPORTANT]
 > Since version 2.4 the plugin is a folder (_PI_SimBrief2Zibo.py_, a _scripts_ package and _version.txt_), not a single file.
 > **Delete the old _PI_SimBrief2Zibo.py_ from _PythonPlugins_** before installing it, or two copies of the plugin will be loaded.
+
+### Automatic updates with the SkunkCrafts Updater
+
+SimBrief2Zibo can be kept up to date with the free [SkunkCrafts Updater](https://updater.skunkcrafts.com) instead of copying the folder by hand.
+
+**What you need**
+
+- **The updater**, in one of its two forms. Use one, not both:
+  - the **standalone client ver. 4.2+**  (recommended): it runs outside X-Plane;
+  - the **in-game plugin**: version 2.5 or newer, installed in `X-Plane/Resources/plugins/SkunkCraftsUpdater` (not tested, should work);
+- **SimBrief2Zibo installed once, by hand**, as described above. The updater recognises it through the `skunkcrafts_updater.cfg` file in the `PI_SimBrief2Zibo` folder, so do not rename, move or delete it.
+
+**Updating**
+
+1. Close X-Plane.
+2. Open the SkunkCrafts Updater and select your X-Plane folder (standalone client).
+3. Update SimBrief2Zibo when it is offered. Both Release and Beta channels are selectable in the updater interface.
+4. Start X-Plane.
+
+If something looks wrong after an update, delete the `PI_SimBrief2Zibo` folder, install the latest release again by hand, and let the updater take over from there.
 
 > [!NOTE]
 > XPPython3 will create the _PythonPlugins_ folder the first time XP12 runs with the plugin installed.
