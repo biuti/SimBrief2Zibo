@@ -1,0 +1,19 @@
+[project]
+name = "simbrief2zibo"
+version = "0.0.0"  # not published: the plugin version lives in PI_SimBrief2Zibo/version.txt
+description = "SimBrief2Zibo X-Plane plugin (XPPython3): development and tests"
+requires-python = "==3.12.*"  # XPPython3 4.8.0 runs 3.12.1 on Mac, 3.12.2 on Windows
+dependencies = [
+    "requests",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]  # repo root: PI_SimBrief2Zibo/ is imported as a (namespace) package
+addopts = "-ra"
+filterwarnings = ["error::DeprecationWarning"]  # 3.12 deprecations (utcnow, Element truth value ...) must stay fixed
