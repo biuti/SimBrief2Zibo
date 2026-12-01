@@ -1,9 +1,7 @@
 # Application generated files
 *.json
-*.xml
 *.fms
 *.fmx
-*test*
 *org*
 *old*
 
