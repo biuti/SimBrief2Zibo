@@ -65,6 +65,10 @@ coverage.xml
 .pytest_cache/
 cover/
 
+# testing files
+test_*.py
+test/
+
 # Translations
 *.mo
 *.pot

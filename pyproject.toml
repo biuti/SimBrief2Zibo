@@ -17,3 +17,18 @@ testpaths = ["tests"]
 pythonpath = ["."]  # repo root: PI_SimBrief2Zibo/ is imported as a (namespace) package
 addopts = "-ra"
 filterwarnings = ["error::DeprecationWarning"]  # 3.12 deprecations (utcnow, Element truth value ...) must stay fixed
+
+[tool.pylint.main]
+source-roots = [".", "tests"]
+
+[tool.pylint.format]
+max-line-length = 130
+
+[tool.pylint."messages control"]
+disable = [
+    "missing-module-docstring",
+    "missing-class-docstring",
+    "missing-function-docstring",
+    "logging-fstring-interpolation",
+    "redefined-outer-name",   # pytest fixtures
+]
