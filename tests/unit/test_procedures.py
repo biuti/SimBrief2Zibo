@@ -33,8 +33,8 @@ def test_extract_dep_arr(route, dep_rwy, arr_rwy, departure, arrival):
     assert extract_dep_arr('ENAL', 'ENGM', route, dep_rwy, arr_rwy) == (departure, arrival)
 
 
-@pytest.mark.xfail(strict=True, reason="known quirk, inherited from v2.3: 'DCT' after a SID is taken for its transition. "
-                                       "Remove the marker when it is fixed.")
+@pytest.mark.xfail(strict=True, reason="hypothetical: needs a route typed with DCT in the SimBrief planner "
+                                       "(api_params/route echoes it); not seen in any saved OFP yet")
 def test_dct_is_not_a_transition():
     departure, arrival = extract_dep_arr('ENAL', 'ENGM', 'SID1A DCT ABC DCT DEF DCT STAR2B', None, None)
     assert departure == ['SID SID1A']
