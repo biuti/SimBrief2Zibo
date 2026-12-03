@@ -60,8 +60,40 @@ def test_sid_and_star_are_in_the_fms_file(name, web, ofp_text, plans, avitab):
     run(plans, avitab)
     lines = (plans / 'ENALENGM.fms').read_text(encoding='utf-8').splitlines()
     arrival = expected.ARRIVAL_LIDO if name == 'lido' else expected.ARRIVAL
-    assert lines[lines.index('ADEP ENAL') + 1:][:3] == expected.DEPARTURE
-    assert lines[lines.index('ADES ENGM') + 1:][:3] == arrival
+    assert lines[lines.index('ADEP ENAL') + 1:][:len(expected.DEPARTURE)] == expected.DEPARTURE
+    assert lines[lines.index('ADES ENGM') + 1:][:len(arrival)] == arrival
+    assert 'SIDTRANS' not in ''.join(lines) and 'STARTRANS' not in ''.join(lines)  # SimBrief reports none
+
+
+def test_the_procedures_come_from_the_ofp_not_from_the_route(web, plans, avitab):
+    """LIMC -> LIEA, reported by a user: the route starts with the name of the SID transition (ROB6Q)"""
+    root = ET.fromstring(web.ofp)
+    for path, value in {
+        'origin/icao_code': 'LIMC', 'destination/icao_code': 'LIEA', 'origin/plan_rwy': '35R', 'destination/plan_rwy': '02',
+        'general/sid_ident': 'SRN6L', 'general/sid_trans': 'ROB6Q', 'general/star_ident': 'MINK1Y', 'general/star_trans': '',
+        'api_params/route': 'ROB6Q ROBAS TINKU ROMPO L5 MINKA MINK1Y', 'fms_downloads/xpe/link': 'LIMCLIEA_XPE_1796199633.fms',
+    }.items():
+        root.find(path).text = value
+    web.ofp = ET.tostring(root, encoding='unicode')
+
+    result = run(plans, avitab)
+
+    assert result.error is None and result.flight.co_route == 'LIMCLIEA'
+    lines = (plans / 'LIMCLIEA.fms').read_text(encoding='utf-8').splitlines()
+    assert lines[lines.index('ADEP LIMC') + 1:][:3] == ['DEPRWY RW35R', 'SID SRN6L', 'SIDTRANS ROB6Q']
+    assert lines[lines.index('ADES LIEA') + 1] == 'DESRWY RW02' and lines[lines.index('ADES LIEA') + 2] == 'STAR MINK1Y'
+    assert lines[lines.index('ADES LIEA') + 3] == 'NUMENR 3'  # no STARTRANS: SimBrief has none
+
+
+def test_a_route_typed_with_dct_changes_nothing(web, plans, avitab):
+    """Reported by a user: SimBrief keeps the DCT the pilot typed in api_params/route"""
+    root = ET.fromstring(web.ofp)
+    root.find('api_params/route').text = 'GIGI1F GIGIR DCT KEMIV DCT BELGU BELG3L'
+    web.ofp = ET.tostring(root, encoding='unicode')
+    run(plans, avitab)
+    lines = (plans / 'ENALENGM.fms').read_text(encoding='utf-8').splitlines()
+    assert lines[lines.index('ADEP ENAL') + 1:][:2] == expected.DEPARTURE
+    assert lines[lines.index('ADES ENGM') + 1:][:2] == expected.ARRIVAL_LIDO
 
 
 def test_the_uplink_is_valid_xml_with_what_the_aircraft_reads(web, plans, avitab):

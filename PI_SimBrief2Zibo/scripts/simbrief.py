@@ -158,45 +158,33 @@ def extract_descent_winds(source: str | None, layout: str) -> list[Wind]:
 
 # ---- SID / STAR -----------------------------------------------------------------
 
-def extract_dep_arr(
-    dep_icao: str, arr_icao: str, route: str, dep_rwy: str | None, arr_rwy: str | None
-) -> tuple[list[str], list[str]]:
-    """Return the (departure, arrival) lines to insert in the fms file."""
-    rte = route.split()
+def extract_dep_arr(ofp: ET.Element) -> tuple[list[str], list[str]]:
+    """The (departure, arrival) lines to insert in the fms file: runways, SID and STAR with their transitions.
+
+    They come from what SimBrief says it used (general/sid_ident, sid_trans, star_ident, star_trans),
+    not from the route text: the route is what the user typed (it may hold DCT, or the name of the
+    transition instead of the SID), and its procedures can only be guessed.
+    """
+    def text(path: str) -> str:
+        return (ofp.findtext(path) or '').strip()
+
     dep: list[str] = []
     arr: list[str] = []
-    if not rte:
-        return dep, arr
 
-    log.debug(f"rte: {rte}")
-    # Departure
-    if dep_rwy:
-        dep.append(f"DEPRWY RW{dep_rwy}")
-    if rte[0].startswith(dep_icao):
-        rte.pop(0)
-    if len(rte) > 1:
-        if '.' in rte[0]:  # SID.TRANS
-            sid, trans = rte[0].split('.', 1)
-            dep += [f"SID {sid}", f"SIDTRANS {trans}"]
-        elif sum(c.isdigit() for c in rte[0]) == 1:  # SID
-            dep.append(f"SID {rte[0]}")
-            if not any(c.isdigit() for c in rte[1]):
-                dep.append(f"SIDTRANS {rte[1]}")
-
-    # Arrival
-    if arr_rwy:
-        arr.append(f"DESRWY RW{arr_rwy}")
-    des = rte.pop() if rte and rte[-1].startswith(arr_icao) else None
-    if len(rte) > 3 and rte[0] != rte[-1]:
-        if '.' in rte[-1]:  # STAR.TRANS
-            star, trans = rte[-1].split('.', 1)
-            arr += [f"STAR {star}", f"STARTRANS {trans}"]
-        elif sum(c.isdigit() for c in rte[-1]) == 1 or (arr_rwy and rte[-1].endswith(arr_rwy)):  # STAR
-            arr.append(f"STAR {rte[-1]}")
-            if not any(c.isdigit() for c in rte[-2]):
-                arr.append(f"STARTRANS {rte[-2]}")
-    if des and '/' in des:
-        arr.append(f"APP {des.split('/', 1)[1]}")
+    # departure runway and SID
+    if runway := text('origin/plan_rwy'):
+        dep.append(f"DEPRWY RW{runway}")
+    if sid := text('general/sid_ident'):
+        dep.append(f"SID {sid}")
+        if transition := text('general/sid_trans'):
+            dep.append(f"SIDTRANS {transition}")
+    # arrival runway and STAR
+    if runway := text('destination/plan_rwy'):
+        arr.append(f"DESRWY RW{runway}")
+    if star := text('general/star_ident'):
+        arr.append(f"STAR {star}")
+        if transition := text('general/star_trans'):
+            arr.append(f"STARTRANS {transition}")
 
     log.debug(f"dep: {dep} | arr: {arr}")
     return dep, arr
@@ -440,11 +428,7 @@ class SimBrief:
         self._download(directory + link, file, "Error downloading fms file from SimBrief")
 
         route = ofp.findtext('api_params/route') or ''
-        dep, arr = extract_dep_arr(
-            origin, destination, route,
-            dep_rwy=ofp.findtext('origin/plan_rwy'),
-            arr_rwy=ofp.findtext('destination/plan_rwy'),
-        )
+        dep, arr = extract_dep_arr(ofp)
         if dep or arr:
             insert_dep_arr(file, dep, arr)
         return file.stem

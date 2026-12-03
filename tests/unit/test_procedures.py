@@ -1,61 +1,67 @@
-"""SID / STAR extraction from the SimBrief route, and their insertion in the fms file"""
+"""SID / STAR for the fms file: taken from the OFP, then inserted in the file"""
 
-import random
+import xml.etree.ElementTree as ET
 
 import pytest
 
 import expected
 from PI_SimBrief2Zibo.scripts.simbrief import extract_dep_arr, insert_dep_arr
 
-ROUTE = 'GIGI1F GIGIR KEMIV BELGU BELG3M'
 
-CASES = [
-    # id, route, dep runway, arr runway, departure, arrival
-    ('saved ofp route', ROUTE, '24', '19R', expected.DEPARTURE, expected.ARRIVAL),
-    ('lido ofp route', 'GIGI1F GIGIR KEMIV BELGU BELG3L', '24', '01L', expected.DEPARTURE, expected.ARRIVAL_LIDO),
-    ('no runways in the ofp', ROUTE, None, None, ['SID GIGI1F', 'SIDTRANS GIGIR'], ['STAR BELG3M', 'STARTRANS BELGU']),
-    ('empty runways', ROUTE, '', '', ['SID GIGI1F', 'SIDTRANS GIGIR'], ['STAR BELG3M', 'STARTRANS BELGU']),
-    ('klm DEFRTE: icao with runway, approach', 'ENAL/24 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3M ENGM/19R', '24', '19R',
-     ['DEPRWY RW24', 'SID GIGIR1F', 'SIDTRANS GIGIR'], ['DESRWY RW19R', 'STAR BELGU3M', 'STARTRANS BELGU', 'APP 19R']),
-    ('dotted SID.TRANS and STAR.TRANS', 'ENAL SID1A.TRN DCT ABC DCT DEF DCT STAR1B.TRN ENGM', None, None,
-     ['SID SID1A', 'SIDTRANS TRN'], ['STAR STAR1B', 'STARTRANS TRN']),
-    ('star recognised by the runway suffix', 'ENAL KOKOS DCT A DCT B KOKOS36L ENGM', '24', '36L',
-     ['DEPRWY RW24'], ['DESRWY RW36L', 'STAR KOKOS36L', 'STARTRANS B']),
-    ('direct route, no procedures', 'ABC DCT DEF', '24', '19R', ['DEPRWY RW24'], ['DESRWY RW19R']),
-    ('only the airports', 'ENAL ENGM', '24', '19R', ['DEPRWY RW24'], ['DESRWY RW19R']),
-    ('empty route', '', '24', '19R', [], []),
-    ('route with extra blanks', '  GIGI1F   GIGIR KEMIV  BELGU BELG3M ', '24', '19R', expected.DEPARTURE, expected.ARRIVAL),
-]
+def ofp(dep_rwy='', arr_rwy='', sid='', sid_trans='', star='', star_trans='', route='') -> ET.Element:
+    return ET.fromstring(
+        f"<OFP><origin><plan_rwy>{dep_rwy}</plan_rwy></origin><destination><plan_rwy>{arr_rwy}</plan_rwy></destination>"
+        f"<general><sid_ident>{sid}</sid_ident><sid_trans>{sid_trans}</sid_trans>"
+        f"<star_ident>{star}</star_ident><star_trans>{star_trans}</star_trans></general>"
+        f"<api_params><route>{route}</route></api_params></OFP>")
 
 
-@pytest.mark.parametrize('route, dep_rwy, arr_rwy, departure, arrival', [c[1:] for c in CASES], ids=[c[0] for c in CASES])
-def test_extract_dep_arr(route, dep_rwy, arr_rwy, departure, arrival):
-    assert extract_dep_arr('ENAL', 'ENGM', route, dep_rwy, arr_rwy) == (departure, arrival)
+@pytest.mark.parametrize('name', expected.LAYOUTS)
+def test_saved_ofps(name, ofp_root):
+    arrival = expected.ARRIVAL_LIDO if name == 'lido' else expected.ARRIVAL
+    assert extract_dep_arr(ofp_root(name)) == (expected.DEPARTURE, arrival)
 
 
-@pytest.mark.xfail(strict=True, reason="hypothetical: needs a route typed with DCT in the SimBrief planner "
-                                       "(api_params/route echoes it); not seen in any saved OFP yet")
-def test_dct_is_not_a_transition():
-    departure, arrival = extract_dep_arr('ENAL', 'ENGM', 'SID1A DCT ABC DCT DEF DCT STAR2B', None, None)
-    assert departure == ['SID SID1A']
-    assert arrival == ['STAR STAR2B']
+@pytest.mark.parametrize('name', expected.LAYOUTS)
+def test_simbrief_says_these_flights_have_no_transitions(name, ofp_root):
+    root = ofp_root(name)
+    assert root.findtext('general/sid_trans') == '' and root.findtext('general/star_trans') == ''
+    assert not any('TRANS' in line for line in sum(extract_dep_arr(root), []))
+
+
+def test_the_route_starts_with_the_transition_not_the_sid():
+    """LIMC -> LIEA: the route begins with ROB6Q, the SID transition. The SID is SRN6L (reported by a user)"""
+    root = ofp('35R', '02', sid='SRN6L', sid_trans='ROB6Q', star='MINK1Y', route='ROB6Q ROBAS TINKU ROMPO L5 MINKA MINK1Y')
+    assert extract_dep_arr(root) == (['DEPRWY RW35R', 'SID SRN6L', 'SIDTRANS ROB6Q'], ['DESRWY RW02', 'STAR MINK1Y'])
 
 
 @pytest.mark.parametrize('route', [
-    'A.B.C D.E.F', 'A/B/C D/E/F', 'ENGM/', 'ENAL/', '././.', 'ENAL', 'ENGM', 'X', 'ENAL.A ENGM.B',
+    'GIGI1F GIGIR KEMIV BELGU BELG3M',
+    'GIGI1F GIGIR DCT KEMIV DCT BELGU BELG3M',  # typed with DCT: SimBrief keeps it in api_params/route
+    '', 'DCT', 'A.B.C D/E/F ..', 'ENAL/24 GIGI1F ENGM/19R',
 ])
-def test_odd_routes_never_raise(route):
-    departure, arrival = extract_dep_arr('ENAL', 'ENGM', route, None, '19R')
-    assert isinstance(departure, list) and isinstance(arrival, list)
+def test_the_route_text_does_not_matter(route, ofp_root):
+    root = ofp_root('lido')
+    root.find('api_params/route').text = route
+    assert extract_dep_arr(root) == (expected.DEPARTURE, expected.ARRIVAL_LIDO)
 
 
-def test_random_routes_never_raise():
-    tokens = ['DCT', 'UN872', 'ABC', 'XYZ12', 'ROM1A', 'M10', 'N0450F360', 'SID.TRANS', 'A.B.C', 'ENGM/19R', 'ENGM/', 'ENAL/24',
-              'ENAL', 'ENGM', '36L', 'AB1', 'AB', '/', '.']
-    rng = random.Random(2026)
-    for _ in range(5000):
-        route = ' '.join(rng.choice(tokens) for _ in range(rng.randint(0, 9)))
-        extract_dep_arr('ENAL', 'ENGM', route, rng.choice(['24', None, '']), rng.choice(['19R', None, '']))
+@pytest.mark.parametrize('fields, departure, arrival', [
+    (dict(dep_rwy='24', arr_rwy='19R', sid='A1B', sid_trans='X', star='C2D', star_trans='Y'),
+     ['DEPRWY RW24', 'SID A1B', 'SIDTRANS X'], ['DESRWY RW19R', 'STAR C2D', 'STARTRANS Y']),
+    (dict(dep_rwy='24', arr_rwy='19R'), ['DEPRWY RW24'], ['DESRWY RW19R']),  # no SID, no STAR
+    (dict(sid='A1B', star='C2D'), ['SID A1B'], ['STAR C2D']),  # no runways
+    (dict(), [], []),
+    (dict(sid_trans='X', star_trans='Y'), [], []),  # a transition means nothing without its procedure
+    (dict(dep_rwy=' 24 ', sid=' A1B ', sid_trans=' X '), ['DEPRWY RW24', 'SID A1B', 'SIDTRANS X'], []),  # stripped
+])
+def test_what_is_in_the_ofp_is_what_goes_in_the_file(fields, departure, arrival):
+    assert extract_dep_arr(ofp(**fields)) == (departure, arrival)
+
+
+@pytest.mark.parametrize('xml', ['<OFP/>', '<OFP><general/></OFP>', '<OFP><origin/><destination/><general><sid_ident/></general></OFP>'])
+def test_an_ofp_without_those_fields_gives_nothing_and_does_not_raise(xml):
+    assert extract_dep_arr(ET.fromstring(xml)) == ([], [])
 
 
 # ---- fms file ---------------------------------------------------------------------------------------------
