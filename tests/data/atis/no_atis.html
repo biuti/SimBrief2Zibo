@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-N7WYXBE6DV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-N7WYXBE6DV');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <base href="/">
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="DigitalAtisCollector.Web.styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!--Blazor:{"type":"server","prerenderId":"bd61b655421a4e0db04e467dbb6a4b73","key":{"locationHash":"5ACC588A828552DE06ADC1412E29BEBD6046569940475C11BDB1D51145298823:6","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9B11tmGc8tsoSREB1NpHDOQu\u002BvO2Tyhm39GywWVAkE0fZ56f5tDyBrUxnwocVEXMqTNC\u002BXbLxxWB0BxmHbRz1lyGubjhmOxrotJs6JxF9Q5JDJFdDuFmnCkcNdLPjxT2k0Z7y6DEYG3hsh89Ro/ZQTJx63so3i/QWs5NCQO1vFkpZCYR3XRbCuw6D0OY1AumWB8YOH\u002BrdBO2mjqHRic5wQ7aNzGIK30h7JGKFiUyBWWUTdgcIvV7qoBDraMer20GAiumlV0RGhJtWOCcVDJ74Mso\u002B2lXzo6\u002BIbjOTEPiIWDGn\u002BVq27qzLj/bQY/aV8N9\u002BVGbDzcyG7DTkLJCmr5OAn1A2QTMu4Igc71gFCkwe8EyN27ayQvI8gf1aibUDox69lVNDr\u002B44AzQXV8irlEXLO/KeAPjEVF\u002BAYEcdh97TYRnisla76kfCiITM9sTBnpl9xGdQonz8vSUwZk\u002BQmyaiNEK9uUC8RgxnOvRCp0JGJ3/91YXcBgfkfbg4TOt7H9Jqc4PlBtzrsb7NPHG1lCZGv\u002Bx4xcqIvtLDtOgN/IfAlQZAfjeuS1O0RWuQ7DADqPAM33/ju1ihQPWSCKfHvZvo/XKZPYkbgAfeJNInZyymKP42LY9OLtwfS11SPKjWvpUCM="}--><link rel="stylesheet" href="_content/Radzen.Blazor/css/material-base.css?v=7.0.7.0" /><!--Blazor:{"prerenderId":"bd61b655421a4e0db04e467dbb6a4b73"}-->
+    <!--bl:31--><title>LFBB - Live digital ATIS</title><!--/bl:31--></head>
+
+<body onload="startTime()"><div class="page" b-wj8zppn37y><div class="sidebar" b-wj8zppn37y><div class="top-row ps-3 navbar navbar-dark" b-k4l5ieqz0c><div class="container-fluid" b-k4l5ieqz0c><a class="navbar-brand" href b-k4l5ieqz0c>ATIS.guru</a></div></div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" b-k4l5ieqz0c>
+
+<div class="nav-scrollable" onclick="document.querySelector(&#x27;.navbar-toggler&#x27;).click()" b-k4l5ieqz0c><nav class="nav flex-column" b-k4l5ieqz0c><div class="nav-item px-3" b-k4l5ieqz0c><a href="" class="nav-link"><span class="bi bi-house-door-fill" aria-hidden="true" b-k4l5ieqz0c></span> Home
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/EKCH" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> EKCH
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ESSA" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ESSA
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ENGM" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ENGM
+            </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/KGSO" class="nav-link"><span class="bi bi-shuffle" aria-hidden="true" b-k4l5ieqz0c></span> Random
+                </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="stats" class="nav-link"><span class="bi bi-file-earmark-bar-graph-fill" aria-hidden="true" b-k4l5ieqz0c></span> Stats
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="https://www.paypal.com/donate/?business=VJYWFH5RAXYBG&amp;no_recurring=0&amp;item_name=Help&#x2B;cover&#x2B;server&#x2B;costs&amp;currency_code=EUR" class="nav-link"><span class="bi bi-cash-coin" aria-hidden="true" b-k4l5ieqz0c></span> Donate
+            </a></div></nav></div></div>
+
+    <main b-wj8zppn37y><div class="top-row px-4" id="clock" b-wj8zppn37y>
+            00:00:00 UTC
+        </div>
+
+        <article class="content px-4" b-wj8zppn37y><!--bl:15--><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for LFBB</h1>
+<h6>
+    Live digital ATIS for LFBB</h6><p><em>No ATIS available...</em></p><!--/bl:15--></article></main></div>
+
+<div id="blazor-error-ui" b-wj8zppn37y>
+    An unhandled error has occurred.
+    <a href class="reload" b-wj8zppn37y>Reload</a>
+    <a class="dismiss" b-wj8zppn37y>🗙</a></div>
+
+<script b-wj8zppn37y>
+    function startTime() {
+      const today = new Date();
+      let h = today.getUTCHours();
+      let m = today.getUTCMinutes();
+      let s = today.getUTCSeconds();
+      h = checkTime(h);
+      m = checkTime(m);
+      s = checkTime(s);
+      document.getElementById('clock').innerHTML =  h + ":" + m + ":" + s + " UTC";
+      setTimeout(startTime, 1000);
+    }
+
+    function checkTime(i) {
+      if (i < 10) {i = "0" + i};  // add zero in front of numbers < 10
+      return i;
+    }
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1487814270557299" crossorigin="anonymous" b-wj8zppn37y></script>
+
+<!--Blazor:{"type":"server","prerenderId":"bf326ef3c9e2403992c5ef092c182c7a","key":{"locationHash":"49228C4321D82C59B5A8CDDC1C7B2CBD9CA2318E9668AC2D83FB1550FE61B90A:18","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9CTpzLDsTLsQpet0Y5\u002Bx7Azv0yv6iw1efJLPVS1dcp5BrOf4ssvZKJPrgQlj2UdYHlOO/PM/p8zx7i3\u002B8QtO9i6RImwDmnh9maFCrKjIlsv6q0xbvXMlOGmRhQ6OPptQWL08l5rJBcktT0rpb/pA/Jrh2TEC8pgMumpximon3\u002Br9ZfQ1bQfNW21NeRvsWQLwtslWQ0XFZGjdIv8rjc/zg4dnhF\u002BHHVjljBx7\u002BYHzZNnWjEm20K8xXlrxFhrdhHjFwgmDFN35IYUu\u002Baq2gCqRHE6YRMIzbywXdZPSguEYjfwJ3Ywx8hpz/mGTEKpFDN0Q9J1WjeQczHxzPmpE9rPhN8USG/nVmR4g7QkOlTO5NQoi\u002BXVYfFX0cRkIAPLDCsH/qXCcoA/j\u002Bax7fBx8AdUN2gDfW/Yz3hPLhG/IUanwztgR1g/8Ilm0TdfuEH2SnlghfNfNltdsBahHyEN5zlhLl8z\u002BsnEMoVT6tU3BabR3qsPGbkaCpXT4CUkInYzUQka4xw="}-->
+<div aria-live="polite" class="rz-notification"></div>
+
+
+<!--Blazor:{"prerenderId":"bf326ef3c9e2403992c5ef092c182c7a"}-->
+        
+    <script src="_framework/blazor.web.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js?v=7.0.7.0"></script>
+    
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a046b8898d7b49148e2b4f2085b224df"}'></script></body></html><blazor-ssr><template blazor-component-id="31"><title>LFBB - Live digital ATIS</title></template><template blazor-component-id="15"><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for LFBB</h1>
+<h6>
+    Live digital ATIS for LFBB</h6><p><em>No ATIS available...</em></p></template><blazor-ssr-end></blazor-ssr-end></blazor-ssr><!--Blazor-Server-Component-State:CfDJ8P/zf+sKrnhOqiKIo1HPK9BwIBD1pM8Yi5jDgHUeYTagNjvL2e3K+iklSYnugqgSa+mvNwkI24kHiHEmyBR3VrrqqpVdrjlqsLHeH4otBPDyVdHPjEY067bGOndJWQhuwK/VTREel94Zf8HHPcsSsLnZNh9YFv/uT6Y3eA8TypE3CmQ2TgCnfysMK9ePosKSfO454A1KZkW6ct+Hzt+28dzQ8ehgxp+PaLuxhynTjtu2hsHxegtHgtrdpWNWchaXUMdlhSrRHEMbl0/64/W2w9xLchxpdTtdCCByDgiAIjfu3/0dY7MhowHO+pNSPc/UmVKGZXyLI+RqsRTyVdlAMzMZXFiDLxz/Zah1Hoqy9yQlLU3VL/BMPv2VPj6jjIuNfwdQDeLqO2T+aZfRLAL0YxHk1FcGlqAX2Ka2I8T1ZN8rO7wPW2kTlY21hxiKrP6O3wBPdmNQqVgLcbpniPMleX3Gj0SP7MHCBhB5AM465dPFwjCxPoZyVOlY2JsWbqaOXjmqYW245mszU+DbuE2y6b7jCRW9+CE5fe0efmwBt8VRb3V6bkIRsOwvyHvhXM/D6cxkuSGbFvwSB+HpoPMJn+A=-->

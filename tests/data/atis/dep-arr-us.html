@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-N7WYXBE6DV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-N7WYXBE6DV');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <base href="/">
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="DigitalAtisCollector.Web.styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!--Blazor:{"type":"server","prerenderId":"cde6ea8d1e284d14a0d3e2c98f75aa0e","key":{"locationHash":"5ACC588A828552DE06ADC1412E29BEBD6046569940475C11BDB1D51145298823:6","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9CvIJl5fWfOiKFoPjgxWIiqPZoXKrs7TqIgr53ZXeqUkNc7WLCIblzH\u002BE7vVV6Kzjvc1Rf9sPWKehl5lQ2ME3mpjtSZo42lFITCH4AjPrommIkNE138ieZ2FDqW4BoOKBbpnt2bgHqOJ4pluvCkKqUCMh6KlBwhQZszqK7qjbKO4HoJWMPUwF6CatSGFhe/6YcpiNOOYJ3YO36SHf1OufqAj\u002B6/TL6rhou9L2AMhrh5pejLgfu/IxgGlrhM90MuzatxVtjQQjoWULvtqF2MESxx6/JY1fZgJthmbZip40NTwzE37Tr9GgV7uKfzzgvIvMvQJGvBJ9Z1Wru4Zk5N/tOLMoHAggkijx7rmpCsXbeh3Q3SCUqzoKYtUM9uNeo4\u002BExly2mMQIRvMi3qwQdCy3kmG8A5omaMCdCZ5dqclLmYm31CRZ3D8IQC2fmzuZa3XIjPNuKCHY1vL2g4iZnx8qJ2QIzEwkfVL2SxbamFlFCCrkWUJTWZsky4uMhpwp9UE9V9PEmunVa\u002BSZ/uaL\u002BQI9hvgt8Y4NVwN7B5Qlk3dovaQ50g/dq57ve4Q\u002ByBKq2HWgIv3Ht57hFfDmeA/\u002BxZ68NQaNDEsll6MbJ52PD7N/uMZHMktyjYE\u002BCvz9rjKmjUCP0="}--><link rel="stylesheet" href="_content/Radzen.Blazor/css/material-base.css?v=7.0.7.0" /><!--Blazor:{"prerenderId":"cde6ea8d1e284d14a0d3e2c98f75aa0e"}-->
+    <!--bl:31--><title>KJFK - Live digital ATIS</title><!--/bl:31--></head>
+
+<body onload="startTime()"><div class="page" b-wj8zppn37y><div class="sidebar" b-wj8zppn37y><div class="top-row ps-3 navbar navbar-dark" b-k4l5ieqz0c><div class="container-fluid" b-k4l5ieqz0c><a class="navbar-brand" href b-k4l5ieqz0c>ATIS.guru</a></div></div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" b-k4l5ieqz0c>
+
+<div class="nav-scrollable" onclick="document.querySelector(&#x27;.navbar-toggler&#x27;).click()" b-k4l5ieqz0c><nav class="nav flex-column" b-k4l5ieqz0c><div class="nav-item px-3" b-k4l5ieqz0c><a href="" class="nav-link"><span class="bi bi-house-door-fill" aria-hidden="true" b-k4l5ieqz0c></span> Home
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/EKCH" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> EKCH
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ESSA" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ESSA
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ENGM" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ENGM
+            </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/LOWL" class="nav-link"><span class="bi bi-shuffle" aria-hidden="true" b-k4l5ieqz0c></span> Random
+                </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="stats" class="nav-link"><span class="bi bi-file-earmark-bar-graph-fill" aria-hidden="true" b-k4l5ieqz0c></span> Stats
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="https://www.paypal.com/donate/?business=VJYWFH5RAXYBG&amp;no_recurring=0&amp;item_name=Help&#x2B;cover&#x2B;server&#x2B;costs&amp;currency_code=EUR" class="nav-link"><span class="bi bi-cash-coin" aria-hidden="true" b-k4l5ieqz0c></span> Donate
+            </a></div></nav></div></div>
+
+    <main b-wj8zppn37y><div class="top-row px-4" id="clock" b-wj8zppn37y>
+            00:00:00 UTC
+        </div>
+
+        <article class="content px-4" b-wj8zppn37y><!--bl:15--><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for KJFK</h1>
+<h6>
+    Live digital ATIS for KJFK</h6><p><em>No ATIS available...</em></p><!--/bl:15--></article></main></div>
+
+<div id="blazor-error-ui" b-wj8zppn37y>
+    An unhandled error has occurred.
+    <a href class="reload" b-wj8zppn37y>Reload</a>
+    <a class="dismiss" b-wj8zppn37y>🗙</a></div>
+
+<script b-wj8zppn37y>
+    function startTime() {
+      const today = new Date();
+      let h = today.getUTCHours();
+      let m = today.getUTCMinutes();
+      let s = today.getUTCSeconds();
+      h = checkTime(h);
+      m = checkTime(m);
+      s = checkTime(s);
+      document.getElementById('clock').innerHTML =  h + ":" + m + ":" + s + " UTC";
+      setTimeout(startTime, 1000);
+    }
+
+    function checkTime(i) {
+      if (i < 10) {i = "0" + i};  // add zero in front of numbers < 10
+      return i;
+    }
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1487814270557299" crossorigin="anonymous" b-wj8zppn37y></script>
+
+<!--Blazor:{"type":"server","prerenderId":"d77eaf505d7b483288e8128327d47600","key":{"locationHash":"49228C4321D82C59B5A8CDDC1C7B2CBD9CA2318E9668AC2D83FB1550FE61B90A:18","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9AlgjF\u002BKpcP66vPAedKh86Qnd8AkfXRGh9VxGMQCliJr9BxMx0Uh1uWwyxWVwXgBe0DAQGg8hmIMkhZXDo7fGLQtfhlQD7DUi6boORs4l7e/36YMRBwJhBaZvdafjQtMkmGp0d5fvv4dFAG1C8tiKhjcxBp3jYhp7PDSUiXr4DSugTZz0RSmhojTTXHO8lxc2dt\u002BFMjO\u002BjxYsO58YibvYJkqWZ6chgqJzkRA70/UGFhnuxIZn9m/PWUK6tsG39OESZ/nMUoP67lqby60DUnxHaqSI6O4YdTARRo5qCj9tcA799B2xus6oU9e/3f0CROG7RVzEx7e5UGvZYvj\u002BS\u002BqgnIADjHjGGp8odFktl8KJu23Z8m1SwjkBPGgA0tPkcQfpsTQd2RkZBBYFy6OnQMWUfzTkdNfp0siAEQqlWtnJAHo7cRXqfTvb0B\u002BZ\u002BVLLXOW1kWMJdzycxsFAEOs\u002BGBEW8UL2WXWhGDV/uSUGF\u002BMLqdbPyyFBHa60tgJIAK69NMlEg="}-->
+<div aria-live="polite" class="rz-notification"></div>
+
+
+<!--Blazor:{"prerenderId":"d77eaf505d7b483288e8128327d47600"}-->
+        
+    <script src="_framework/blazor.web.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js?v=7.0.7.0"></script>
+    
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a046b8898d7b49148e2b4f2085b224df"}'></script></body></html><blazor-ssr><template blazor-component-id="31"><title>KJFK (JFK) - Live digital ATIS</title></template><template blazor-component-id="15"><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for KJFK (JFK)</h1>
+<h6>
+    Live digital ATIS for John F. Kennedy International Airport<!--bl:33--><svg xmlns="http://www.w3.org/2000/svg" width="32" height="16" viewBox="0 0 640 480" style="padding-left: 2px; padding-bottom: 2px;" transform="rotate(0)" b-wxp0nwfzod><g fill-rule='evenodd'><g stroke-width='1pt'><path fill='#bd3d44' d='M0 0h972.8v39.4H0zm0 78.8h972.8v39.4H0zm0 78.7h972.8V197H0zm0 78.8h972.8v39.4H0zm0 78.8h972.8v39.4H0zm0 78.7h972.8v39.4H0zm0 78.8h972.8V512H0z' transform='scale(.9375)' /><path fill='#fff' d='M0 39.4h972.8v39.4H0zm0 78.8h972.8v39.3H0zm0 78.7h972.8v39.4H0zm0 78.8h972.8v39.4H0zm0 78.8h972.8v39.4H0zm0 78.7h972.8v39.4H0z' transform='scale(.9375)' /></g><path fill='#192f5d' d='M0 0h389.1v275.7H0z' transform='scale(.9375)' /><path fill='#fff' d='M32.4 11.8 36 22.7h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7H29zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7h11.4zm64.8 0 3.6 10.9H177l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7h11.5zm64.9 0 3.5 10.9H242l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.2-6.7h11.4zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.5zM64.9 39.4l3.5 10.9h11.5L70.6 57 74 67.9l-9-6.7-9.3 6.7L59 57l-9-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.3 6.7 3.6 10.9-9.3-6.7-9.3 6.7L124 57l-9.3-6.7h11.5zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 10.9-9.2-6.7-9.3 6.7 3.5-10.9-9.2-6.7H191zm64.8 0 3.6 10.9h11.4l-9.3 6.7 3.6 10.9-9.3-6.7-9.2 6.7 3.5-10.9-9.3-6.7H256zm64.9 0 3.5 10.9h11.5L330 57l3.5 10.9-9.2-6.7-9.3 6.7 3.5-10.9-9.2-6.7h11.4zM32.4 66.9 36 78h11.4l-9.2 6.7 3.5 10.9-9.3-6.8-9.2 6.8 3.5-11-9.3-6.7H29zm64.9 0 3.5 11h11.5l-9.3 6.7 3.5 10.9-9.2-6.8-9.3 6.8 3.5-11-9.2-6.7h11.4zm64.8 0 3.6 11H177l-9.2 6.7 3.5 10.9-9.3-6.8-9.2 6.8 3.5-11-9.3-6.7h11.5zm64.9 0 3.5 11H242l-9.3 6.7 3.6 10.9-9.3-6.8-9.3 6.8 3.6-11-9.3-6.7h11.4zm64.8 0 3.6 11h11.4l-9.2 6.7 3.5 10.9-9.3-6.8-9.2 6.8 3.5-11-9.2-6.7h11.4zm64.9 0 3.5 11h11.5l-9.3 6.7 3.6 10.9-9.3-6.8-9.3 6.8 3.6-11-9.3-6.7h11.5zM64.9 94.5l3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.5zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7H191zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7H256zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7h11.4zM32.4 122.1 36 133h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7H29zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 10.9-9.2-6.7-9.3 6.7 3.5-10.9-9.2-6.7h11.4zm64.8 0 3.6 10.9H177l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7h11.5zm64.9 0 3.5 10.9H242l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.2-6.7h11.4zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.5zM64.9 149.7l3.5 10.9h11.5l-9.3 6.7 3.5 10.9-9.2-6.8-9.3 6.8 3.5-11-9.2-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.3 6.7 3.6 10.9-9.3-6.8-9.3 6.8 3.6-11-9.3-6.7h11.5zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 10.9-9.2-6.8-9.3 6.8 3.5-11-9.2-6.7H191zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 10.9-9.3-6.8-9.2 6.8 3.5-11-9.3-6.7H256zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 10.9-9.2-6.8-9.3 6.8 3.5-11-9.2-6.7h11.4zM32.4 177.2l3.6 11h11.4l-9.2 6.7 3.5 10.8-9.3-6.7-9.2 6.7 3.5-10.9-9.3-6.7H29zm64.9 0 3.5 11h11.5l-9.3 6.7 3.6 10.8-9.3-6.7-9.3 6.7 3.6-10.9-9.3-6.7h11.4zm64.8 0 3.6 11H177l-9.2 6.7 3.5 10.8-9.3-6.7-9.2 6.7 3.5-10.9-9.3-6.7h11.5zm64.9 0 3.5 11H242l-9.3 6.7 3.6 10.8-9.3-6.7-9.3 6.7 3.6-10.9-9.3-6.7h11.4zm64.8 0 3.6 11h11.4l-9.2 6.7 3.5 10.8-9.3-6.7-9.2 6.7 3.5-10.9-9.2-6.7h11.4zm64.9 0 3.5 11h11.5l-9.3 6.7 3.6 10.8-9.3-6.7-9.3 6.7 3.6-10.9-9.3-6.7h11.5zM64.9 204.8l3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.3 6.7 3.6 11-9.3-6.8-9.3 6.7 3.6-10.9-9.3-6.7h11.5zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7H191zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 11-9.3-6.8-9.2 6.7 3.5-10.9-9.3-6.7H256zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.5 11-9.2-6.8-9.3 6.7 3.5-10.9-9.2-6.7h11.4zM32.4 232.4l3.6 10.9h11.4l-9.2 6.7 3.5 10.9-9.3-6.7-9.2 6.7 3.5-11-9.3-6.7H29zm64.9 0 3.5 10.9h11.5L103 250l3.6 10.9-9.3-6.7-9.3 6.7 3.6-11-9.3-6.7h11.4zm64.8 0 3.6 10.9H177l-9 6.7 3.5 10.9-9.3-6.7-9.2 6.7 3.5-11-9.3-6.7h11.5zm64.9 0 3.5 10.9H242l-9.3 6.7 3.6 10.9-9.3-6.7-9.3 6.7 3.6-11-9.3-6.7h11.4zm64.8 0 3.6 10.9h11.4l-9.2 6.7 3.5 10.9-9.3-6.7-9.2 6.7 3.5-11-9.2-6.7h11.4zm64.9 0 3.5 10.9h11.5l-9.3 6.7 3.6 10.9-9.3-6.7-9.3 6.7 3.6-11-9.3-6.7h11.5z' transform='scale(.9375)' /></g></svg><!--/bl:33--></h6><div class="container-fluid" style="padding: 0px;"><div class="row mt-3"><div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title" data-toggle="tooltip">
+                                Arrival ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by VT-AER">2026-11-28 09:24 UTC</h6>
+                            <div class="atis">KJFK ARR ATIS A&#xA;0851Z -  KJFK ATIS INFO A 0851Z. 27014G22KT&#xA;&#x9;10SM FEW110 07/01 A2954 (TWO NINER FIVE FOUR).&#xA;&#x9;APPROACH IN USE ILS RY 22L, ILS RY 22R. DEPG&#xA;&#x9;RY 22R. NOTAMS, . NUM CRANES OPERATING AT JFK.&#xA;&#x9;BIRD ACTIVITY VICINITY ARPT. READBACK ALL RWY&#xA;&#x9;ASSIGNMENTS AND HOLD SHORT INSTRUCTIONS.&#xA;&#x9;...ADVS YOU HAVE INFO A.</div></div></div></div>
+            <div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title">
+                                Departure ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by KE81 (HL7627)">2026-11-28 05:10 UTC</h6>
+                            <div class="atis">KJFK DEP ATIS W&#xA;0451Z JFK ATIS INFO W 0451Z. 27016G25KT 10SM BKN040 BKN110 08/02 A2954 (TWO NINER FIVE FOUR) RMK PK WND 26026/0436. APPROACH IN USE ILS RY 22L, ILS RY 22R. DEPG RY 22R. NOTAMS, . NUM CRANES OPERATING AT JFK. BIRD ACTIVITY VICINITY ARPT. READBACK ALL RWY ASSIGNMENTS AND HOLD SHORT INSTRUCTIONS. ...ADVS YOU HAVE INFO W.</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">METAR</h5>
+                            <div class="atis">METAR KJFK 280851Z 26014G22KT 10SM FEW110 07/01 A2954 RMK SLP002 T00720011 50004 $</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">TAF</h5>
+                            <div class="atis">TAF KJFK 280839Z 2809/2912 26016G23KT P6SM SCT035 SCT070 &#xA;  FM281500 26018G26KT P6SM BKN030 BKN060 &#xA;  FM282000 27017G26KT P6SM BKN035 &#xA;  FM290200 27016G24KT P6SM SKC &#xA;  FM290800 28012G18KT P6SM SKC</div></div></div></div></div></div>
+    <p></p></template><blazor-ssr-end></blazor-ssr-end></blazor-ssr><!--Blazor-Server-Component-State:CfDJ8P/zf+sKrnhOqiKIo1HPK9A66dX3FyIvHWf96DIeQTqYxDLm1ZHNVuettJE2YhHOhmTiKgVlpenh/+VSk5IKmh6CK5o6cXg0wG8DgagGp3jJnL2z0LqL+upB/3vb22e6we+wqeEP0iXTpb5s9kkV2IAbPgYCB5n8uh6y6K6wv4YWlPSBbWJzHclWP0ONNJ9eAAKcB8T7eJitiR97i1ttZyvtfWufS2tQYhCOg+FPsQnVCqvuYBmAuW3OoI6eLJLB2wTrH/1YeMLaFY4GJwHKLer8rw64istv5xRJbhz2/SfrOwwn0m/ZM0xyFqDs857fw2jaPtPZOhMSL5UZhNhIk619TV91uMWAaNzXFzvwVgNa3aYhlNRXI4BECrr8fF/t5aDLtoqdLlePhRMilckBPpBzC2YTl8bCMAOR8fdNKF6WhzQSrGrM6icpQqdjR0chAyR+bnLswMI3JIVf9qkhIB2bbEj9KIKwE0nkcnhjCNPgH/HnBIm/+/KJursyWU7Et5uM9FsyeHYRaTWWCqRTF5eYxHPdzAXYHb7ZBEkSetNZR1xefm1PlRcGCLjscJUcX2uA5K6DhFksU+NB7j3t2Co=-->

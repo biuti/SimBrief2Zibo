@@ -1,9 +1,7 @@
 # Application generated files
 *.json
-*.xml
 *.fms
 *.fmx
-*test*
 *org*
 *old*
 
@@ -66,6 +64,10 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+
+# testing files
+test_*.py
+test/
 
 # Translations
 *.mo

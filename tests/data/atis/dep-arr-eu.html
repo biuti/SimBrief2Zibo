@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-N7WYXBE6DV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-N7WYXBE6DV');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <base href="/">
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="DigitalAtisCollector.Web.styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!--Blazor:{"type":"server","prerenderId":"c3b83250814d4e66933342b8ce4223d6","key":{"locationHash":"5ACC588A828552DE06ADC1412E29BEBD6046569940475C11BDB1D51145298823:6","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9ALuGCZg37jclwc3W6Bt0AgwbGP7saLUYxhb55lGES4DwDSkxZVgkWhujE4PsnpOrHB5YtctY9KSGvbxUfClAeXbaMw/xqQZ5QyaDi7ZAUm3QTY4ln7tz0TtUUjdGj1ss0FPSmx2wnmBWh92XkY4QmP1PpXgxCJpgwbSJFzuUz8hBX26gv7QH1q9jg1Yz0EPVBP\u002B3PbU2XmftTGUj9gWUa0hQvAKZ1vMVQ1tlmBuCBQyt2WkMC8hRvzVbjcoco4JevZ6M4ZeY7HqoBbAodcHTpbZwOUlxWAzD2wZG13MXBH1q5VhuxWLRUZwRNRtFgFR7OUH/DRbVjvKMVcKfXa6O8lYQDR0UI39axUIn0XJFgW1pIfngSmmA4fmog5p3HvgtsWjKjWjBNSljTqdCKTN3N410NkwIzlH6RUuBfgEvEKUPX20\u002BNoH/q3mLFIwmYsBEJmDch\u002Bd0/RAooObGCzw8VlpfbqVfIthhpEoB78BBnJ7S88PRFEph8uhu8Uk/HwW/nfyl3jYWV2xxG7QCKSlLYjVD06fgM1WHbYVTWVAjw\u002B6AvWd4Qu0lqBtgHQj4hGOdZqBLHC5yhwEHnDyXqzJtjPyVqXEniZWnU59AXIJsJZ9fZi5P6wNi7Df9BDvLMkpXk="}--><link rel="stylesheet" href="_content/Radzen.Blazor/css/material-base.css?v=7.0.7.0" /><!--Blazor:{"prerenderId":"c3b83250814d4e66933342b8ce4223d6"}-->
+    <!--bl:31--><title>ESSA - Live digital ATIS</title><!--/bl:31--></head>
+
+<body onload="startTime()"><div class="page" b-wj8zppn37y><div class="sidebar" b-wj8zppn37y><div class="top-row ps-3 navbar navbar-dark" b-k4l5ieqz0c><div class="container-fluid" b-k4l5ieqz0c><a class="navbar-brand" href b-k4l5ieqz0c>ATIS.guru</a></div></div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" b-k4l5ieqz0c>
+
+<div class="nav-scrollable" onclick="document.querySelector(&#x27;.navbar-toggler&#x27;).click()" b-k4l5ieqz0c><nav class="nav flex-column" b-k4l5ieqz0c><div class="nav-item px-3" b-k4l5ieqz0c><a href="" class="nav-link"><span class="bi bi-house-door-fill" aria-hidden="true" b-k4l5ieqz0c></span> Home
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/EKCH" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> EKCH
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ESSA" class="nav-link active" aria-current="page"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ESSA
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ENGM" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ENGM
+            </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/EDDF" class="nav-link"><span class="bi bi-shuffle" aria-hidden="true" b-k4l5ieqz0c></span> Random
+                </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="stats" class="nav-link"><span class="bi bi-file-earmark-bar-graph-fill" aria-hidden="true" b-k4l5ieqz0c></span> Stats
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="https://www.paypal.com/donate/?business=VJYWFH5RAXYBG&amp;no_recurring=0&amp;item_name=Help&#x2B;cover&#x2B;server&#x2B;costs&amp;currency_code=EUR" class="nav-link"><span class="bi bi-cash-coin" aria-hidden="true" b-k4l5ieqz0c></span> Donate
+            </a></div></nav></div></div>
+
+    <main b-wj8zppn37y><div class="top-row px-4" id="clock" b-wj8zppn37y>
+            00:00:00 UTC
+        </div>
+
+        <article class="content px-4" b-wj8zppn37y><!--bl:15--><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for ESSA</h1>
+<h6>
+    Live digital ATIS for ESSA</h6><p><em>No ATIS available...</em></p><!--/bl:15--></article></main></div>
+
+<div id="blazor-error-ui" b-wj8zppn37y>
+    An unhandled error has occurred.
+    <a href class="reload" b-wj8zppn37y>Reload</a>
+    <a class="dismiss" b-wj8zppn37y>🗙</a></div>
+
+<script b-wj8zppn37y>
+    function startTime() {
+      const today = new Date();
+      let h = today.getUTCHours();
+      let m = today.getUTCMinutes();
+      let s = today.getUTCSeconds();
+      h = checkTime(h);
+      m = checkTime(m);
+      s = checkTime(s);
+      document.getElementById('clock').innerHTML =  h + ":" + m + ":" + s + " UTC";
+      setTimeout(startTime, 1000);
+    }
+
+    function checkTime(i) {
+      if (i < 10) {i = "0" + i};  // add zero in front of numbers < 10
+      return i;
+    }
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1487814270557299" crossorigin="anonymous" b-wj8zppn37y></script>
+
+<!--Blazor:{"type":"server","prerenderId":"b807d7bb0fe54da28e8c10e913139272","key":{"locationHash":"49228C4321D82C59B5A8CDDC1C7B2CBD9CA2318E9668AC2D83FB1550FE61B90A:18","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9BiZPVu0f3rxHS7mO9giutoQGlDNqUOgnVfwa3/TREUuXcQsGCfpLuoF6CwsfP/tVN6wq28K0svXQeTlzmFBRRXxxVPEr8DKI/Cp\u002BWFGThzo2RjkAoCeqJqQ1k4lLibvNUkZyvMUyvEI5V6/1jGKUprlyJuR8U1vzpLeHVPBCDR49JdjTAfKds2Yj/cG1ACHOBkxBZ\u002BsFjFecPiCf9PA1ttsmSn0BP0d28lP8Pxh5RrVvSNoO4n7xlaJc\u002BwMCsiQq630rKKoXs4r/fftatALYyefH\u002BQDPP7V5bXSC6FkmpL/eBcTmo6oOIXICY4U4KDKFIBmKMZ2CGLmoe7uyMaP30T7C1JBQLc4cEo48fSp64ahIFEiJSB0Il8zhRzxWcIY5RYvxnfGW15AxMm2zrkSaWAreU/OYEdBRXN\u002BYFHYbdVWgphyrCRIlMvqroKOW9IsZiA8Tv95CqBHQXfbhRvOsIoxtojTO3ua/9/pZuzKh6p6JLsPTxqNn8lntY59WQnD6U="}-->
+<div aria-live="polite" class="rz-notification"></div>
+
+
+<!--Blazor:{"prerenderId":"b807d7bb0fe54da28e8c10e913139272"}-->
+        
+    <script src="_framework/blazor.web.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js?v=7.0.7.0"></script>
+    
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a046b8898d7b49148e2b4f2085b224df"}'></script></body></html><blazor-ssr><template blazor-component-id="31"><title>ESSA (ARN) - Live digital ATIS</title></template><template blazor-component-id="15"><!--bl:23--><!--bl:25--><!--/bl:25--><!--/bl:23-->
+
+<h1>
+    D-ATIS for ESSA (ARN)</h1>
+<h6>
+    Live digital ATIS for Stockholm Arlanda Airport<!--bl:33--><svg xmlns="http://www.w3.org/2000/svg" width="32" height="16" viewBox="0 0 640 480" style="padding-left: 2px; padding-bottom: 2px;" transform="rotate(0)" b-wxp0nwfzod><path fill='#066aa7' d='M0 0h640v480H0z' /><path fill='#fecc00' d='M0 192h640v96H0z' /><path fill='#fecc00' d='M176 0h96v480h-96z' /></svg><!--/bl:33--></h6><div class="container-fluid" style="padding: 0px;"><div class="row mt-3"><div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title" data-toggle="tooltip">
+                                Arrival ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by B-328Q">2026-11-28 09:09 UTC</h6>
+                            <div class="atis">ESSA ARR ATIS W&#xA;0850Z ILS.&#xA;&#x9;RWY 26&#xA;&#x9;RWY 26 RWYCC 5 5 5.&#xA;&#x9; ISSUED AT 0414. RWY 100&#xA;&#x9; PCT WET. CHEMICALLY&#xA;&#x9; TREATED. &#xA;&#x9;TRL 55&#xA;&#x9;TWY AND APRONS POOR.&#xA;&#x9; ADDITIONAL SPACING ON&#xA;&#x9; FINAL DUE TO INT X3&#xA;&#x9; CLSD.&#xA;&#x9;MET REPORT WIND CALM&#xA;&#x9;VIS 10KM&#xA;&#x9;CLD BKN 3200FT&#xA;&#x9;TMS04 DPMS04 QNH 1040HPA</div></div></div></div>
+            <div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title">
+                                Departure ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by EI-HAY">2026-11-28 05:59 UTC</h6>
+                            <div class="atis">ESSA DEP ATIS O&#xA;0550Z RWY 19R&#xD;&#xA;RWY 19R RWYCC 5 5 5.&#xD;&#xA; ISSUED AT 0408. RWY 100&#xD;&#xA; PCT WET. CHEMICALLY&#xD;&#xA; TREATED. &#xD;&#xA;CDM IN USE. TWY AND&#xD;&#xA; APRONS POOR.&#xD;&#xA;MET REPORT WIND CALM&#xD;&#xA;VIS 10KM&#xD;&#xA;CLD BKN 3800FT&#xD;&#xA;TMS08 DPMS09 QNH 1039HPA</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">METAR</h5>
+                            <div class="atis">METAR ESSA 280850Z 17005KT 9999 BKN032 M04/M04 Q1040 NOSIG</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">TAF</h5>
+                            <div class="atis">TAF ESSA 280830Z 2809/2909 20003KT 9999 BKN032</div></div></div></div></div></div>
+    <p></p></template><blazor-ssr-end></blazor-ssr-end></blazor-ssr><!--Blazor-Server-Component-State:CfDJ8P/zf+sKrnhOqiKIo1HPK9DxPcANCXob07fOvHmvFW7S3ExRyf16Y1RcJgqJkSb9zLbgxJ2oo0og6hPKEKK42LWcIg30k7oZChj9W1luJJtryjtnFru/XHYrRQwxjCYRZLGSUX3gGR3lpsHqkddKgtRwPUoq82H1ukMupOurqXaoFQDf+KRCi5lline8sFBcMs/MmBw4+1g+DL+g97KojlqEq4RDpXCu+fyj+HYQYVOJv8/pn/6xFXuBUDgFBwBHJAlCFvpuabgZDx4XhZAt4aAhnDdYUGSaQTqGMV1qWteLYY4TyySimyu+gy26xLgwvT9r61AqTTa2BDmyWREqzSCqoo1EWj7uETMz6KbiSlp68FxByUk9uSXdKky5ALc9zsa9ZUtXL5C8U51982mD1ylo61L/q6sKixQWT80a2iDlszdGzOu7jxCsWYvInEg3lSS0Hj3h9H20c37CNKbHKF8rGWZK2jd7PmMDNQDVpS/RmZOZQlxQeOVtx0A79/bOloQSeZYGDXcfmcEPYzJcXEsFl5zAkLP24GsrbOZlQdbbwkuCDvW1SSwkn6Vvc5B8/tzVUd6kK5aEGvp8XJ0a3PU=-->

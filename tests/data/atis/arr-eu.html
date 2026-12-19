@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-N7WYXBE6DV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-N7WYXBE6DV');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <base href="/">
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="DigitalAtisCollector.Web.styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!--Blazor:{"type":"server","prerenderId":"84371524305d460bab141d41d81089d4","key":{"locationHash":"5ACC588A828552DE06ADC1412E29BEBD6046569940475C11BDB1D51145298823:6","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9Df9AjXbgKn7jqrVPfSa8YdYefs4tc9edpghsKqUxqzz\u002BKtxN7vYD1fQacxhP/4AKX5TmekxyEIpNDu\u002B2zOrHVwdXEjLRQBYI5mRFPeob8xaypAtVp2\u002B64RrgdV1qNkOYetxPGe6PryjutBLBDQAJGW1gNcRTxuqPkPJbTtjW7x1EBXmZ8kUf85V0/\u002B7HZlsnrXaw8zqNyB/3N33JS/NZzNH\u002BC74lSCipbP7oJIXKNWCuAjLG\u002Ba3S4NNligHJmFwcoyy0mOLs5W\u002BZox16S/hnxJXfYzFIMYNbOEtza4Zel7hT1\u002BCyRh5WK5Tr/moYPRDEh7wyqQOSY4CsJ53dCrEQcs\u002BslhUryvFWm\u002BnDgQBL63MN9b9ZWuxSTYRqtpANu5i6PNbd2Zazwr352H/ogLFASXFSRFxjMYdaNrR3tEEtbfXql2YYz3iqYdjBKMgsS2vGywZkfml6yFESUzG73PIuR3cScGIgsABJMXwrCO02CHealePs0QRqOBE7uzsaVADo\u002BFuE8fqbXKnwT62qHNK9mXSGsWi1kILB/dn1gDwePhBYStwSjtdh7EIZn\u002BV5ixNO5OmQLJpxz9ZIZaJqc00\u002BvYvj4N/274evHuuID6nU3eySoH9XhQyG29Ems9wrjQPGQ="}--><link rel="stylesheet" href="_content/Radzen.Blazor/css/material-base.css?v=7.0.7.0" /><!--Blazor:{"prerenderId":"84371524305d460bab141d41d81089d4"}-->
+    <!--bl:32--><title>LFBP (PUF) - Live digital ATIS</title><!--/bl:32--></head>
+
+<body onload="startTime()"><div class="page" b-wj8zppn37y><div class="sidebar" b-wj8zppn37y><div class="top-row ps-3 navbar navbar-dark" b-k4l5ieqz0c><div class="container-fluid" b-k4l5ieqz0c><a class="navbar-brand" href b-k4l5ieqz0c>ATIS.guru</a></div></div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" b-k4l5ieqz0c>
+
+<div class="nav-scrollable" onclick="document.querySelector(&#x27;.navbar-toggler&#x27;).click()" b-k4l5ieqz0c><nav class="nav flex-column" b-k4l5ieqz0c><div class="nav-item px-3" b-k4l5ieqz0c><a href="" class="nav-link"><span class="bi bi-house-door-fill" aria-hidden="true" b-k4l5ieqz0c></span> Home
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/EKCH" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> EKCH
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ESSA" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ESSA
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/ENGM" class="nav-link"><span class="bi bi-star-fill" aria-hidden="true" b-k4l5ieqz0c></span> ENGM
+            </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="atis/VOCI" class="nav-link"><span class="bi bi-shuffle" aria-hidden="true" b-k4l5ieqz0c></span> Random
+                </a></div><div class="nav-item px-3" b-k4l5ieqz0c><a href="stats" class="nav-link"><span class="bi bi-file-earmark-bar-graph-fill" aria-hidden="true" b-k4l5ieqz0c></span> Stats
+            </a></div>
+
+        <div class="nav-item px-3" b-k4l5ieqz0c><a href="https://www.paypal.com/donate/?business=VJYWFH5RAXYBG&amp;no_recurring=0&amp;item_name=Help&#x2B;cover&#x2B;server&#x2B;costs&amp;currency_code=EUR" class="nav-link"><span class="bi bi-cash-coin" aria-hidden="true" b-k4l5ieqz0c></span> Donate
+            </a></div></nav></div></div>
+
+    <main b-wj8zppn37y><div class="top-row px-4" id="clock" b-wj8zppn37y>
+            00:00:00 UTC
+        </div>
+
+        <article class="content px-4" b-wj8zppn37y><!--bl:15--><!--bl:23--><!--bl:26--><!--/bl:26--><!--/bl:23-->
+
+<h1>
+    D-ATIS for LFBP (PUF)</h1>
+<h6>
+    Live digital ATIS for Pau Pyrenees Airport<!--bl:24--><svg xmlns="http://www.w3.org/2000/svg" width="32" height="16" viewBox="0 0 640 480" style="padding-left: 2px; padding-bottom: 2px;" transform="rotate(0)" b-wxp0nwfzod><g fill-rule='evenodd' stroke-width='1pt'><path fill='#fff' d='M0 0h640v480H0z' /><path fill='#00267f' d='M0 0h213.3v480H0z' /><path fill='#f31830' d='M426.7 0H640v480H426.7z' /></g></svg><!--/bl:24--></h6><div class="container-fluid" style="padding: 0px;"><div class="row mt-3"><div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title" data-toggle="tooltip">
+                                Arrival ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by F-RAPR">2026-10-20 08:02 UTC</h6>
+                            <div class="atis">LFBP ARR ATIS E&#xA;0735Z&#xA;&#x9;EXPECT ILS RWY 31&#xA;&#x9;ARR RWY 31 /DEP RWY 31&#xA;&#x9; /SID NIL&#xA;&#x9;/RSCD : &#xA;&#x9; 31  555   1450 Z&#xA;&#x9;TRL FL60&#xA;&#x9;/OPS INFOS : &#xA;&#x9; BIRD HAZARD&#xA;&#x9;WIND 150/3 KT&#xA;&#x9;/ VIS 10 KM&#xA;&#x9;/ CLD : &#xA;&#x9;  OVC 3400 FT&#xA;&#x9;/T10 /DP9&#xA;&#x9;QNH 1014&#xA;&#x9;/PHENOMENA :  NIL&#xA;&#x9;ON FIRST CTC WITH LFBP &#xA;&#x9; RPT RECEIPT OF ATIS E</div></div></div></div>
+            <div class="col-sm"></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">METAR</h5>
+                            <div class="atis">METAR LFBP 200800Z AUTO 17003KT 140V210 9999 BKN033 OVC039 10/09 Q1014 TEMPO FEW020TCU</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">TAF</h5>
+                            <div class="atis">TAF LFBP 200500Z 2006/2106 VRB03KT 9999 SCT030 BKN040 OVC060 &#xA;  PROB30 &#xA;  TEMPO 2006/2008 -RA &#xA;  PROB40 &#xA;  TEMPO 2009/2012 -SHRA FEW020TCU &#xA;  PROB40 &#xA;  TEMPO 2012/2017 4000 SHRA FEW015CB BKN025TCU &#xA;  PROB30 &#xA;  TEMPO 2014/2016 28015G25KT &#xA;  BECMG 2019/2021 CAVOK &#xA;  PROB30 2021/2106 4000 MIFG</div></div></div></div></div></div>
+    <p></p><!--/bl:15--></article></main></div>
+
+<div id="blazor-error-ui" b-wj8zppn37y>
+    An unhandled error has occurred.
+    <a href class="reload" b-wj8zppn37y>Reload</a>
+    <a class="dismiss" b-wj8zppn37y>🗙</a></div>
+
+<script b-wj8zppn37y>
+    function startTime() {
+      const today = new Date();
+      let h = today.getUTCHours();
+      let m = today.getUTCMinutes();
+      let s = today.getUTCSeconds();
+      h = checkTime(h);
+      m = checkTime(m);
+      s = checkTime(s);
+      document.getElementById('clock').innerHTML =  h + ":" + m + ":" + s + " UTC";
+      setTimeout(startTime, 1000);
+    }
+
+    function checkTime(i) {
+      if (i < 10) {i = "0" + i};  // add zero in front of numbers < 10
+      return i;
+    }
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1487814270557299" crossorigin="anonymous" b-wj8zppn37y></script>
+
+<!--Blazor:{"type":"server","prerenderId":"6b1a656c40dc4538aa057689588d83d0","key":{"locationHash":"49228C4321D82C59B5A8CDDC1C7B2CBD9CA2318E9668AC2D83FB1550FE61B90A:18","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8P/zf\u002BsKrnhOqiKIo1HPK9Bokth4dkLsHnAavi8FwGrWed\u002BGL5OzxSr8yg6aonpbzNuvPKBp3OK7o9h8hOe8EqtIqkp9iIOVbRLVIDsY\u002BEbG9R91sAAHgwihrhAkAwaWlJvwbfe7b\u002BRu0jtb19\u002BRHkVdPr0MmNtHRS8V4m4mHQwU134V7f3X69P9nIbyWH26Q\u002BEF0yzFvZOJ9a5RCoysyqyi4nAJSWMKUVKp8p6tlnKnZTMDs1Yil4vhSLJfPyfBayGDH9FkIO1tktXxDaFg2UQCfenCcBvGJ/vMJZ7db/7Ly27bGb1FtAlkuJZ\u002BaEc9cXSrzdQ2llNpX4ytOULPVbqvN\u002BPFZpxcLrTTF5RPNVsn2QcQI97snUj39tIp9VHcxoj7Ho2J4\u002BR4PK/UW0npWIZcP4OZkZtWLlV3wR/HBAfNJBiIT7Bg9jrYdtKpynEXTkcSNWKRyG5R/jr7N5sxlXuTtve5PB76jWXBXL0u9R6j1H0GsCLIk\u002B/Y4MOArrBcqz4zERMOTgNW2T3PS7PYee0="}-->
+<div aria-live="polite" class="rz-notification"></div>
+
+
+<!--Blazor:{"prerenderId":"6b1a656c40dc4538aa057689588d83d0"}-->
+        
+    <script src="_framework/blazor.web.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js?v=7.0.7.0"></script>
+    
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a046b8898d7b49148e2b4f2085b224df"}'></script></body></html><blazor-ssr><template blazor-component-id="32"><title>LFBP (PUF) - Live digital ATIS</title></template><template blazor-component-id="15"><!--bl:23--><!--bl:26--><!--/bl:26--><!--/bl:23-->
+
+<h1>
+    D-ATIS for LFBP (PUF)</h1>
+<h6>
+    Live digital ATIS for Pau Pyrenees Airport<!--bl:24--><svg xmlns="http://www.w3.org/2000/svg" width="32" height="16" viewBox="0 0 640 480" style="padding-left: 2px; padding-bottom: 2px;" transform="rotate(0)" b-wxp0nwfzod><g fill-rule='evenodd' stroke-width='1pt'><path fill='#fff' d='M0 0h640v480H0z' /><path fill='#00267f' d='M0 0h213.3v480H0z' /><path fill='#f31830' d='M426.7 0H640v480H426.7z' /></g></svg><!--/bl:24--></h6><div class="container-fluid" style="padding: 0px;"><div class="row mt-3"><div class="col-sm"><div class="card"><div class="card-body"><h5 class="card-title" data-toggle="tooltip">
+                                Arrival ATIS
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted" data-placement="top" title="Requested by F-RAPR">2026-10-20 08:02 UTC</h6>
+                            <div class="atis">LFBP ARR ATIS E&#xA;0735Z&#xA;&#x9;EXPECT ILS RWY 31&#xA;&#x9;ARR RWY 31 /DEP RWY 31&#xA;&#x9; /SID NIL&#xA;&#x9;/RSCD : &#xA;&#x9; 31  555   1450 Z&#xA;&#x9;TRL FL60&#xA;&#x9;/OPS INFOS : &#xA;&#x9; BIRD HAZARD&#xA;&#x9;WIND 150/3 KT&#xA;&#x9;/ VIS 10 KM&#xA;&#x9;/ CLD : &#xA;&#x9;  OVC 3400 FT&#xA;&#x9;/T10 /DP9&#xA;&#x9;QNH 1014&#xA;&#x9;/PHENOMENA :  NIL&#xA;&#x9;ON FIRST CTC WITH LFBP &#xA;&#x9; RPT RECEIPT OF ATIS E</div></div></div></div>
+            <div class="col-sm"></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">METAR</h5>
+                            <div class="atis">METAR LFBP 200800Z AUTO 17003KT 140V210 9999 BKN033 OVC039 10/09 Q1014 TEMPO FEW020TCU</div></div></div></div></div><div class="row mt-3"><div class="col-12"><div class="card"><div class="card-body"><h5 class="card-title">TAF</h5>
+                            <div class="atis">TAF LFBP 200500Z 2006/2106 VRB03KT 9999 SCT030 BKN040 OVC060 &#xA;  PROB30 &#xA;  TEMPO 2006/2008 -RA &#xA;  PROB40 &#xA;  TEMPO 2009/2012 -SHRA FEW020TCU &#xA;  PROB40 &#xA;  TEMPO 2012/2017 4000 SHRA FEW015CB BKN025TCU &#xA;  PROB30 &#xA;  TEMPO 2014/2016 28015G25KT &#xA;  BECMG 2019/2021 CAVOK &#xA;  PROB30 2021/2106 4000 MIFG</div></div></div></div></div></div>
+    <p></p></template><blazor-ssr-end></blazor-ssr-end></blazor-ssr><!--Blazor-Server-Component-State:CfDJ8P/zf+sKrnhOqiKIo1HPK9A67TZGWxWe73gbrPWIGBOwA8dBkLN5GVeqrKOUgR7VptKfLSqbmpp7KfDen4cImsXuNr2s3RiYqWrlKh1ouH6GBlXsFzMdVZJb/4srVXzD4V/PVGHuaUDJS3v6f56B9kXZVzoy+xFPCwq19LLzwlsMJm0pOQBV/i2oFcZH8vhTsFXh2AQd7jTggFAi+Vb2kjuN5x6Hwi38DqiKCohUx+9oWyQy5ZIKxgeap17L6/78PBP3ib3Wm01kk7Ze8KV6j4PI8p67qgcgXqYfA2LGgGS8RWl4beIQKHrjDp5X3OC4C0KT0HKyApJfDnYmdZelUT6pJy7vx/B+rwp/YH8gb5Ol7QqzefvcpVfNKLh3+K9/QNW7bgWKEFvMFcB19pW8ayMdyzxNWEVeO696ipCLpRmX7BWYmLptP/m0j50bUrVQ2HVLY7T/SJiah0gjs4nILX5d1FhnlXGCoOHmXVFnvK9dKpqu862o1m0yJLPOCreZ+TVnH/bW7XEDmHPATPVJNNWrzXXISnK8QWRZRGAL5iEE8zXNwv4wefICyWBpNtclHPHaxZCCANYsRoTo0U7OzPg=-->

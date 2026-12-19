@@ -1,0 +1,5110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OFP>
+  <params>
+    <request_id>194816292</request_id>
+    <sequence_id>d90ad04893bb</sequence_id>
+    <static_id/>
+    <user_id>462802</user_id>
+    <time_generated>1795685898</time_generated>
+    <xml_file>https://www.simbrief.com/ofp/flightplans/xml/ENALENGM_XML_1795685898.xml</xml_file>
+    <ofp_layout>LIDO</ofp_layout>
+    <airac>2503</airac>
+    <units>kgs</units>
+  </params>
+  <general>
+    <release>1</release>
+    <icao_airline>NOZ</icao_airline>
+    <flight_number>413</flight_number>
+    <is_etops>0</is_etops>
+    <dx_rmk>NONE</dx_rmk>
+    <sys_rmk/>
+    <is_detailed_profile>1</is_detailed_profile>
+    <cruise_profile>CI 9</cruise_profile>
+    <climb_profile>250/280/78</climb_profile>
+    <descent_profile>78/280/250</descent_profile>
+    <alternate_profile>CI0</alternate_profile>
+    <reserve_profile>RES</reserve_profile>
+    <costindex>9</costindex>
+    <cont_rule>5 MIN</cont_rule>
+    <initial_altitude>35000</initial_altitude>
+    <stepclimb_string>ENAL/0350</stepclimb_string>
+    <avg_temp_dev>-7</avg_temp_dev>
+    <avg_tropopause>33385</avg_tropopause>
+    <avg_wind_comp>-6</avg_wind_comp>
+    <avg_wind_dir>174</avg_wind_dir>
+    <avg_wind_spd>013</avg_wind_spd>
+    <gc_distance>201</gc_distance>
+    <route_distance>300</route_distance>
+    <air_distance>306</air_distance>
+    <total_burn>2439</total_burn>
+    <cruise_tas>429</cruise_tas>
+    <cruise_mach>.75</cruise_mach>
+    <passengers>147</passengers>
+    <route>GIGI1F GIGIR DCT KEMIV DCT BELGU BELG3L</route>
+    <route_ifps>GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L</route_ifps>
+    <route_navigraph>GIGI1F GIGIR DCT KEMIV DCT BELGU BELG3L</route_navigraph>
+    <route_track_replace/>
+    <route_track_removed/>
+    <sid_ident>GIGI1F</sid_ident>
+    <sid_trans/>
+    <star_ident>BELG3L</star_ident>
+    <star_trans/>
+  </general>
+  <origin>
+    <icao_code>ENAL</icao_code>
+    <iata_code>AES</iata_code>
+    <faa_code/>
+    <icao_region>EN</icao_region>
+    <elevation>70</elevation>
+    <pos_lat>62.562500</pos_lat>
+    <pos_long>6.119722</pos_long>
+    <name>VIGRA</name>
+    <timezone>1</timezone>
+    <plan_rwy>24</plan_rwy>
+    <trans_alt>07000</trans_alt>
+    <trans_level>08000</trans_level>
+    <metar>ENAL 260920Z 15008KT CAVOK M01/M07 Q1029</metar>
+    <metar_time>2026-11-26T09:20:00Z</metar_time>
+    <metar_category>vfr</metar_category>
+    <metar_visibility>9650</metar_visibility>
+    <metar_ceiling>9999</metar_ceiling>
+    <taf>ENAL 260800Z 2609/2618 16008KT CAVOK</taf>
+    <taf_time>2026-11-26T08:00:00Z</taf_time>
+    <atis>
+      <network>sayintentions</network>
+      <issued>2026-11-26T09:20:00Z</issued>
+      <letter>N</letter>
+      <phonetic>NOVEMBER</phonetic>
+      <type>DEP/ARR</type>
+      <message>AALESUND ARPT, INFO NOVEMBER. 0920Z. EXPECT ILS APCH. ARVG AND DPTG RWY 24. WIND 150 AT 8. CAVOK. TEMP -1, DP -7. QNH 1029. TRL 80. ADVS ON INITIAL CTC YOU HAVE INFO NOVEMBER.</message>
+    </atis>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENCAYNYX</account_id>
+      <notam_id>B1624/26</notam_id>
+      <location_id>ENAL</location_id>
+      <location_icao>ENAL</location_icao>
+      <location_name>VIGRA</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-24T07:24:00Z</date_created>
+      <date_effective>2026-11-24T07:24:00Z</date_effective>
+      <date_expire>2026-12-11T23:59:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-24T07:25:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>STAND 10 AND H3 &lt;b&gt;CLSD&lt;/b&gt; DUE &lt;b&gt;WIP&lt;/b&gt;</notam_html>
+      <notam_text>STAND 10 AND H3 CLSD DUE WIP</notam_text>
+      <notam_raw>B1624/26 NOTAMR B1443/26
+ Q) ENOR/QMPLC/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2611240724 C) 2612112359
+ E) STAND 10 AND H3 CLSD DUE WIP</notam_raw>
+      <notam_nrc>NOTAMR</notam_nrc>
+      <notam_qcode>QMPLC</notam_qcode>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject>Aircraft stands</notam_qcode_subject>
+      <notam_qcode_status>Closed</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENCAYNYX</account_id>
+      <notam_id>B1443/26</notam_id>
+      <location_id>ENAL</location_id>
+      <location_icao>ENAL</location_icao>
+      <location_name>VIGRA</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-16T12:26:00Z</date_created>
+      <date_effective>2026-11-16T12:16:00Z</date_effective>
+      <date_expire>2026-11-26T23:59:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-16T12:26:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>STAND 10 AND H3 &lt;b&gt;CLSD&lt;/b&gt; DUE TO &lt;b&gt;WIP&lt;/b&gt;</notam_html>
+      <notam_text>STAND 10 AND H3 CLSD DUE TO WIP</notam_text>
+      <notam_raw>B1443/26 NOTAMN
+ Q) ENOR/QMPLC/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2611161216 C) 2611262359
+ E) STAND 10 AND H3 CLSD DUE TO WIP</notam_raw>
+      <notam_nrc>NOTAMN</notam_nrc>
+      <notam_qcode>QMPLC</notam_qcode>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject>Aircraft stands</notam_qcode_subject>
+      <notam_qcode_status>Closed</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENCAYNYX</account_id>
+      <notam_id>B0763/26</notam_id>
+      <location_id>ENAL</location_id>
+      <location_icao>ENAL</location_icao>
+      <location_name>VIGRA</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-10-25T14:18:00Z</date_created>
+      <date_effective>2026-10-25T14:18:00Z</date_effective>
+      <date_expire>2027-01-03T23:59:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-10-25T14:18:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>&lt;b&gt;AD&lt;/b&gt; HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN&lt;br&gt;0645-2300</notam_html>
+      <notam_text>AD HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN
+0645-2300</notam_text>
+      <notam_raw>B0763/26 NOTAMR B0754/26
+ Q) ENOR/QFAAH/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2610251418 C) 2701032359
+ E) AD HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN
+ 0645-2300</notam_raw>
+      <notam_nrc>NOTAMR</notam_nrc>
+      <notam_qcode>QFAAH</notam_qcode>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject>Aerodrome</notam_qcode_subject>
+      <notam_qcode_status>Hours of service</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENCAYNYX</account_id>
+      <notam_id>B0753/26</notam_id>
+      <location_id>ENAL</location_id>
+      <location_icao>ENAL</location_icao>
+      <location_name>VIGRA</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-10-23T20:37:00Z</date_created>
+      <date_effective>2026-10-25T00:00:00Z</date_effective>
+      <date_expire>2027-01-03T23:59:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-10-23T20:37:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>&lt;b&gt;FUEL&lt;/b&gt; HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN&lt;br&gt;0445-2100</notam_html>
+      <notam_text>FUEL HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN
+0445-2100</notam_text>
+      <notam_raw>B0753/26 NOTAMN
+ Q) ENOR/QFUAH/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2610250000 C) 2701032359
+ E) FUEL HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN
+ 0445-2100</notam_raw>
+      <notam_nrc>NOTAMN</notam_nrc>
+      <notam_qcode>QFUAH</notam_qcode>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject>Fuel availability</notam_qcode_subject>
+      <notam_qcode_status>Hours of service</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+  </origin>
+  <destination>
+    <icao_code>ENGM</icao_code>
+    <iata_code>OSL</iata_code>
+    <faa_code/>
+    <icao_region>EN</icao_region>
+    <elevation>682</elevation>
+    <pos_lat>60.202778</pos_lat>
+    <pos_long>11.083889</pos_long>
+    <name>GARDERMOEN</name>
+    <timezone>1</timezone>
+    <plan_rwy>01L</plan_rwy>
+    <trans_alt>07000</trans_alt>
+    <trans_level>08000</trans_level>
+    <metar>ENGM 260920Z VRB02KT CAVOK M11/M14 Q1030 NOSIG</metar>
+    <metar_time>2026-11-26T09:20:00Z</metar_time>
+    <metar_category>vfr</metar_category>
+    <metar_visibility>9650</metar_visibility>
+    <metar_ceiling>9999</metar_ceiling>
+    <taf>ENGM 260500Z 2606/2706 01005KT CAVOK
+PROB40 2620/2624 BKN012</taf>
+    <taf_time>2026-11-26T05:00:00Z</taf_time>
+    <atis>
+      <network>sayintentions</network>
+      <issued>2026-11-26T09:20:00Z</issued>
+      <letter>F</letter>
+      <phonetic>FOXTROT</phonetic>
+      <type>DEP/ARR</type>
+      <message>OSLO ARPT, INFO FOXTROT. 0920Z. EXPECT ILS-Y APCH. ARVG AND DPTG RWYS 01L, 01R. WIND CALM. CAVOK. TEMP -11, DP -14. QNH 1030. TRL 80. BLAST FENCE DAMAGE REPORTED; FREIGHT-AREA OPS ARE AFFECTED. ADVS ON INITIAL CTC YOU HAVE INFO FOXTROT.</message>
+    </atis>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>SNOWTAM</account_id>
+      <notam_id>O1746/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-26T04:58:00Z</date_created>
+      <date_effective>2026-11-26T04:57:00Z</date_effective>
+      <date_expire>2026-11-26T12:57:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-26T04:59:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>SWEN1746 ENGM 11260457&lt;br&gt;(SNOWTAM 1746&lt;br&gt;ENGM&lt;br&gt;11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY&lt;br&gt;11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY&lt;br&gt;)</notam_html>
+      <notam_text>SWEN1746 ENGM 11260457
+(SNOWTAM 1746
+ENGM
+11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+)</notam_text>
+      <notam_raw>SWEN1746 ENGM 11260457
+ (SNOWTAM 1746
+ ENGM
+ 11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ )</notam_raw>
+      <notam_nrc/>
+      <notam_qcode/>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject/>
+      <notam_qcode_status/>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>SNOWTAM</account_id>
+      <notam_id>O1745/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-26T04:23:00Z</date_created>
+      <date_effective>2026-11-26T04:23:00Z</date_effective>
+      <date_expire>2026-11-26T12:23:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-26T04:23:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>SWEN1745 ENGM 11260423&lt;br&gt;(SNOWTAM 1745&lt;br&gt;ENGM&lt;br&gt;11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY&lt;br&gt;11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY&lt;br&gt;)</notam_html>
+      <notam_text>SWEN1745 ENGM 11260423
+(SNOWTAM 1745
+ENGM
+11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+)</notam_text>
+      <notam_raw>SWEN1745 ENGM 11260423
+ (SNOWTAM 1745
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+ )</notam_raw>
+      <notam_nrc/>
+      <notam_qcode/>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject/>
+      <notam_qcode_status/>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>SNOWTAM</account_id>
+      <notam_id>O1747/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-26T08:35:00Z</date_created>
+      <date_effective>2026-11-26T04:23:00Z</date_effective>
+      <date_expire>2026-11-26T12:23:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-26T08:36:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>SWEN1747 ENGM 11260833&lt;br&gt;(SNOWTAM 1747&lt;br&gt;ENGM&lt;br&gt;11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY&lt;br&gt;11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY&lt;br&gt;&lt;br&gt;&lt;b&gt;RWY 01L&lt;/b&gt; &lt;b&gt;DOWNGRADED&lt;/b&gt; / &lt;b&gt;TWY A1&lt;/b&gt; SLIPPERY PORTIONS.)</notam_html>
+      <notam_text>SWEN1747 ENGM 11260833
+(SNOWTAM 1747
+ENGM
+11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY
+
+RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_text>
+      <notam_raw>SWEN1747 ENGM 11260833
+ (SNOWTAM 1747
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY
+ 
+ RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_raw>
+      <notam_nrc/>
+      <notam_qcode/>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject/>
+      <notam_qcode_status/>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>SNOWTAM</account_id>
+      <notam_id>O1748/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-26T08:42:00Z</date_created>
+      <date_effective>2026-11-26T04:23:00Z</date_effective>
+      <date_expire>2026-11-26T12:23:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-26T08:43:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>SWEN1748 ENGM 11260841&lt;br&gt;(SNOWTAM 1748&lt;br&gt;ENGM&lt;br&gt;11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY&lt;br&gt;11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY&lt;br&gt;&lt;br&gt;&lt;b&gt;RWY 01L&lt;/b&gt; &lt;b&gt;DOWNGRADED&lt;/b&gt; / &lt;b&gt;TWY A1&lt;/b&gt; SLIPPERY PORTIONS.)</notam_html>
+      <notam_text>SWEN1748 ENGM 11260841
+(SNOWTAM 1748
+ENGM
+11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY
+
+RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_text>
+      <notam_raw>SWEN1748 ENGM 11260841
+ (SNOWTAM 1748
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY
+ 
+ RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_raw>
+      <notam_nrc/>
+      <notam_qcode/>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject/>
+      <notam_qcode_status/>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENGMYNYX</account_id>
+      <notam_id>B0660/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-10-22T09:46:00Z</date_created>
+      <date_effective>2026-11-26T00:00:00Z</date_effective>
+      <date_expire>2026-12-09T23:59:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-10-22T09:46:00Z</date_modified>
+      <notam_schedule/>
+      <notam_html>TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC&lt;br&gt;CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. &lt;b&gt;TWY&lt;/b&gt;&lt;br&gt;U2 ADDED, &lt;b&gt;TWY&lt;/b&gt; MARKINGS AND LGT INFO UPDATED. APCH AND &lt;b&gt;RWY&lt;/b&gt; LIGHTS&lt;br&gt;INFO UPDATED. EDITORIALS</notam_html>
+      <notam_text>TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC
+CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. TWY
+U2 ADDED, TWY MARKINGS AND LGT INFO UPDATED. APCH AND RWY LIGHTS
+INFO UPDATED. EDITORIALS</notam_text>
+      <notam_raw>B0660/26 NOTAMN
+ Q) ENOR/QFATT/IV/BO /A /000/999/6012N01105E005
+ A) ENGM B) 2611260000 C) 2612092359
+ E) TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC
+ CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. TWY U2
+ ADDED, TWY MARKINGS AND LGT INFO UPDATED. APCH AND RWY LIGHTS INFO
+ UPDATED. EDITORIALS</notam_raw>
+      <notam_nrc>NOTAMN</notam_nrc>
+      <notam_qcode>QFATT</notam_qcode>
+      <notam_qcode_category>Airport</notam_qcode_category>
+      <notam_qcode_subject>Aerodrome</notam_qcode_subject>
+      <notam_qcode_status>Other</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENGMYNYX</account_id>
+      <notam_id>B1555/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-21T10:22:00Z</date_created>
+      <date_effective>2026-11-21T22:00:00Z</date_effective>
+      <date_expire>2026-11-27T05:00:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-21T10:23:00Z</date_modified>
+      <notam_schedule>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500</notam_schedule>
+      <notam_html>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500&lt;br&gt;&lt;b&gt;ILS&lt;/b&gt; &lt;b&gt;RWY 19L&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt;</notam_html>
+      <notam_text>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ILS RWY 19L U/S</notam_text>
+      <notam_raw>B1555/26 NOTAMN
+ Q) ENOR/QICAS/I /NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611212200 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) ILS RWY 19L U/S</notam_raw>
+      <notam_nrc>NOTAMN</notam_nrc>
+      <notam_qcode>QICAS</notam_qcode>
+      <notam_qcode_category>Approach Procedures</notam_qcode_category>
+      <notam_qcode_subject>Instrument landing system</notam_qcode_subject>
+      <notam_qcode_status>Unserviceable</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENGMYNYX</account_id>
+      <notam_id>B1554/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-21T10:21:00Z</date_created>
+      <date_effective>2026-11-21T10:13:00Z</date_effective>
+      <date_expire>2026-11-27T05:00:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-21T10:21:00Z</date_modified>
+      <notam_schedule>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500</notam_schedule>
+      <notam_html>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500&lt;br&gt;&lt;b&gt;ILS&lt;/b&gt; &lt;b&gt;RWY 01R&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt;</notam_html>
+      <notam_text>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ILS RWY 01R U/S</notam_text>
+      <notam_raw>B1554/26 NOTAMR B1489/26
+ Q) ENOR/QIUAS/I /NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611211013 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) ILS RWY 01R U/S</notam_raw>
+      <notam_nrc>NOTAMR</notam_nrc>
+      <notam_qcode>QIUAS</notam_qcode>
+      <notam_qcode_category>Approach Procedures</notam_qcode_category>
+      <notam_qcode_subject>ILS Category III</notam_qcode_subject>
+      <notam_qcode_status>Unserviceable</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+    <notam>
+      <source_id>I</source_id>
+      <account_id>ENGMYNYX</account_id>
+      <notam_id>B1553/26</notam_id>
+      <location_id>ENGM</location_id>
+      <location_icao>ENGM</location_icao>
+      <location_name>GARDERMOEN</location_name>
+      <location_type>Airport</location_type>
+      <date_created>2026-11-21T10:00:00Z</date_created>
+      <date_effective>2026-11-21T09:56:00Z</date_effective>
+      <date_expire>2026-11-27T05:00:00Z</date_expire>
+      <date_expire_is_estimated/>
+      <date_modified>2026-11-21T10:01:00Z</date_modified>
+      <notam_schedule>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500</notam_schedule>
+      <notam_html>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500&lt;br&gt;APCH LGT SYSTEM &lt;b&gt;RWY 01R&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt; DUE &lt;b&gt;WIP&lt;/b&gt;</notam_html>
+      <notam_text>21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+APCH LGT SYSTEM RWY 01R U/S DUE WIP</notam_text>
+      <notam_raw>B1553/26 NOTAMR B1377/26
+ Q) ENOR/QLAAS/IV/NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611210956 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) APCH LGT SYSTEM RWY 01R U/S DUE WIP</notam_raw>
+      <notam_nrc>NOTAMR</notam_nrc>
+      <notam_qcode>QLAAS</notam_qcode>
+      <notam_qcode_category>Runway</notam_qcode_category>
+      <notam_qcode_subject>Approach lighting system</notam_qcode_subject>
+      <notam_qcode_status>Unserviceable</notam_qcode_status>
+      <notam_is_obstacle/>
+    </notam>
+  </destination>
+  <alternate>
+    <icao_code>ENTO</icao_code>
+    <iata_code>TRF</iata_code>
+    <faa_code/>
+    <icao_region>EN</icao_region>
+    <elevation>286</elevation>
+    <pos_lat>59.186667</pos_lat>
+    <pos_long>10.258611</pos_long>
+    <name>TORP</name>
+    <timezone>1</timezone>
+    <plan_rwy>36</plan_rwy>
+    <trans_alt>07000</trans_alt>
+    <trans_level>08000</trans_level>
+    <cruise_altitude>18000</cruise_altitude>
+    <distance>115</distance>
+    <gc_distance>66</gc_distance>
+    <air_distance>117</air_distance>
+    <track_true>202</track_true>
+    <track_mag>198</track_mag>
+    <tas>305</tas>
+    <gs>300</gs>
+    <avg_wind_comp>M005</avg_wind_comp>
+    <avg_wind_dir>127</avg_wind_dir>
+    <avg_wind_spd>012</avg_wind_spd>
+    <avg_tropopause>33200</avg_tropopause>
+    <avg_tdv>M07</avg_tdv>
+    <ete>1762</ete>
+    <burn>1194</burn>
+    <route>VIPA1A VIPPA DCT TOR DCT</route>
+    <route_ifps>VIPPA1A VIPPA DCT TOR DCT</route_ifps>
+    <metar>ENTO 260920Z 01007KT CAVOK M08/M10 Q1030 NOSIG</metar>
+    <metar_time>2026-11-26T09:20:00Z</metar_time>
+    <metar_category>vfr</metar_category>
+    <metar_visibility>9650</metar_visibility>
+    <metar_ceiling>9999</metar_ceiling>
+    <taf>ENTO 260500Z 2606/2706 36008KT CAVOK
+PROB40 2620/2706 BKN012</taf>
+    <taf_time>2026-11-26T05:00:00Z</taf_time>
+    <atis>
+      <network>sayintentions</network>
+      <issued>2026-11-26T09:20:00Z</issued>
+      <letter>B</letter>
+      <phonetic>BRAVO</phonetic>
+      <type>DEP/ARR</type>
+      <message>SANDEFJORD ARPT, INFO BRAVO. 0920Z. EXPECT ILS APCH. ARVG AND DPTG RWY 35. WIND 010 AT 7. CAVOK. TEMP -8, DP -10. QNH 1030. TRL 80. PAVEMENT MARKING MAINT IS IN PROGRESS NEAR THE MILITARY RAMP. ADVS ON INITIAL CTC YOU HAVE INFO BRAVO.</message>
+    </atis>
+    <notam/>
+  </alternate>
+  <alternate_navlog>
+    <fix>
+      <ident>GM436</ident>
+      <name>GM436</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.256944</pos_lat>
+      <pos_long>11.115000</pos_long>
+      <stage>CLB</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>3</distance>
+      <track_true>015</track_true>
+      <track_mag>010</track_mag>
+      <heading_true>016</heading_true>
+      <heading_mag>011</heading_mag>
+      <altitude_feet>3800</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>260</true_airspeed>
+      <mach>0.4</mach>
+      <mach_thousandths>0.4</mach_thousandths>
+      <wind_component>-1</wind_component>
+      <groundspeed>259</groundspeed>
+      <time_leg>114</time_leg>
+      <time_total>114</time_total>
+      <fuel_flow>6499</fuel_flow>
+      <fuel_leg>229</fuel_leg>
+      <fuel_totalused>229</fuel_totalused>
+      <fuel_min_onboard>1951</fuel_min_onboard>
+      <fuel_plan_onboard>2829</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-9</oat_isa_dev>
+      <wind_dir>085</wind_dir>
+      <wind_spd>04</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34100</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>GM437</ident>
+      <name>GM437</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.288333</pos_lat>
+      <pos_long>11.105556</pos_long>
+      <stage>CLB</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>2</distance>
+      <track_true>351</track_true>
+      <track_mag>346</track_mag>
+      <heading_true>352</heading_true>
+      <heading_mag>347</heading_mag>
+      <altitude_feet>5800</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>269</true_airspeed>
+      <mach>0.41</mach>
+      <mach_thousandths>0.41</mach_thousandths>
+      <wind_component>1</wind_component>
+      <groundspeed>270</groundspeed>
+      <time_leg>28</time_leg>
+      <time_total>142</time_total>
+      <fuel_flow>6549</fuel_flow>
+      <fuel_leg>57</fuel_leg>
+      <fuel_totalused>286</fuel_totalused>
+      <fuel_min_onboard>1894</fuel_min_onboard>
+      <fuel_plan_onboard>2772</fuel_plan_onboard>
+      <oat>-3</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>094</wind_dir>
+      <wind_spd>05</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34100</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>GM439</ident>
+      <name>GM439</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.325000</pos_lat>
+      <pos_long>10.800000</pos_long>
+      <stage>CLB</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>9</distance>
+      <track_true>283</track_true>
+      <track_mag>278</track_mag>
+      <heading_true>282</heading_true>
+      <heading_mag>277</heading_mag>
+      <altitude_feet>13700</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>342</true_airspeed>
+      <mach>0.54</mach>
+      <mach_thousandths>0.54</mach_thousandths>
+      <wind_component>11</wind_component>
+      <groundspeed>353</groundspeed>
+      <time_leg>130</time_leg>
+      <time_total>272</time_total>
+      <fuel_flow>6522</fuel_flow>
+      <fuel_leg>239</fuel_leg>
+      <fuel_totalused>525</fuel_totalused>
+      <fuel_min_onboard>1655</fuel_min_onboard>
+      <fuel_plan_onboard>2533</fuel_plan_onboard>
+      <oat>-17</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>135</wind_dir>
+      <wind_spd>13</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34100</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>TOC</ident>
+      <name>TOP OF CLIMB</name>
+      <type>ltlg</type>
+      <icao_region/>
+      <region_code/>
+      <frequency/>
+      <pos_lat>60.211861</pos_lat>
+      <pos_long>10.658086</pos_long>
+      <stage>CLB</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>8</distance>
+      <track_true>211</track_true>
+      <track_mag>208</track_mag>
+      <heading_true>208</heading_true>
+      <heading_mag>205</heading_mag>
+      <altitude_feet>18000</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>366</true_airspeed>
+      <mach>0.59</mach>
+      <mach_thousandths>0.59</mach_thousandths>
+      <wind_component>-7</wind_component>
+      <groundspeed>359</groundspeed>
+      <time_leg>86</time_leg>
+      <time_total>358</time_total>
+      <fuel_flow>6453</fuel_flow>
+      <fuel_leg>140</fuel_leg>
+      <fuel_totalused>665</fuel_totalused>
+      <fuel_min_onboard>1515</fuel_min_onboard>
+      <fuel_plan_onboard>2393</fuel_plan_onboard>
+      <oat>-27</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>143</wind_dir>
+      <wind_spd>18</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34100</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>GM614</ident>
+      <name>GM614</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.164167</pos_lat>
+      <pos_long>10.598611</pos_long>
+      <stage>CRZ</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>3</distance>
+      <track_true>211</track_true>
+      <track_mag>206</track_mag>
+      <heading_true>208</heading_true>
+      <heading_mag>203</heading_mag>
+      <altitude_feet>18000</altitude_feet>
+      <ind_airspeed>236</ind_airspeed>
+      <true_airspeed>305</true_airspeed>
+      <mach>0.5</mach>
+      <mach_thousandths>0.498</mach_thousandths>
+      <wind_component>-7</wind_component>
+      <groundspeed>298</groundspeed>
+      <time_leg>36</time_leg>
+      <time_total>394</time_total>
+      <fuel_flow>1890</fuel_flow>
+      <fuel_leg>19</fuel_leg>
+      <fuel_totalused>684</fuel_totalused>
+      <fuel_min_onboard>1496</fuel_min_onboard>
+      <fuel_plan_onboard>2374</fuel_plan_onboard>
+      <oat>-27</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>143</wind_dir>
+      <wind_spd>18</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34100</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>TOD</ident>
+      <name>TOP OF DESCENT</name>
+      <type>ltlg</type>
+      <icao_region/>
+      <region_code/>
+      <frequency/>
+      <pos_lat>59.622620</pos_lat>
+      <pos_long>10.411392</pos_long>
+      <stage>CRZ</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>33</distance>
+      <track_true>189</track_true>
+      <track_mag>186</track_mag>
+      <heading_true>187</heading_true>
+      <heading_mag>184</heading_mag>
+      <altitude_feet>18000</altitude_feet>
+      <ind_airspeed>237</ind_airspeed>
+      <true_airspeed>305</true_airspeed>
+      <mach>0.5</mach>
+      <mach_thousandths>0.499</mach_thousandths>
+      <wind_component>-13</wind_component>
+      <groundspeed>292</groundspeed>
+      <time_leg>406</time_leg>
+      <time_total>800</time_total>
+      <fuel_flow>1913</fuel_flow>
+      <fuel_leg>216</fuel_leg>
+      <fuel_totalused>900</fuel_totalused>
+      <fuel_min_onboard>1280</fuel_min_onboard>
+      <fuel_plan_onboard>2158</fuel_plan_onboard>
+      <oat>-27</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>148</wind_dir>
+      <wind_spd>17</wind_spd>
+      <shear>6</shear>
+      <tropopause_feet>33300</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>NANON</ident>
+      <name>NANON</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>59.588642</pos_lat>
+      <pos_long>10.399850</pos_long>
+      <stage>DSC</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>2</distance>
+      <track_true>189</track_true>
+      <track_mag>184</track_mag>
+      <heading_true>187</heading_true>
+      <heading_mag>182</heading_mag>
+      <altitude_feet>17400</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>363</true_airspeed>
+      <mach>0.59</mach>
+      <mach_thousandths>0.59</mach_thousandths>
+      <wind_component>-13</wind_component>
+      <groundspeed>350</groundspeed>
+      <time_leg>27</time_leg>
+      <time_total>827</time_total>
+      <fuel_flow>1398</fuel_flow>
+      <fuel_leg>7</fuel_leg>
+      <fuel_totalused>907</fuel_totalused>
+      <fuel_min_onboard>1273</fuel_min_onboard>
+      <fuel_plan_onboard>2151</fuel_plan_onboard>
+      <oat>-25</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>149</wind_dir>
+      <wind_spd>17</wind_spd>
+      <shear>6</shear>
+      <tropopause_feet>33300</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>NEDZA</ident>
+      <name>NEDZA</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>59.169111</pos_lat>
+      <pos_long>10.259267</pos_long>
+      <stage>DSC</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>26</distance>
+      <track_true>189</track_true>
+      <track_mag>185</track_mag>
+      <heading_true>186</heading_true>
+      <heading_mag>182</heading_mag>
+      <altitude_feet>9200</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-3</wind_component>
+      <groundspeed>281</groundspeed>
+      <time_leg>355</time_leg>
+      <time_total>1182</time_total>
+      <fuel_flow>1408</fuel_flow>
+      <fuel_leg>92</fuel_leg>
+      <fuel_totalused>999</fuel_totalused>
+      <fuel_min_onboard>1181</fuel_min_onboard>
+      <fuel_plan_onboard>2059</fuel_plan_onboard>
+      <oat>-9</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>110</wind_dir>
+      <wind_spd>15</wind_spd>
+      <shear>5</shear>
+      <tropopause_feet>32700</tropopause_feet>
+      <ground_height>84</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>VIPPA</ident>
+      <name>VIPPA</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>58.942500</pos_lat>
+      <pos_long>10.228611</pos_long>
+      <stage>DSC</stage>
+      <via_airway>VIPA1A</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>14</distance>
+      <track_true>183</track_true>
+      <track_mag>179</track_mag>
+      <heading_true>181</heading_true>
+      <heading_mag>177</heading_mag>
+      <altitude_feet>4700</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>264</true_airspeed>
+      <mach>0.41</mach>
+      <mach_thousandths>0.41</mach_thousandths>
+      <wind_component>0</wind_component>
+      <groundspeed>264</groundspeed>
+      <time_leg>191</time_leg>
+      <time_total>1373</time_total>
+      <fuel_flow>1403</fuel_flow>
+      <fuel_leg>49</fuel_leg>
+      <fuel_totalused>1048</fuel_totalused>
+      <fuel_min_onboard>1132</fuel_min_onboard>
+      <fuel_plan_onboard>2010</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-8</oat_isa_dev>
+      <wind_dir>089</wind_dir>
+      <wind_spd>07</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>32700</tropopause_feet>
+      <ground_height>84</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>TOR</ident>
+      <name>TORP</name>
+      <type>vor</type>
+      <icao_region>EN</icao_region>
+      <region_code/>
+      <frequency>113.85</frequency>
+      <pos_lat>59.169111</pos_lat>
+      <pos_long>10.259267</pos_long>
+      <stage>DSC</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>14</distance>
+      <track_true>003</track_true>
+      <track_mag>358</track_mag>
+      <heading_true>004</heading_true>
+      <heading_mag>359</heading_mag>
+      <altitude_feet>2800</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>255</true_airspeed>
+      <mach>0.39</mach>
+      <mach_thousandths>0.39</mach_thousandths>
+      <wind_component>-4</wind_component>
+      <groundspeed>251</groundspeed>
+      <time_leg>191</time_leg>
+      <time_total>1564</time_total>
+      <fuel_flow>1391</fuel_flow>
+      <fuel_leg>49</fuel_leg>
+      <fuel_totalused>1097</fuel_totalused>
+      <fuel_min_onboard>1083</fuel_min_onboard>
+      <fuel_plan_onboard>1961</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-11</oat_isa_dev>
+      <wind_dir>053</wind_dir>
+      <wind_spd>06</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>32700</tropopause_feet>
+      <ground_height>84</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+    <fix>
+      <ident>ENTO</ident>
+      <name>TORP</name>
+      <type>apt</type>
+      <icao_region>EN</icao_region>
+      <region_code/>
+      <frequency/>
+      <pos_lat>59.186667</pos_lat>
+      <pos_long>10.258611</pos_long>
+      <stage>DSC</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>1</distance>
+      <track_true>358</track_true>
+      <track_mag>354</track_mag>
+      <heading_true>359</heading_true>
+      <heading_mag>355</heading_mag>
+      <altitude_feet>2800</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>255</true_airspeed>
+      <mach>0.39</mach>
+      <mach_thousandths>0.39</mach_thousandths>
+      <wind_component>-3</wind_component>
+      <groundspeed>252</groundspeed>
+      <time_leg>198</time_leg>
+      <time_total>1762</time_total>
+      <fuel_flow>1390</fuel_flow>
+      <fuel_leg>97</fuel_leg>
+      <fuel_totalused>1194</fuel_totalused>
+      <fuel_min_onboard>986</fuel_min_onboard>
+      <fuel_plan_onboard>1864</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-11</oat_isa_dev>
+      <wind_dir>054</wind_dir>
+      <wind_spd>06</wind_spd>
+      <shear>1</shear>
+      <tropopause_feet>32700</tropopause_feet>
+      <ground_height>84</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+    </fix>
+  </alternate_navlog>
+  <takeoff_altn/>
+  <enroute_altn/>
+  <enroute_station/>
+  <navlog>
+    <fix>
+      <ident>ATBOL</ident>
+      <name>ATBOL</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENAL</region_code>
+      <frequency/>
+      <pos_lat>62.499392</pos_lat>
+      <pos_long>5.832631</pos_long>
+      <stage>CLB</stage>
+      <via_airway>GIGI1F</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>9</distance>
+      <track_true>244</track_true>
+      <track_mag>243</track_mag>
+      <heading_true>240</heading_true>
+      <heading_mag>238</heading_mag>
+      <altitude_feet>10200</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>323</true_airspeed>
+      <mach>0.51</mach>
+      <mach_thousandths>0.51</mach_thousandths>
+      <wind_component>-15</wind_component>
+      <groundspeed>308</groundspeed>
+      <time_leg>215</time_leg>
+      <time_total>215</time_total>
+      <fuel_flow>6675</fuel_flow>
+      <fuel_leg>442</fuel_leg>
+      <fuel_totalused>442</fuel_totalused>
+      <fuel_min_onboard>4177</fuel_min_onboard>
+      <fuel_plan_onboard>5055</fuel_plan_onboard>
+      <oat>-11</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>185</wind_dir>
+      <wind_spd>27</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>31800</tropopause_feet>
+      <ground_height>1806</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+      <mora>3300</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>137</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-7</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>171</wind_dir>
+          <wind_spd>6</wind_spd>
+          <oat>-3</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>186</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-11</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>183</wind_dir>
+          <wind_spd>33</wind_spd>
+          <oat>-18</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>178</wind_dir>
+          <wind_spd>41</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>176</wind_dir>
+          <wind_spd>37</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>192</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-54</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>242</wind_dir>
+          <wind_spd>10</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>323</wind_dir>
+          <wind_spd>31</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>AL605</ident>
+      <name>AL605</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENAL</region_code>
+      <frequency/>
+      <pos_lat>62.409247</pos_lat>
+      <pos_long>5.924600</pos_long>
+      <stage>CLB</stage>
+      <via_airway>GIGI1F</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>6</distance>
+      <track_true>154</track_true>
+      <track_mag>152</track_mag>
+      <heading_true>157</heading_true>
+      <heading_mag>154</heading_mag>
+      <altitude_feet>13500</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>341</true_airspeed>
+      <mach>0.54</mach>
+      <mach_thousandths>0.54</mach_thousandths>
+      <wind_component>-28</wind_component>
+      <groundspeed>313</groundspeed>
+      <time_leg>68</time_leg>
+      <time_total>283</time_total>
+      <fuel_flow>6669</fuel_flow>
+      <fuel_leg>118</fuel_leg>
+      <fuel_totalused>560</fuel_totalused>
+      <fuel_min_onboard>4059</fuel_min_onboard>
+      <fuel_plan_onboard>4937</fuel_plan_onboard>
+      <oat>-17</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>184</wind_dir>
+      <wind_spd>32</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>31800</tropopause_feet>
+      <ground_height>1806</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4000</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>137</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-7</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>171</wind_dir>
+          <wind_spd>6</wind_spd>
+          <oat>-3</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>186</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-11</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>183</wind_dir>
+          <wind_spd>33</wind_spd>
+          <oat>-18</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>178</wind_dir>
+          <wind_spd>41</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>176</wind_dir>
+          <wind_spd>37</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>192</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-54</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>243</wind_dir>
+          <wind_spd>10</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>323</wind_dir>
+          <wind_spd>31</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>BAXAB</ident>
+      <name>BAXAB</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>62.469981</pos_lat>
+      <pos_long>6.219431</pos_long>
+      <stage>CLB</stage>
+      <via_airway>GIGI1F</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>9</distance>
+      <track_true>065</track_true>
+      <track_mag>063</track_mag>
+      <heading_true>071</heading_true>
+      <heading_mag>068</heading_mag>
+      <altitude_feet>18000</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>366</true_airspeed>
+      <mach>0.59</mach>
+      <mach_thousandths>0.59</mach_thousandths>
+      <wind_component>14</wind_component>
+      <groundspeed>380</groundspeed>
+      <time_leg>97</time_leg>
+      <time_total>380</time_total>
+      <fuel_flow>6603</fuel_flow>
+      <fuel_leg>160</fuel_leg>
+      <fuel_totalused>720</fuel_totalused>
+      <fuel_min_onboard>3899</fuel_min_onboard>
+      <fuel_plan_onboard>4777</fuel_plan_onboard>
+      <oat>-27</oat>
+      <oat_isa_dev>-6</oat_isa_dev>
+      <wind_dir>178</wind_dir>
+      <wind_spd>41</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>31800</tropopause_feet>
+      <ground_height>1806</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4500</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>137</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-7</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>171</wind_dir>
+          <wind_spd>6</wind_spd>
+          <oat>-3</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>186</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-11</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>183</wind_dir>
+          <wind_spd>33</wind_spd>
+          <oat>-18</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>179</wind_dir>
+          <wind_spd>41</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>176</wind_dir>
+          <wind_spd>36</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>192</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-54</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>245</wind_dir>
+          <wind_spd>10</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>323</wind_dir>
+          <wind_spd>31</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>AL607</ident>
+      <name>AL607</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENAL</region_code>
+      <frequency/>
+      <pos_lat>62.502425</pos_lat>
+      <pos_long>6.378678</pos_long>
+      <stage>CLB</stage>
+      <via_airway>GIGI1F</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>5</distance>
+      <track_true>066</track_true>
+      <track_mag>063</track_mag>
+      <heading_true>071</heading_true>
+      <heading_mag>068</heading_mag>
+      <altitude_feet>20400</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>380</true_airspeed>
+      <mach>0.62</mach>
+      <mach_thousandths>0.62</mach_thousandths>
+      <wind_component>15</wind_component>
+      <groundspeed>395</groundspeed>
+      <time_leg>58</time_leg>
+      <time_total>438</time_total>
+      <fuel_flow>6545</fuel_flow>
+      <fuel_leg>85</fuel_leg>
+      <fuel_totalused>805</fuel_totalused>
+      <fuel_min_onboard>3814</fuel_min_onboard>
+      <fuel_plan_onboard>4692</fuel_plan_onboard>
+      <oat>-33</oat>
+      <oat_isa_dev>-7</oat_isa_dev>
+      <wind_dir>182</wind_dir>
+      <wind_spd>38</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33400</tropopause_feet>
+      <ground_height>0</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4500</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>141</wind_dir>
+          <wind_spd>7</wind_spd>
+          <oat>1</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>197</wind_dir>
+          <wind_spd>8</wind_spd>
+          <oat>-3</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>196</wind_dir>
+          <wind_spd>26</wind_spd>
+          <oat>-11</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>189</wind_dir>
+          <wind_spd>31</wind_spd>
+          <oat>-18</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>182</wind_dir>
+          <wind_spd>38</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>186</wind_dir>
+          <wind_spd>36</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>210</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-54</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>233</wind_dir>
+          <wind_spd>14</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>309</wind_dir>
+          <wind_spd>24</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>318</wind_dir>
+          <wind_spd>29</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GIGIR</ident>
+      <name>GIGIR</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>62.210639</pos_lat>
+      <pos_long>7.378639</pos_long>
+      <stage>CLB</stage>
+      <via_airway>GIGI1F</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>33</distance>
+      <track_true>121</track_true>
+      <track_mag>119</track_mag>
+      <heading_true>124</heading_true>
+      <heading_mag>121</heading_mag>
+      <altitude_feet>29900</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>446</true_airspeed>
+      <mach>0.77</mach>
+      <mach_thousandths>0.77</mach_thousandths>
+      <wind_component>-12</wind_component>
+      <groundspeed>434</groundspeed>
+      <time_leg>278</time_leg>
+      <time_total>716</time_total>
+      <fuel_flow>6122</fuel_flow>
+      <fuel_leg>346</fuel_leg>
+      <fuel_totalused>1151</fuel_totalused>
+      <fuel_min_onboard>3468</fuel_min_onboard>
+      <fuel_plan_onboard>4346</fuel_plan_onboard>
+      <oat>-55</oat>
+      <oat_isa_dev>-10</oat_isa_dev>
+      <wind_dir>187</wind_dir>
+      <wind_spd>28</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>32900</tropopause_feet>
+      <ground_height>2927</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>8100</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>5</wind_spd>
+          <oat>-3</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>170</wind_dir>
+          <wind_spd>5</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>191</wind_dir>
+          <wind_spd>19</wind_spd>
+          <oat>-11</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>184</wind_dir>
+          <wind_spd>28</wind_spd>
+          <oat>-18</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>178</wind_dir>
+          <wind_spd>32</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>179</wind_dir>
+          <wind_spd>31</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>188</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>233</wind_dir>
+          <wind_spd>7</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>24</wind_spd>
+          <oat>-58</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>325</wind_dir>
+          <wind_spd>32</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>TOC</ident>
+      <name>TOP OF CLIMB</name>
+      <type>ltlg</type>
+      <icao_region/>
+      <region_code/>
+      <frequency/>
+      <pos_lat>61.944572</pos_lat>
+      <pos_long>8.281823</pos_long>
+      <stage>CLB</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>30</distance>
+      <track_true>121</track_true>
+      <track_mag>118</track_mag>
+      <heading_true>122</heading_true>
+      <heading_mag>119</heading_mag>
+      <altitude_feet>35000</altitude_feet>
+      <ind_airspeed>264</ind_airspeed>
+      <true_airspeed>444</true_airspeed>
+      <mach>0.78</mach>
+      <mach_thousandths>0.78</mach_thousandths>
+      <wind_component>5</wind_component>
+      <groundspeed>449</groundspeed>
+      <time_leg>241</time_leg>
+      <time_total>957</time_total>
+      <fuel_flow>5427</fuel_flow>
+      <fuel_leg>252</fuel_leg>
+      <fuel_totalused>1403</fuel_totalused>
+      <fuel_min_onboard>3216</fuel_min_onboard>
+      <fuel_plan_onboard>4094</fuel_plan_onboard>
+      <oat>-60</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>243</wind_dir>
+      <wind_spd>09</wind_spd>
+      <shear>6</shear>
+      <tropopause_feet>33700</tropopause_feet>
+      <ground_height>4206</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>8900</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>159</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-5</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>150</wind_dir>
+          <wind_spd>5</wind_spd>
+          <oat>-1</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>197</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>187</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>180</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>183</wind_dir>
+          <wind_spd>24</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>184</wind_dir>
+          <wind_spd>34</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>218</wind_dir>
+          <wind_spd>11</wind_spd>
+          <oat>-60</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>322</wind_dir>
+          <wind_spd>32</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>KEMIV</ident>
+      <name>KEMIV</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>61.899328</pos_lat>
+      <pos_long>8.431908</pos_long>
+      <stage>CRZ</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>5</distance>
+      <track_true>122</track_true>
+      <track_mag>121</track_mag>
+      <heading_true>123</heading_true>
+      <heading_mag>121</heading_mag>
+      <altitude_feet>35000</altitude_feet>
+      <ind_airspeed>255</ind_airspeed>
+      <true_airspeed>429</true_airspeed>
+      <mach>0.75</mach>
+      <mach_thousandths>0.755</mach_thousandths>
+      <wind_component>5</wind_component>
+      <groundspeed>434</groundspeed>
+      <time_leg>41</time_leg>
+      <time_total>998</time_total>
+      <fuel_flow>2118</fuel_flow>
+      <fuel_leg>24</fuel_leg>
+      <fuel_totalused>1427</fuel_totalused>
+      <fuel_min_onboard>3192</fuel_min_onboard>
+      <fuel_plan_onboard>4070</fuel_plan_onboard>
+      <oat>-60</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>246</wind_dir>
+      <wind_spd>09</wind_spd>
+      <shear>6</shear>
+      <tropopause_feet>33700</tropopause_feet>
+      <ground_height>4206</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>9100</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>159</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-5</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>150</wind_dir>
+          <wind_spd>5</wind_spd>
+          <oat>-1</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>197</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>187</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>180</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>183</wind_dir>
+          <wind_spd>24</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>184</wind_dir>
+          <wind_spd>34</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>218</wind_dir>
+          <wind_spd>11</wind_spd>
+          <oat>-60</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>315</wind_dir>
+          <wind_spd>21</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>322</wind_dir>
+          <wind_spd>32</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>TOD</ident>
+      <name>TOP OF DESCENT</name>
+      <type>ltlg</type>
+      <icao_region/>
+      <region_code/>
+      <frequency/>
+      <pos_lat>61.329262</pos_lat>
+      <pos_long>10.243188</pos_long>
+      <stage>CRZ</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>62</distance>
+      <track_true>122</track_true>
+      <track_mag>119</track_mag>
+      <heading_true>123</heading_true>
+      <heading_mag>119</heading_mag>
+      <altitude_feet>35000</altitude_feet>
+      <ind_airspeed>255</ind_airspeed>
+      <true_airspeed>428</true_airspeed>
+      <mach>0.76</mach>
+      <mach_thousandths>0.756</mach_thousandths>
+      <wind_component>-5</wind_component>
+      <groundspeed>423</groundspeed>
+      <time_leg>527</time_leg>
+      <time_total>1525</time_total>
+      <fuel_flow>2142</fuel_flow>
+      <fuel_leg>314</fuel_leg>
+      <fuel_totalused>1741</fuel_totalused>
+      <fuel_min_onboard>2878</fuel_min_onboard>
+      <fuel_plan_onboard>3756</fuel_plan_onboard>
+      <oat>-62</oat>
+      <oat_isa_dev>-7</oat_isa_dev>
+      <wind_dir>185</wind_dir>
+      <wind_spd>10</wind_spd>
+      <shear>5</shear>
+      <tropopause_feet>33800</tropopause_feet>
+      <ground_height>2298</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>9100</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>327</wind_dir>
+          <wind_spd>1</wind_spd>
+          <oat>-4</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>194</wind_dir>
+          <wind_spd>7</wind_spd>
+          <oat>-1</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>161</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>169</wind_dir>
+          <wind_spd>15</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>170</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>176</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>170</wind_dir>
+          <wind_spd>19</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>175</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-63</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>321</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-60</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>326</wind_dir>
+          <wind_spd>28</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>BELGU</ident>
+      <name>BELGU</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENRT</region_code>
+      <frequency/>
+      <pos_lat>61.212500</pos_lat>
+      <pos_long>10.597222</pos_long>
+      <stage>DSC</stage>
+      <via_airway>DCT</via_airway>
+      <is_sid_star>0</is_sid_star>
+      <sid_star_altitude/>
+      <distance>12</distance>
+      <track_true>124</track_true>
+      <track_mag>122</track_mag>
+      <heading_true>125</heading_true>
+      <heading_mag>122</heading_mag>
+      <altitude_feet>29900</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>446</true_airspeed>
+      <mach>0.77</mach>
+      <mach_thousandths>0.77</mach_thousandths>
+      <wind_component>-8</wind_component>
+      <groundspeed>438</groundspeed>
+      <time_leg>154</time_leg>
+      <time_total>1679</time_total>
+      <fuel_flow>1316</fuel_flow>
+      <fuel_leg>32</fuel_leg>
+      <fuel_totalused>1773</fuel_totalused>
+      <fuel_min_onboard>2846</fuel_min_onboard>
+      <fuel_plan_onboard>3724</fuel_plan_onboard>
+      <oat>-55</oat>
+      <oat_isa_dev>-10</oat_isa_dev>
+      <wind_dir>165</wind_dir>
+      <wind_spd>11</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34200</tropopause_feet>
+      <ground_height>1664</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>5700</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>32</wind_dir>
+          <wind_spd>1</wind_spd>
+          <oat>-5</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>204</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-1</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>149</wind_dir>
+          <wind_spd>9</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>165</wind_dir>
+          <wind_spd>11</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>167</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>177</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>165</wind_dir>
+          <wind_spd>11</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>177</wind_dir>
+          <wind_spd>14</wind_spd>
+          <oat>-63</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>320</wind_dir>
+          <wind_spd>15</wind_spd>
+          <oat>-60</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>326</wind_dir>
+          <wind_spd>26</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>VANUK</ident>
+      <name>VANUK</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.888889</pos_lat>
+      <pos_long>10.473611</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>20</distance>
+      <track_true>190</track_true>
+      <track_mag>186</track_mag>
+      <heading_true>189</heading_true>
+      <heading_mag>184</heading_mag>
+      <altitude_feet>22300</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>393</true_airspeed>
+      <mach>0.65</mach>
+      <mach_thousandths>0.65</mach_thousandths>
+      <wind_component>-16</wind_component>
+      <groundspeed>377</groundspeed>
+      <time_leg>257</time_leg>
+      <time_total>1936</time_total>
+      <fuel_flow>1399</fuel_flow>
+      <fuel_leg>54</fuel_leg>
+      <fuel_totalused>1827</fuel_totalused>
+      <fuel_min_onboard>2792</fuel_min_onboard>
+      <fuel_plan_onboard>3670</fuel_plan_onboard>
+      <oat>-37</oat>
+      <oat_isa_dev>-7</oat_isa_dev>
+      <wind_dir>172</wind_dir>
+      <wind_spd>17</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33700</tropopause_feet>
+      <ground_height>2298</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+      <mora>5700</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>327</wind_dir>
+          <wind_spd>1</wind_spd>
+          <oat>-4</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>194</wind_dir>
+          <wind_spd>7</wind_spd>
+          <oat>-1</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>161</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>169</wind_dir>
+          <wind_spd>15</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>171</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>177</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>171</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>176</wind_dir>
+          <wind_spd>15</wind_spd>
+          <oat>-63</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>322</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-60</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>326</wind_dir>
+          <wind_spd>28</wind_spd>
+          <oat>-59</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM456</ident>
+      <name>GM456</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.435667</pos_lat>
+      <pos_long>10.305250</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude>-12000</sid_star_altitude>
+      <distance>28</distance>
+      <track_true>190</track_true>
+      <track_mag>186</track_mag>
+      <heading_true>188</heading_true>
+      <heading_mag>183</heading_mag>
+      <altitude_feet>12000</altitude_feet>
+      <ind_airspeed>280</ind_airspeed>
+      <true_airspeed>333</true_airspeed>
+      <mach>0.53</mach>
+      <mach_thousandths>0.53</mach_thousandths>
+      <wind_component>-10</wind_component>
+      <groundspeed>323</groundspeed>
+      <time_leg>360</time_leg>
+      <time_total>2296</time_total>
+      <fuel_flow>1433</fuel_flow>
+      <fuel_leg>76</fuel_leg>
+      <fuel_totalused>1903</fuel_totalused>
+      <fuel_min_onboard>2716</fuel_min_onboard>
+      <fuel_plan_onboard>3594</fuel_plan_onboard>
+      <oat>-14</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>140</wind_dir>
+      <wind_spd>15</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33300</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+      <mora>4500</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>11</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>129</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>148</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>14</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM400</ident>
+      <name>GM400</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.281025</pos_lat>
+      <pos_long>10.278583</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude>9000</sid_star_altitude>
+      <distance>9</distance>
+      <track_true>184</track_true>
+      <track_mag>180</track_mag>
+      <heading_true>182</heading_true>
+      <heading_mag>177</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-7</wind_component>
+      <groundspeed>277</groundspeed>
+      <time_leg>115</time_leg>
+      <time_total>2411</time_total>
+      <fuel_flow>1437</fuel_flow>
+      <fuel_leg>24</fuel_leg>
+      <fuel_totalused>1927</fuel_totalused>
+      <fuel_min_onboard>2692</fuel_min_onboard>
+      <fuel_plan_onboard>3570</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4400</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>11</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>129</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>148</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>14</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM402</ident>
+      <name>GM402</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.130306</pos_lat>
+      <pos_long>10.252833</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>9</distance>
+      <track_true>184</track_true>
+      <track_mag>180</track_mag>
+      <heading_true>182</heading_true>
+      <heading_mag>177</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-7</wind_component>
+      <groundspeed>277</groundspeed>
+      <time_leg>118</time_leg>
+      <time_total>2529</time_total>
+      <fuel_flow>1436</fuel_flow>
+      <fuel_leg>73</fuel_leg>
+      <fuel_totalused>2000</fuel_totalused>
+      <fuel_min_onboard>2619</fuel_min_onboard>
+      <fuel_plan_onboard>3497</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4300</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>12</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>148</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM405</ident>
+      <name>GM405</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>60.027056</pos_lat>
+      <pos_long>10.178500</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>7</distance>
+      <track_true>199</track_true>
+      <track_mag>195</track_mag>
+      <heading_true>197</heading_true>
+      <heading_mag>192</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-4</wind_component>
+      <groundspeed>280</groundspeed>
+      <time_leg>91</time_leg>
+      <time_total>2620</time_total>
+      <fuel_flow>1436</fuel_flow>
+      <fuel_leg>56</fuel_leg>
+      <fuel_totalused>2056</fuel_totalused>
+      <fuel_min_onboard>2563</fuel_min_onboard>
+      <fuel_plan_onboard>3441</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>2000,4000,6000,8000,10000,12000,14000,16000,18000,20000,22000,24000,26000,28000,30000,32000,34000,36000,38000,40000,43000,47000,51000,55000,59000,63000,67000</fir_valid_levels>
+      <mora>4300</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>12</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>149</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM406</ident>
+      <name>GM406</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>59.917250</pos_lat>
+      <pos_long>10.180472</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>7</distance>
+      <track_true>179</track_true>
+      <track_mag>175</track_mag>
+      <heading_true>177</heading_true>
+      <heading_mag>172</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-8</wind_component>
+      <groundspeed>276</groundspeed>
+      <time_leg>92</time_leg>
+      <time_total>2712</time_total>
+      <fuel_flow>1435</fuel_flow>
+      <fuel_leg>57</fuel_leg>
+      <fuel_totalused>2113</fuel_totalused>
+      <fuel_min_onboard>2506</fuel_min_onboard>
+      <fuel_plan_onboard>3384</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4300</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>12</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>149</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM404</ident>
+      <name>GM404</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>59.814444</pos_lat>
+      <pos_long>10.256944</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>7</distance>
+      <track_true>159</track_true>
+      <track_mag>155</track_mag>
+      <heading_true>158</heading_true>
+      <heading_mag>153</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-10</wind_component>
+      <groundspeed>274</groundspeed>
+      <time_leg>93</time_leg>
+      <time_total>2805</time_total>
+      <fuel_flow>1435</fuel_flow>
+      <fuel_leg>57</fuel_leg>
+      <fuel_totalused>2170</fuel_totalused>
+      <fuel_min_onboard>2449</fuel_min_onboard>
+      <fuel_plan_onboard>3327</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>4000</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>12</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>149</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>152</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>161</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>GM455</ident>
+      <name>GM455</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>59.748833</pos_lat>
+      <pos_long>10.358917</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude>9000</sid_star_altitude>
+      <distance>5</distance>
+      <track_true>141</track_true>
+      <track_mag>137</track_mag>
+      <heading_true>140</heading_true>
+      <heading_mag>135</heading_mag>
+      <altitude_feet>9000</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>284</true_airspeed>
+      <mach>0.44</mach>
+      <mach_thousandths>0.44</mach_thousandths>
+      <wind_component>-12</wind_component>
+      <groundspeed>272</groundspeed>
+      <time_leg>67</time_leg>
+      <time_total>2872</time_total>
+      <fuel_flow>1435</fuel_flow>
+      <fuel_leg>41</fuel_leg>
+      <fuel_totalused>2211</fuel_totalused>
+      <fuel_min_onboard>2408</fuel_min_onboard>
+      <fuel_plan_onboard>3286</fuel_plan_onboard>
+      <oat>-8</oat>
+      <oat_isa_dev>-5</oat_isa_dev>
+      <wind_dir>128</wind_dir>
+      <wind_spd>12</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>33200</tropopause_feet>
+      <ground_height>943</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>3500</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>12</wind_dir>
+          <wind_spd>2</wind_spd>
+          <oat>-6</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>138</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>130</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>149</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>152</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>161</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-41</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>160</wind_dir>
+          <wind_spd>20</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>330</wind_dir>
+          <wind_spd>27</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>VALPU</ident>
+      <name>VALPU</name>
+      <type>wpt</type>
+      <icao_region>EN</icao_region>
+      <region_code>ENGM</region_code>
+      <frequency/>
+      <pos_lat>59.973611</pos_lat>
+      <pos_long>10.802417</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude>+5000</sid_star_altitude>
+      <distance>19</distance>
+      <track_true>044</track_true>
+      <track_mag>040</track_mag>
+      <heading_true>045</heading_true>
+      <heading_mag>040</heading_mag>
+      <altitude_feet>5100</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>266</true_airspeed>
+      <mach>0.41</mach>
+      <mach_thousandths>0.41</mach_thousandths>
+      <wind_component>-3</wind_component>
+      <groundspeed>263</groundspeed>
+      <time_leg>245</time_leg>
+      <time_total>3117</time_total>
+      <fuel_flow>1429</fuel_flow>
+      <fuel_leg>83</fuel_leg>
+      <fuel_totalused>2294</fuel_totalused>
+      <fuel_min_onboard>2325</fuel_min_onboard>
+      <fuel_plan_onboard>3203</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-7</oat_isa_dev>
+      <wind_dir>094</wind_dir>
+      <wind_spd>04</wind_spd>
+      <shear>0</shear>
+      <tropopause_feet>34000</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>3800</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>36</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-4</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>93</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>115</wind_dir>
+          <wind_spd>12</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>140</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>145</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>157</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>12</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>12</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>334</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>331</wind_dir>
+          <wind_spd>26</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+    <fix>
+      <ident>ENGM</ident>
+      <name>GARDERMOEN</name>
+      <type>apt</type>
+      <icao_region>EN</icao_region>
+      <region_code/>
+      <frequency/>
+      <pos_lat>60.202778</pos_lat>
+      <pos_long>11.083889</pos_long>
+      <stage>DSC</stage>
+      <via_airway>BELG3L</via_airway>
+      <is_sid_star>1</is_sid_star>
+      <sid_star_altitude/>
+      <distance>18</distance>
+      <track_true>031</track_true>
+      <track_mag>027</track_mag>
+      <heading_true>032</heading_true>
+      <heading_mag>027</heading_mag>
+      <altitude_feet>3200</altitude_feet>
+      <ind_airspeed>250</ind_airspeed>
+      <true_airspeed>257</true_airspeed>
+      <mach>0.4</mach>
+      <mach_thousandths>0.4</mach_thousandths>
+      <wind_component>-2</wind_component>
+      <groundspeed>255</groundspeed>
+      <time_leg>408</time_leg>
+      <time_total>3525</time_total>
+      <fuel_flow>1412</fuel_flow>
+      <fuel_leg>145</fuel_leg>
+      <fuel_totalused>2439</fuel_totalused>
+      <fuel_min_onboard>2180</fuel_min_onboard>
+      <fuel_plan_onboard>3058</fuel_plan_onboard>
+      <oat>-2</oat>
+      <oat_isa_dev>-11</oat_isa_dev>
+      <wind_dir>090</wind_dir>
+      <wind_spd>04</wind_spd>
+      <shear>1</shear>
+      <tropopause_feet>34000</tropopause_feet>
+      <ground_height>674</ground_height>
+      <fir>ENOR</fir>
+      <fir_units>N,F</fir_units>
+      <fir_valid_levels>1000,3000,5000,7000,9000,11000,13000,15000,17000,19000,21000,23000,25000,27000,29000,31000,33000,35000,37000,39000,41000,45000,49000,53000,57000,61000,65000,69000</fir_valid_levels>
+      <mora>3700</mora>
+      <wind_data>
+        <level>
+          <altitude>0</altitude>
+          <wind_dir>36</wind_dir>
+          <wind_spd>3</wind_spd>
+          <oat>-4</oat>
+        </level>
+        <level>
+          <altitude>5000</altitude>
+          <wind_dir>94</wind_dir>
+          <wind_spd>4</wind_spd>
+          <oat>-2</oat>
+        </level>
+        <level>
+          <altitude>10000</altitude>
+          <wind_dir>115</wind_dir>
+          <wind_spd>12</wind_spd>
+          <oat>-10</oat>
+        </level>
+        <level>
+          <altitude>14000</altitude>
+          <wind_dir>140</wind_dir>
+          <wind_spd>13</wind_spd>
+          <oat>-17</oat>
+        </level>
+        <level>
+          <altitude>18000</altitude>
+          <wind_dir>145</wind_dir>
+          <wind_spd>18</wind_spd>
+          <oat>-27</oat>
+        </level>
+        <level>
+          <altitude>24000</altitude>
+          <wind_dir>157</wind_dir>
+          <wind_spd>16</wind_spd>
+          <oat>-42</oat>
+        </level>
+        <level>
+          <altitude>30000</altitude>
+          <wind_dir>151</wind_dir>
+          <wind_spd>12</wind_spd>
+          <oat>-55</oat>
+        </level>
+        <level>
+          <altitude>34000</altitude>
+          <wind_dir>155</wind_dir>
+          <wind_spd>11</wind_spd>
+          <oat>-62</oat>
+        </level>
+        <level>
+          <altitude>39000</altitude>
+          <wind_dir>334</wind_dir>
+          <wind_spd>17</wind_spd>
+          <oat>-59</oat>
+        </level>
+        <level>
+          <altitude>45000</altitude>
+          <wind_dir>332</wind_dir>
+          <wind_spd>26</wind_spd>
+          <oat>-58</oat>
+        </level>
+      </wind_data>
+      <fir_crossing/>
+    </fix>
+  </navlog>
+  <etops/>
+  <tlr>
+    <takeoff>
+      <conditions>
+        <airport_icao>ENAL</airport_icao>
+        <planned_runway>24</planned_runway>
+        <planned_weight>62058</planned_weight>
+        <wind_direction>158</wind_direction>
+        <wind_speed>8</wind_speed>
+        <temperature>-1</temperature>
+        <altimeter>30.38</altimeter>
+        <surface_condition>wet</surface_condition>
+      </conditions>
+      <runway>
+        <identifier>06</identifier>
+        <length>2314</length>
+        <length_tora>2164</length_tora>
+        <length_toda>2314</length_toda>
+        <length_asda>2164</length_asda>
+        <length_lda>2014</length_lda>
+        <elevation>35</elevation>
+        <gradient>0.18</gradient>
+        <true_course>65</true_course>
+        <magnetic_course>64</magnetic_course>
+        <headwind_component>-1</headwind_component>
+        <crosswind_component>8</crosswind_component>
+        <ils_frequency/>
+        <flap_setting>5</flap_setting>
+        <thrust_setting>D-TO1</thrust_setting>
+        <bleed_setting>ON</bleed_setting>
+        <anti_ice_setting>ENG</anti_ice_setting>
+        <flex_temperature>33</flex_temperature>
+        <max_temperature>33</max_temperature>
+        <max_weight>67417</max_weight>
+        <limit_code>F</limit_code>
+        <limit_obstacle/>
+        <speeds_v1>128</speeds_v1>
+        <speeds_vr>134</speeds_vr>
+        <speeds_v2>143</speeds_v2>
+        <speeds_v2_id>2</speeds_v2_id>
+        <speeds_other>137</speeds_other>
+        <speeds_other_id>VREF40</speeds_other_id>
+        <thrust_value/>
+        <thrust_value_id/>
+        <distance_decide>1371</distance_decide>
+        <distance_reject>2157</distance_reject>
+        <distance_margin>7</distance_margin>
+        <distance_continue>2149</distance_continue>
+      </runway>
+      <runway>
+        <identifier>24</identifier>
+        <length>2314</length>
+        <length_tora>2314</length_tora>
+        <length_toda>2359</length_toda>
+        <length_asda>2314</length_asda>
+        <length_lda>2083</length_lda>
+        <elevation>49</elevation>
+        <gradient>-0.18</gradient>
+        <true_course>245</true_course>
+        <magnetic_course>243</magnetic_course>
+        <headwind_component>1</headwind_component>
+        <crosswind_component>8</crosswind_component>
+        <ils_frequency>111.95</ils_frequency>
+        <flap_setting>5</flap_setting>
+        <thrust_setting>D-TO</thrust_setting>
+        <bleed_setting>ON</bleed_setting>
+        <anti_ice_setting>ENG</anti_ice_setting>
+        <flex_temperature>53</flex_temperature>
+        <max_temperature>53</max_temperature>
+        <max_weight>77701</max_weight>
+        <limit_code>F</limit_code>
+        <limit_obstacle/>
+        <speeds_v1>131</speeds_v1>
+        <speeds_vr>136</speeds_vr>
+        <speeds_v2>144</speeds_v2>
+        <speeds_v2_id>2</speeds_v2_id>
+        <speeds_other>137</speeds_other>
+        <speeds_other_id>VREF40</speeds_other_id>
+        <thrust_value/>
+        <thrust_value_id/>
+        <distance_decide>1514</distance_decide>
+        <distance_reject>2309</distance_reject>
+        <distance_margin>5</distance_margin>
+        <distance_continue>2294</distance_continue>
+      </runway>
+    </takeoff>
+    <landing>
+      <conditions>
+        <airport_icao>ENGM</airport_icao>
+        <planned_runway>01L</planned_runway>
+        <planned_weight>59619</planned_weight>
+        <flap_setting>30</flap_setting>
+        <wind_direction>6</wind_direction>
+        <wind_speed>5</wind_speed>
+        <temperature>-11</temperature>
+        <altimeter>30.41</altimeter>
+        <surface_condition>wet</surface_condition>
+      </conditions>
+      <distance_dry>
+        <weight>60000</weight>
+        <flap_setting>30</flap_setting>
+        <brake_setting>MAX MAN</brake_setting>
+        <reverser_credit>YES</reverser_credit>
+        <speeds_vref>142</speeds_vref>
+        <actual_distance>925</actual_distance>
+        <factored_distance>1302</factored_distance>
+      </distance_dry>
+      <distance_wet>
+        <weight>60000</weight>
+        <flap_setting>30</flap_setting>
+        <brake_setting>MAX MAN</brake_setting>
+        <reverser_credit>YES</reverser_credit>
+        <speeds_vref>142</speeds_vref>
+        <actual_distance>1301</actual_distance>
+        <factored_distance>1733</factored_distance>
+      </distance_wet>
+      <runway>
+        <identifier>01L</identifier>
+        <length>3600</length>
+        <length_tora>3600</length_tora>
+        <length_toda>3600</length_toda>
+        <length_asda>3600</length_asda>
+        <length_lda>3600</length_lda>
+        <elevation>663</elevation>
+        <gradient>0.16</gradient>
+        <true_course>16</true_course>
+        <magnetic_course>12</magnetic_course>
+        <headwind_component>5</headwind_component>
+        <crosswind_component>1</crosswind_component>
+        <ils_frequency>110.30</ils_frequency>
+        <max_weight_dry>66360</max_weight_dry>
+        <max_weight_wet>66360</max_weight_wet>
+      </runway>
+      <runway>
+        <identifier>01R</identifier>
+        <length>2950</length>
+        <length_tora>2950</length_tora>
+        <length_toda>2950</length_toda>
+        <length_asda>2950</length_asda>
+        <length_lda>2950</length_lda>
+        <elevation>675</elevation>
+        <gradient>0.11</gradient>
+        <true_course>16</true_course>
+        <magnetic_course>12</magnetic_course>
+        <headwind_component>5</headwind_component>
+        <crosswind_component>1</crosswind_component>
+        <ils_frequency>111.95</ils_frequency>
+        <max_weight_dry>66360</max_weight_dry>
+        <max_weight_wet>66360</max_weight_wet>
+      </runway>
+      <runway>
+        <identifier>19L</identifier>
+        <length>2950</length>
+        <length_tora>2950</length_tora>
+        <length_toda>3350</length_toda>
+        <length_asda>2950</length_asda>
+        <length_lda>2950</length_lda>
+        <elevation>682</elevation>
+        <gradient>-0.11</gradient>
+        <true_course>196</true_course>
+        <magnetic_course>192</magnetic_course>
+        <headwind_component>-5</headwind_component>
+        <crosswind_component>1</crosswind_component>
+        <ils_frequency>110.55</ils_frequency>
+        <max_weight_dry>66360</max_weight_dry>
+        <max_weight_wet>66360</max_weight_wet>
+      </runway>
+      <runway>
+        <identifier>19R</identifier>
+        <length>3600</length>
+        <length_tora>3600</length_tora>
+        <length_toda>3600</length_toda>
+        <length_asda>3600</length_asda>
+        <length_lda>3600</length_lda>
+        <elevation>676</elevation>
+        <gradient>-0.16</gradient>
+        <true_course>196</true_course>
+        <magnetic_course>192</magnetic_course>
+        <headwind_component>-5</headwind_component>
+        <crosswind_component>1</crosswind_component>
+        <ils_frequency>111.30</ils_frequency>
+        <max_weight_dry>66360</max_weight_dry>
+        <max_weight_wet>66360</max_weight_wet>
+      </runway>
+    </landing>
+  </tlr>
+  <atc>
+    <flightplan_text>(FPL-NOZ413-IS
+-B738/M-SDE2E3GHIJ1LRWXY/LB1
+-ENAL1217
+-N0429F350 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L
+-ENGM0058 ENTO
+-PBN/A1B1C1D1O1S2T1 NAV/RNP2 DAT/V SUR/A2 DOF/261126 REG/LNENP
+ SEL/GKFL CODE/47A31A RVR/175 OPR/NOZ PER/C CS/NORDIC RMK/XN
+ NORWEGIAN TOUR 2026)</flightplan_text>
+    <route>N0429F350 GIGI1F GIGIR DCT KEMIV DCT BELGU BELG3L</route>
+    <route_ifps>N0429F350 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L</route_ifps>
+    <callsign>NOZ413</callsign>
+    <flight_type>S</flight_type>
+    <flight_rules>I</flight_rules>
+    <initial_spd>0429</initial_spd>
+    <initial_spd_unit>N</initial_spd_unit>
+    <initial_alt>350</initial_alt>
+    <initial_alt_unit>F</initial_alt_unit>
+    <section18>PBN/A1B1C1D1O1S2T1 NAV/RNP2 DAT/V SUR/A2 DOF/261126 REG/LNENP SEL/GKFL CODE/47A31A RVR/175 OPR/NOZ PER/C CS/NORDIC RMK/XN NORWEGIAN TOUR 2026</section18>
+    <fir_orig>ENOR</fir_orig>
+    <fir_dest>ENOR</fir_dest>
+    <fir_altn>ENOR</fir_altn>
+    <fir_etops/>
+    <fir_enroute/>
+  </atc>
+  <aircraft>
+    <icaocode>B738</icaocode>
+    <iatacode>738</iatacode>
+    <base_type>B738</base_type>
+    <list_type>B738</list_type>
+    <icao_code>B738</icao_code>
+    <iata_code>738</iata_code>
+    <name>B737-8JP</name>
+    <engines>CFM56-7B26</engines>
+    <reg>LN-ENP</reg>
+    <fin>ENP</fin>
+    <selcal>GKFL</selcal>
+    <equip>M-SDE2E3GHIJ1LRWXY/LB1</equip>
+    <equip_category>M</equip_category>
+    <equip_navigation>SDE2E3GHIJ1LRWXY</equip_navigation>
+    <equip_transponder>LB1</equip_transponder>
+    <fuelfact>1</fuelfact>
+    <fuelfactor>1</fuelfactor>
+    <max_passengers>189</max_passengers>
+    <supports_tlr>2</supports_tlr>
+    <internal_id>462802_1770593497871</internal_id>
+    <is_custom>1</is_custom>
+  </aircraft>
+  <fuel>
+    <taxi>170</taxi>
+    <enroute_burn>2439</enroute_burn>
+    <contingency>208</contingency>
+    <alternate_burn>1194</alternate_burn>
+    <reserve>986</reserve>
+    <etops>0</etops>
+    <extra>670</extra>
+    <extra_required>0</extra_required>
+    <extra_optional>670</extra_optional>
+    <min_takeoff>4827</min_takeoff>
+    <plan_takeoff>5497</plan_takeoff>
+    <plan_ramp>5667</plan_ramp>
+    <plan_landing>3058</plan_landing>
+    <avg_fuel_flow>2491</avg_fuel_flow>
+    <max_tanks>20896</max_tanks>
+  </fuel>
+  <fuel_extra>
+    <bucket>
+      <label>MEL</label>
+      <fuel>0</fuel>
+      <time>0</time>
+      <required>1</required>
+    </bucket>
+    <bucket>
+      <label>ATC</label>
+      <fuel>620</fuel>
+      <time>900</time>
+      <required/>
+    </bucket>
+    <bucket>
+      <label>WXX</label>
+      <fuel>0</fuel>
+      <time>0</time>
+      <required/>
+    </bucket>
+    <bucket>
+      <label>APU</label>
+      <fuel>50</fuel>
+      <time>60</time>
+      <required/>
+    </bucket>
+    <bucket>
+      <label>TANKERING</label>
+      <fuel>0</fuel>
+      <time>0</time>
+      <required/>
+    </bucket>
+    <bucket>
+      <label>FOD ADD</label>
+      <fuel>0</fuel>
+      <time>0</time>
+      <required/>
+    </bucket>
+    <bucket>
+      <label>FOB ADD</label>
+      <fuel>0</fuel>
+      <time>0</time>
+      <required/>
+    </bucket>
+  </fuel_extra>
+  <times>
+    <est_time_enroute>3525</est_time_enroute>
+    <sched_time_enroute>2400</sched_time_enroute>
+    <sched_out>1795695420</sched_out>
+    <sched_off>1795696320</sched_off>
+    <sched_on>1795698720</sched_on>
+    <sched_in>1795699200</sched_in>
+    <sched_block>3780</sched_block>
+    <est_out>1795695420</est_out>
+    <est_off>1795696320</est_off>
+    <est_on>1795699845</est_on>
+    <est_in>1795700325</est_in>
+    <est_block>4905</est_block>
+    <orig_timezone>1</orig_timezone>
+    <dest_timezone>1</dest_timezone>
+    <taxi_out>900</taxi_out>
+    <taxi_in>480</taxi_in>
+    <reserve_time>1800</reserve_time>
+    <endurance>8360</endurance>
+    <contfuel_time>300</contfuel_time>
+    <etopsfuel_time>0</etopsfuel_time>
+    <extrafuel_time>960</extrafuel_time>
+  </times>
+  <weights>
+    <oew>42890</oew>
+    <pax_count>147</pax_count>
+    <bag_count>147</bag_count>
+    <pax_count_actual>147</pax_count_actual>
+    <bag_count_actual>147</bag_count_actual>
+    <pax_weight>79</pax_weight>
+    <bag_weight>14</bag_weight>
+    <freight_added>0</freight_added>
+    <cargo>2058</cargo>
+    <payload>13671</payload>
+    <est_zfw>56561</est_zfw>
+    <max_zfw>62730</max_zfw>
+    <est_tow>62058</est_tow>
+    <max_tow>68799</max_tow>
+    <max_tow_struct>79015</max_tow_struct>
+    <tow_limit_code>L</tow_limit_code>
+    <est_ldw>59619</est_ldw>
+    <max_ldw>66360</max_ldw>
+    <est_ramp>62228</est_ramp>
+  </weights>
+  <impacts>
+    <minus_6000ft>
+      <time_enroute>3633</time_enroute>
+      <time_difference>108</time_difference>
+      <enroute_burn>2461</enroute_burn>
+      <burn_difference>22</burn_difference>
+      <ramp_fuel>5684</ramp_fuel>
+      <initial_fl>290</initial_fl>
+      <initial_tas>396</initial_tas>
+      <initial_mach>0.69</initial_mach>
+      <cost_index>9</cost_index>
+    </minus_6000ft>
+    <minus_4000ft>
+      <time_enroute>3632</time_enroute>
+      <time_difference>107</time_difference>
+      <enroute_burn>2456</enroute_burn>
+      <burn_difference>17</burn_difference>
+      <ramp_fuel>5679</ramp_fuel>
+      <initial_fl>310</initial_fl>
+      <initial_tas>412</initial_tas>
+      <initial_mach>0.72</initial_mach>
+      <cost_index>9</cost_index>
+    </minus_4000ft>
+    <minus_2000ft>
+      <time_enroute>3577</time_enroute>
+      <time_difference>52</time_difference>
+      <enroute_burn>2418</enroute_burn>
+      <burn_difference>-21</burn_difference>
+      <ramp_fuel>5641</ramp_fuel>
+      <initial_fl>330</initial_fl>
+      <initial_tas>419</initial_tas>
+      <initial_mach>0.73</initial_mach>
+      <cost_index>9</cost_index>
+    </minus_2000ft>
+    <plus_2000ft/>
+    <plus_4000ft/>
+    <plus_6000ft/>
+    <higher_ci>
+      <time_enroute>3488</time_enroute>
+      <time_difference>-37</time_difference>
+      <enroute_burn>2464</enroute_burn>
+      <burn_difference>25</burn_difference>
+      <ramp_fuel>5696</ramp_fuel>
+      <initial_fl>350</initial_fl>
+      <initial_tas>460</initial_tas>
+      <initial_mach>0.81</initial_mach>
+      <cost_index>100</cost_index>
+    </higher_ci>
+    <lower_ci>
+      <time_enroute>3538</time_enroute>
+      <time_difference>13</time_difference>
+      <enroute_burn>2427</enroute_burn>
+      <burn_difference>-12</burn_difference>
+      <ramp_fuel>5653</ramp_fuel>
+      <initial_fl>350</initial_fl>
+      <initial_tas>421</initial_tas>
+      <initial_mach>0.74</initial_mach>
+      <cost_index>0</cost_index>
+    </lower_ci>
+    <zfw_plus_1000>
+      <time_enroute>3507</time_enroute>
+      <time_difference>-18</time_difference>
+      <enroute_burn>2477</enroute_burn>
+      <burn_difference>38</burn_difference>
+      <ramp_fuel>5709</ramp_fuel>
+      <initial_fl>350</initial_fl>
+      <initial_tas>431</initial_tas>
+      <initial_mach>0.76</initial_mach>
+      <cost_index>9</cost_index>
+    </zfw_plus_1000>
+    <zfw_minus_1000>
+      <time_enroute>3547</time_enroute>
+      <time_difference>22</time_difference>
+      <enroute_burn>2408</enroute_burn>
+      <burn_difference>-31</burn_difference>
+      <ramp_fuel>5632</ramp_fuel>
+      <initial_fl>350</initial_fl>
+      <initial_tas>428</initial_tas>
+      <initial_mach>0.75</initial_mach>
+      <cost_index>9</cost_index>
+    </zfw_minus_1000>
+  </impacts>
+  <crew>
+    <pilot_id>462802</pilot_id>
+    <cpt>....... .......</cpt>
+    <fo>KIMBERLY FRANKS</fo>
+    <dx>ANGELICA DAVENPORT</dx>
+    <pu>TERRANCE WEBB</pu>
+    <fa>SHERRI DOTSON</fa>
+    <fa>ANTONIA MULLEN</fa>
+    <fa>OPAL GRIFFITH</fa>
+    <fa>MATTIE MERRILL</fa>
+  </crew>
+  <notams>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENCAYNYX</account_id>
+    <notam_id>B1624/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENAL</cns_location_id>
+    <icao_id>ENAL</icao_id>
+    <icao_name>ALESUND/VIGRA</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611240724</notam_created_dtg>
+    <notam_effective_dtg>202611240724</notam_effective_dtg>
+    <notam_expire_dtg>202612112359</notam_expire_dtg>
+    <notam_lastmod_dtg>202611240725</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240726</notam_inserted_dtg>
+    <notam_text>B1624/26 NOTAMR B1443/26
+ Q) ENOR/QMPLC/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2611240724 C) 2612112359
+ E) STAND 10 AND H3 CLSD DUE WIP</notam_text>
+    <notam_report>STAND 10 AND H3 CLSD DUE WIP. 24 NOV 07:24 2026 UNTIL 11 DEC 23:59 2026. CREATED: 24 NOV 07:24 2026</notam_report>
+    <notam_nrc>NOTAMR</notam_nrc>
+    <notam_qcode>QMPLC</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENCAYNYX</account_id>
+    <notam_id>B1443/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENAL</cns_location_id>
+    <icao_id>ENAL</icao_id>
+    <icao_name>ALESUND/VIGRA</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611161226</notam_created_dtg>
+    <notam_effective_dtg>202611161216</notam_effective_dtg>
+    <notam_expire_dtg>202611262359</notam_expire_dtg>
+    <notam_lastmod_dtg>202611161226</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B1443/26 NOTAMN
+ Q) ENOR/QMPLC/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2611161216 C) 2611262359
+ E) STAND 10 AND H3 CLSD DUE TO WIP</notam_text>
+    <notam_report>STAND 10 AND H3 CLSD DUE TO WIP. 16 NOV 12:16 2026 UNTIL 26 NOV 23:59 2026. CREATED: 16 NOV 12:26 2026</notam_report>
+    <notam_nrc>NOTAMN</notam_nrc>
+    <notam_qcode>QMPLC</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENCAYNYX</account_id>
+    <notam_id>B0763/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENAL</cns_location_id>
+    <icao_id>ENAL</icao_id>
+    <icao_name>ALESUND/VIGRA</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202610251418</notam_created_dtg>
+    <notam_effective_dtg>202610251418</notam_effective_dtg>
+    <notam_expire_dtg>202701032359</notam_expire_dtg>
+    <notam_lastmod_dtg>202610251418</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B0763/26 NOTAMR B0754/26
+ Q) ENOR/QFAAH/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2610251418 C) 2701032359
+ E) AD HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN
+ 0645-2300</notam_text>
+    <notam_report>AD HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN 0645-2300. 25 OCT 14:18 2026 UNTIL 03 JAN 23:59 2027. CREATED: 25 OCT 14:18 2026</notam_report>
+    <notam_nrc>NOTAMR</notam_nrc>
+    <notam_qcode>QFAAH</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENCAYNYX</account_id>
+    <notam_id>B0753/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENAL</cns_location_id>
+    <icao_id>ENAL</icao_id>
+    <icao_name>ALESUND/VIGRA</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202610232037</notam_created_dtg>
+    <notam_effective_dtg>202610250000</notam_effective_dtg>
+    <notam_expire_dtg>202701032359</notam_expire_dtg>
+    <notam_lastmod_dtg>202610232037</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B0753/26 NOTAMN
+ Q) ENOR/QFUAH/IV/BO /A /000/999/6234N00607E005
+ A) ENAL B) 2610250000 C) 2701032359
+ E) FUEL HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN
+ 0445-2100</notam_text>
+    <notam_report>FUEL HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN 0445-2100. 25 OCT 00:00 2026 UNTIL 03 JAN 23:59 2027. CREATED: 23 OCT 20:37 2026</notam_report>
+    <notam_nrc>NOTAMN</notam_nrc>
+    <notam_qcode>QFUAH</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>SNOWTAM</account_id>
+    <notam_id>O1748/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611260842</notam_created_dtg>
+    <notam_effective_dtg>202611260423</notam_effective_dtg>
+    <notam_expire_dtg>202611261223</notam_expire_dtg>
+    <notam_lastmod_dtg>202611260843</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611260844</notam_inserted_dtg>
+    <notam_text>SWEN1748 ENGM 11260841
+ (SNOWTAM 1748
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY
+ 
+ RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_text>
+    <notam_report>SWEN1748 ENGM 11260841 (SNOWTAM 1748 ENGM 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY 11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.). 26 NOV 04:23 2026 UNTIL 26 NOV 12:23 2026. CREATED: 26 NOV 08:42 2026</notam_report>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>SNOWTAM</account_id>
+    <notam_id>O1747/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611260835</notam_created_dtg>
+    <notam_effective_dtg>202611260423</notam_effective_dtg>
+    <notam_expire_dtg>202611261223</notam_expire_dtg>
+    <notam_lastmod_dtg>202611260836</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611260838</notam_inserted_dtg>
+    <notam_text>SWEN1747 ENGM 11260833
+ (SNOWTAM 1747
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY
+ 
+ RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.)</notam_text>
+    <notam_report>SWEN1747 ENGM 11260833 (SNOWTAM 1747 ENGM 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY 11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY RWY 01L DOWNGRADED / TWY A1 SLIPPERY PORTIONS.). 26 NOV 04:23 2026 UNTIL 26 NOV 12:23 2026. CREATED: 26 NOV 08:35 2026</notam_report>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>SNOWTAM</account_id>
+    <notam_id>O1746/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611260458</notam_created_dtg>
+    <notam_effective_dtg>202611260457</notam_effective_dtg>
+    <notam_expire_dtg>202611261257</notam_expire_dtg>
+    <notam_lastmod_dtg>202611260459</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611260500</notam_inserted_dtg>
+    <notam_text>SWEN1746 ENGM 11260457
+ (SNOWTAM 1746
+ ENGM
+ 11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ )</notam_text>
+    <notam_report>SWEN1746 ENGM 11260457 (SNOWTAM 1746 ENGM 11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY ). 26 NOV 04:57 2026 UNTIL 26 NOV 12:57 2026. CREATED: 26 NOV 04:58 2026</notam_report>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>SNOWTAM</account_id>
+    <notam_id>O1745/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611260423</notam_created_dtg>
+    <notam_effective_dtg>202611260423</notam_effective_dtg>
+    <notam_expire_dtg>202611261223</notam_expire_dtg>
+    <notam_lastmod_dtg>202611260423</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611260426</notam_inserted_dtg>
+    <notam_text>SWEN1745 ENGM 11260423
+ (SNOWTAM 1745
+ ENGM
+ 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+ 11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+ )</notam_text>
+    <notam_report>SWEN1745 ENGM 11260423 (SNOWTAM 1745 ENGM 11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY 11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY ). 26 NOV 04:23 2026 UNTIL 26 NOV 12:23 2026. CREATED: 26 NOV 04:23 2026</notam_report>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENGMYNYX</account_id>
+    <notam_id>B1555/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611211022</notam_created_dtg>
+    <notam_effective_dtg>202611212200</notam_effective_dtg>
+    <notam_expire_dtg>202611270500</notam_expire_dtg>
+    <notam_lastmod_dtg>202611211023</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B1555/26 NOTAMN
+ Q) ENOR/QICAS/I /NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611212200 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) ILS RWY 19L U/S</notam_text>
+    <notam_report>ILS RWY 19L U/S. 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500, 21 NOV 22:00 2026 UNTIL 27 NOV 05:00 2026. CREATED: 21 NOV 10:22 2026</notam_report>
+    <notam_nrc>NOTAMN</notam_nrc>
+    <notam_qcode>QICAS</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENGMYNYX</account_id>
+    <notam_id>B1554/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611211021</notam_created_dtg>
+    <notam_effective_dtg>202611211013</notam_effective_dtg>
+    <notam_expire_dtg>202611270500</notam_expire_dtg>
+    <notam_lastmod_dtg>202611211021</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B1554/26 NOTAMR B1489/26
+ Q) ENOR/QIUAS/I /NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611211013 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) ILS RWY 01R U/S</notam_text>
+    <notam_report>ILS RWY 01R U/S. 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500, 21 NOV 10:13 2026 UNTIL 27 NOV 05:00 2026. CREATED: 21 NOV 10:21 2026</notam_report>
+    <notam_nrc>NOTAMR</notam_nrc>
+    <notam_qcode>QIUAS</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENGMYNYX</account_id>
+    <notam_id>B1553/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202611211000</notam_created_dtg>
+    <notam_effective_dtg>202611210956</notam_effective_dtg>
+    <notam_expire_dtg>202611270500</notam_expire_dtg>
+    <notam_lastmod_dtg>202611211001</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B1553/26 NOTAMR B1377/26
+ Q) ENOR/QLAAS/IV/NBO/A /000/999/6012N01105E005
+ A) ENGM B) 2611210956 C) 2611270500
+ D) 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+ E) APCH LGT SYSTEM RWY 01R U/S DUE WIP</notam_text>
+    <notam_report>APCH LGT SYSTEM RWY 01R U/S DUE WIP. 21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500, 21 NOV 09:56 2026 UNTIL 27 NOV 05:00 2026. CREATED: 21 NOV 10:00 2026</notam_report>
+    <notam_nrc>NOTAMR</notam_nrc>
+    <notam_qcode>QLAAS</notam_qcode>
+  </notamdrec>
+  <notamdrec>
+    <source_id>I</source_id>
+    <account_id>ENGMYNYX</account_id>
+    <notam_id>B0660/26</notam_id>
+    <notam_part>1</notam_part>
+    <cns_location_id>ENGM</cns_location_id>
+    <icao_id>ENGM</icao_id>
+    <icao_name>OSLO/GARDERMOEN</icao_name>
+    <total_parts>1</total_parts>
+    <notam_created_dtg>202610220946</notam_created_dtg>
+    <notam_effective_dtg>202611260000</notam_effective_dtg>
+    <notam_expire_dtg>202612092359</notam_expire_dtg>
+    <notam_lastmod_dtg>202610220946</notam_lastmod_dtg>
+    <notam_inserted_dtg>202611240704</notam_inserted_dtg>
+    <notam_text>B0660/26 NOTAMN
+ Q) ENOR/QFATT/IV/BO /A /000/999/6012N01105E005
+ A) ENGM B) 2611260000 C) 2612092359
+ E) TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC
+ CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. TWY U2
+ ADDED, TWY MARKINGS AND LGT INFO UPDATED. APCH AND RWY LIGHTS INFO
+ UPDATED. EDITORIALS</notam_text>
+    <notam_report>TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. TWY U2 ADDED, TWY MARKINGS AND LGT INFO UPDATED. APCH AND RWY LIGHTS INFO UPDATED. EDITORIALS. 26 NOV 00:00 2026 UNTIL 09 DEC 23:59 2026. CREATED: 22 OCT 09:46 2026</notam_report>
+    <notam_nrc>NOTAMN</notam_nrc>
+    <notam_qcode>QFATT</notam_qcode>
+  </notamdrec>
+  <rec-count>12</rec-count>
+  </notams>
+  <weather>
+    <orig_metar>ENAL 260920Z 15008KT CAVOK M01/M07 Q1029</orig_metar>
+    <orig_taf>ENAL 260800Z 2609/2618 16008KT CAVOK</orig_taf>
+    <dest_metar>ENGM 260920Z VRB02KT CAVOK M11/M14 Q1030 NOSIG</dest_metar>
+    <dest_taf>ENGM 260500Z 2606/2706 01005KT CAVOK
+PROB40 2620/2624 BKN012</dest_taf>
+    <altn_metar>ENTO 260920Z 01007KT CAVOK M08/M10 Q1030 NOSIG</altn_metar>
+    <altn_taf>ENTO 260500Z 2606/2706 36008KT CAVOK
+PROB40 2620/2706 BKN012</altn_taf>
+    <toaltn_metar/>
+    <toaltn_taf/>
+    <eualtn_metar/>
+    <eualtn_taf/>
+    <etops_metar/>
+    <etops_taf/>
+  </weather>
+  <sigmets/>
+  <text>
+    <nat_tracks/>
+    <tlr_section>TAKEOFF AND LANDING REPORT NOZ 413 ENAL-ENGM 26NOV26
+TLR-1 SEQ-194816292 26NOV26 0938Z
+A/C LN-ENP  B737-8JP CFM56-7B26  BEW/CG 42890/.....
+
+/// TAKEOFF DATA ///
+
+APT   PRWY  POAT PWIND  PQNH  PMRTW FLP MT V1 VR V2 PTOW MFPTW LIMIT
+ENAL  24   M1.0  158M08 1029  7770  5   53 31 36 44 6206 6880  FLD
+
+RMKS D-TO - SEL TEMP 53
+     BLEEDS ON
+     WET RUNWAY
+     ENG A/I ON
+
+---- ---- ------ ----- ------- --- --- --- --- --- -----------------
+RWY  OAT  WIND   QNH   MRTW    FLP V1  VR  V2  PWR CONFIG/CONDITION
+
+--------------------------- ACARS RUNWAYS --------------------------
+RWY          ACARS  LENGTH PMTOW NOTES
+06                    2164  6742
+24                    2314  7770 ILS 111.95
+
+------------- WET RWY - PTOW - CALM WIND - ENG A/I ON --------------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           6684 31 D-TO2 - BLEEDS ON         10 128 133 142  FLD
+24           7735 52 D-TO - BLEEDS ON           5 131 136 144  FLD
+
+-------- WET RWY - PTOW PLUS 2000 - CALM WIND - ENG A/I ON ---------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           6885 30 D-TO1 - BLEEDS ON         10 130 136 144  FLD
+24           6985 32 D-TO2 - BLEEDS ON          5 132 137 145  FLD
+
+------------- DRY RWY - PTOW - CALM WIND - ENG A/I ON --------------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           7657 50 D-TO - BLEEDS ON          10 135 135 143  FLD
+24           7902 56 D-TO - BLEEDS ON           5 137 137 144  AFM
+
+-------- DRY RWY - PTOW PLUS 2000 - CALM WIND - ENG A/I ON ---------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           7052 34 D-TO1 - BLEEDS ON          5 136 137 145  FLD
+24           7902 52 D-TO - BLEEDS ON           5 139 139 146  AFM
+
+/// LANDING DATA ///
+
+APT   PRWY  POAT PWIND  PQNH  PMRLW FLP  PLDW  LIMIT
+ENGM  01L  M11.0 006M05 1030  6636  30   5962  AFM
+
+RMKS WET RUNWAY
+
+-------- ---- ------ ----- ------- --- ----- --- -------------------
+RWY      OAT  WIND   QNH   MRLW    FLP VREF  PWR CONFIG/CONDITION
+
+--------------------------- ACARS RUNWAYS --------------------------
+RWY          ACARS  LENGTH PMRLW NOTES
+01L                   3600  6636 ILS 110.30
+01R                   2950  6636 ILS 111.95
+19L                   2950  6636 ILS 110.55
+19R                   3600  6636 ILS 111.30
+
+-------------- FLAPS 30 - PACKS ON - NO ENROUTE ICING --------------
+DRY RWY / WET RWY
+            01L            01R            19L            19R
+  OAT       3600 M         2950 M         2950 M         3600 M
+  -16       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+ /-11       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+  -06       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+HW/10KT         0/    0        0/    0        0/    0        0/    0
+TW/10KT         0/    0        0/    0        0/    0        0/    0
+
+--------- LANDING DISTANCE - FLAPS 30 - MAX MANUAL BRAKING ---------
+                   ACTUAL            FACTORED
+  LDW     VREF     DRY      WET      DRY      WET
+  5800    140      905     1272     1269     1691
+  5900    141      915     1286     1285     1712
+/ 6000    142      925     1301     1302     1733
+  6100    143      938     1318     1321     1758
+  6200    144      951     1336     1341     1784
+HW/KT               -5       -8       -6       -9
+TW/KT               17       23       25       33
+
+END TAKEOFF AND LANDING REPORT NOZ 413 ENAL-ENGM 26NOV26</tlr_section>
+    <plan_html>&lt;div style="line-height:14px;font-size:13px"&gt;&lt;pre&gt;&lt;!--BKMK///OFP///0--&gt;&lt;!--BKMK///Summary and Fuel///1--&gt;&lt;b&gt;[ OFP ]
+--------------------------------------------------------------------&lt;/b&gt;
+NOZ0413   26NOV2026    ENAL-ENGM   B738 LNENP   RELEASE 0938 26NOV26
+OFP 1                 VIGRA-GARDERMOEN
+                                   WX PROG 2612 2615   OBS 2600 2600
+	
+  ATC C/S   NOZ413       ENAL/AES   ENGM/OSL      CRZ SYS       CI 9
+26NOV2026   LNENP        1217/1232  1330/1338     GND DIST       300
+B737-8JP / CFM56-7B26               STA  1320     AIR DIST       306
+                         CTOT:....                G/C DIST       201
+                                                  AVG WIND   174/013
+MAXIMUM    TOW  79015  LAW  66360  ZFW  62730     AVG W/C       M006
+ESTIMATED  TOW  62058  LAW  59619  ZFW  56561     AVG ISA       M007
+                                                  AVG FF KGS/HR 2491
+                                                  FUEL BIAS    P00.0
+ALTN ENTO                                         TKOF ALTN  .......
+FL STEPS ENAL/0350/
+--------------------------------------------------------------------
+DISP RMKS   NIL
+
+--------------------------------------------------------------------
+         PLANNED FUEL
+---------------------------------
+FUEL           ARPT   FUEL   TIME
+---------------------------------
+TRIP            OSL   2439   0058
+CONT 5 MIN             208   0005
+ALTN            TRF   1194   0029
+FINRES                 986   0030
+---------------------------------
+MINIMUM T/OFF FUEL    4827   0203
+---------------------------------
+ATC                    620   0015
+APU                     50   0001
+---------------------------------
+T/OFF FUEL            5497   0219
+TAXI            AES    170   0015
+---------------------------------
+BLOCK FUEL      AES   5667
+PIC EXTRA            .....
+TOTAL FUEL           .....
+REASON FOR PIC EXTRA ............
+--------------------------------------------------------------------
+FMC INFO:
+FINRES+ALTN           2180
+TRIP+TAXI             2609
+--------------------------------------------------------------------
+NO TANKERING RECOMMENDED (P)
+--------------------------------------------------------------------
+I HEREWITH CONFIRM THAT I HAVE PERFORMED A THOROUGH SELF BRIEFING
+ABOUT THE DESTINATION AND ALTERNATE AIRPORTS OF THIS FLIGHT 
+INCLUDING THE APPLICABLE INSTRUMENT APPROACH PROCEDURES, AIRPORT 
+FACILITIES, NOTAMS AND ALL OTHER RELEVANT PARTICULAR INFORMATION.
+
+DISPATCHER: ANGELICA DAVENPORT          PIC NAME: ......., .......
+
+TEL: +1 800 555 0199               PIC SIGNATURE: ...............&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Routing and Impacts///1--&gt;
+ALTERNATE ROUTE TO:                                    FINRES    986
+APT      TRK DST              VIA                 FL  WC  TIME  FUEL
+--------------------------------------------------------------------
+ENTO/36  202 115  VIPPA1A VIPPA DCT TOR DCT      180 M005 0029  1194
+--------------------------------------------------------------------
+
+MEL/CDL ITEMS DESCRIPTION
+------------- -----------
+
+--------------------------------------------------------------------
+
+ROUTING:
+
+ROUTE ID: DEFRTE
+ENAL/24 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L ENGM/01L
+
+--------------------------------------------------------------------
+DEPARTURE ATC CLEARANCE:
+.
+.
+.
+--------------------------------------------------------------------
+                         OPERATIONAL IMPACTS
+                         -------------------
+WEIGHT CHANGE UP 1.0          TRIP  P 0038 KGS   TIME M 0000
+WEIGHT CHANGE DN 1.0          TRIP  M 0031 KGS   TIME P 0000
+FL CHANGE     UP FL1                 NOT AVAILABLE
+FL CHANGE     DN FL1          TRIP  M 0021 KGS   TIME P 0000
+FL CHANGE     DN FL2          TRIP  P 0017 KGS   TIME P 0001
+SPD CHANGE    CI 0            TRIP  M 0012 KGS   TIME P 0000
+SPD CHANGE    CI 100          TRIP  P 0025 KGS   TIME M 0000
+--------------------------------------------------------------------&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Times and Weights///1--&gt;--------------------------------------------------------------------
+ATIS:
+.
+.
+--------- --------- --------- --------- --------- --------- --------
+RVSM: ALT SYS  LEFT:             STBY:             RIGHT:
+
+--------- --------- --------- --------- --------- --------- --------
+--------------------------------------------------------------------
+                                TIMES
+                                -----
+				    
+               ESTIMATED        SKED              ACTUAL
+
+OUT            1217Z/1317L      1217Z/1317L       ......Z
+
+OFF            1232Z/1332L      1232Z/1332L       ......Z
+
+ON             1330Z/1430L      1312Z/1412L       ......Z
+
+IN             1338Z/1438L      1320Z/1420L       ......Z
+
+BLOCK TIME     0121             0103              ......
+
+--------------------------------------------------------------------
+                               WEIGHTS
+                               -------
+
+                EST      MAX     ACTUAL
+
+PAX             147              ......
+
+BAG/CARGO       2.1              ......
+
+PAYLOAD        13.7              ......
+
+ZFW            56.6     62.7     ......
+
+FUEL            5.7     12.4     ......  POSS EXTRA 6.7
+
+TOW            62.1     68.8  LDG......
+
+STAB TRIM                        ......
+
+LAW            59.6     66.4     ......
+
+--------------------------------------------------------------------
+                       TERRAIN CLEARANCE CHECK
+                       -----------------------
+DD CHECK - TERRAIN CLEARANCE CHECK DISABLED
+
+DP CHECK - TERRAIN CLEARANCE CHECK DISABLED
+--------------------------------------------------------------------&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Flight Log///1--&gt;                             FLIGHT LOG                             
+                             ----------                             
+
+MOST CRITICAL MORA 09100 FEET AT TOC///MXSHR 06 AT TOC
+--------------------------------------------------------------------
+AWY                           FL   IMT   MN    WIND  OAT  EFOB  PBRN
+POSITION    LAT      EET ETO MORA  ITT  TAS    COMP  TDV
+IDENT       LONG    TTLT ATO DIS  RDIS   GS     SHR  TRP  AFOB  ABRN
+FREQ
+--------------------------------------------------------------------
+                                   243                     5.5   0.2
+VIGRA       N6233.8      ...  33   244         M015     
+ENAL       E00607.2 0000 ...       300  308               ....  ....
+
+GIGIR1F                      102   152  .51 185/027  M11   5.1   0.6
+ATBOL       N6230.0 0003 ...  40   154         M015  M06
+ATBOL      E00550.0 0003 ...   9   291  308          318  ....  ....
+
+GIGIR1F                      135   063  .54 184/032  M17   4.9   0.7
+AL605       N6224.6 0001 ...  45   065         M028  M05
+AL605      E00555.5 0004 ...   6   285  313          318  ....  ....
+
+GIGIR1F                      180   063  .59 178/041  M27   4.8   0.9
+BAXAB       N6228.2 0002 ...  45   066         P014  M06
+BAXAB      E00613.2 0006 ...   9   276  380          318  ....  ....
+
+GIGIR1F                      204   119  .62 182/038  M33   4.7   1.0
+AL607       N6230.1 0001 ...  81   121         P015  M07
+AL607      E00622.7 0007 ...   5   271  395          334  ....  ....
+
+GIGIR1F                      299   118  .77 187/028  M55   4.3   1.3
+GIGIR       N6212.6 0004 ...  89   121         M012  M10
+GIGIR      E00722.7 0011 ...  33   238  434          329  ....  ....
+
+DCT                          350   121  .78 243/009  M60   4.1   1.6
+T O C       N6156.7 0004 ...  91   122  444    P005  M05
+           E00816.9 0015 ...  30   208  449       6  337  ....  ....
+
+DCT                          350   119  .75 246/009  M60   4.1   1.6
+KEMIV       N6154.0 0001 ...  91   122  429    P005  M05
+KEMIV      E00825.9 0016 ...   5   203  434       6  337  ....  ....
+
+DCT                          350   122  .76 185/010  M62   3.8   1.9
+T O D       N6119.8 0009 ...  57   124  428    M005  M07
+           E01014.6 0025 ...  62   141  423       5  338  ....  ....
+
+DCT                          299   186  .77 165/011  M55   3.7   1.9
+BELGU       N6112.8 0002 ...  57   190         M008  M10
+BELGU      E01035.8 0027 ...  12   129  438          342  ....  ....
+
+BELGU3L                      223   186  .65 172/017  M37   3.7   2.0
+VANUK       N6053.3 0005 ...  45   190         M016  M07
+VANUK      E01028.4 0032 ...  20   109  377          337  ....  ....
+
+BELGU3L                      120   180  .53 140/015  M14   3.6   2.1
+GM456       N6026.1 0006 ...  44   184         M010  M05
+GM456      E01018.3 0038 ...  28    81  323          333  ....  ....
+
+&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;AWY                           FL   IMT   MN    WIND  OAT  EFOB  PBRN
+POSITION    LAT      EET ETO MORA  ITT  TAS    COMP  TDV
+IDENT       LONG    TTLT ATO DIS  RDIS   GS     SHR  TRP  AFOB  ABRN
+FREQ
+--------------------------------------------------------------------
+BELGU3L                      090   180  .44 128/012  M08   3.6   2.1
+GM400       N6016.9 0002 ...  43   184         M007  M05
+GM400      E01016.7 0040 ...   9    72  277          332  ....  ....
+
+BELGU3L                      090   195  .44 128/012  M08   3.5   2.2
+GM402       N6007.8 0002 ...  43   199         M007  M05
+GM402      E01015.2 0042 ...   9    63  277          332  ....  ....
+
+BELGU3L                      090   175  .44 128/012  M08   3.4   2.2
+GM405       N6001.6 0001 ...  43   179         M004  M05
+GM405      E01010.7 0043 ...   7    56  280          332  ....  ....
+
+BELGU3L                      090   155  .44 128/012  M08   3.4   2.3
+GM406       N5955.0 0002 ...  40   159         M008  M05
+GM406      E01010.8 0045 ...   7    49  276          332  ....  ....
+
+BELGU3L                      090   137  .44 128/012  M08   3.3   2.3
+GM404       N5948.9 0001 ...  35   141         M010  M05
+GM404      E01015.4 0046 ...   7    42  274          332  ....  ....
+
+BELGU3L                      090   040  .44 128/012  M08   3.3   2.4
+GM455       N5944.9 0001 ...  38   044         M012  M05
+GM455      E01021.5 0047 ...   5    37  272          332  ....  ....
+
+BELGU3L                      051   027  .41 094/004  M02   3.2   2.5
+VALPU       N5958.4 0004 ...  37   031         M003  M07
+VALPU      E01048.1 0051 ...  19    18  263          340  ....  ....
+
+BELGU3L                                                    3.1   2.6
+GARDERMOEN  N6012.2 0007 ...                            
+ENGM       E01105.0 0058 ...  18                          ....  ....
+
+
+
+&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Wind Information///1--&gt;--------------------------------------------------------------------
+                          WIND INFORMATION                          
+                          ----------------                          
+
+CLIMB            T O C            KEMIV            T O D
+350 240/009 -60  390 315/021 -59  390 315/021 -59  390 321/017 -60
+310 186/029 -56  370 297/014 -59  370 298/014 -59  370 293/007 -61
+200 179/032 -32  350 246/009 -60  350 246/009 -60  350 187/010 -62
+150 180/036 -20  330 201/016 -59  330 201/016 -59  330 174/017 -61
+100 196/026 -11  310 187/028 -56  310 187/028 -56  310 171/018 -57
+
+DESCENT
+350 195/008 -62
+310 174/017 -57
+200 172/018 -32
+150 170/012 -19
+100 151/009 -10
+
+--------------------------------------------------------------------&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///ATC Flight Plan///0--&gt;&lt;b&gt;[ ATC Flight Plan ]
+--------------------------------------------------------------------&lt;/b&gt;
+                          ICAO FLIGHT PLAN                           
+                          ----------------                           
+
+FF ENORZQZX
+260938 CYULSBFP
+(FPL-NOZ413-IS
+-B738/M-SDE2E3GHIJ1LRWXY/LB1
+-ENAL1217
+-N0429F350 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L
+-ENGM0048 ENTO
+-PBN/A1B1C1D1O1S2T1 NAV/RNP2 DAT/V SUR/A2 DOF/261126 REG/LNENP
+ SEL/GKFL CODE/47A31A RVR/175 OPR/NOZ PER/C CS/NORDIC RMK/XN
+ NORWEGIAN TOUR 2026)&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Additional Info///0--&gt;&lt;b&gt;[ Additional Info ]
+--------------------------------------------------------------------&lt;/b&gt;
+D I S P A T C H  B R I E F I N G  I N F O    NOZ0413   ENAL/ENGM
+
+
+&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Runway Analysis///0--&gt;&lt;b&gt;[ Runway Analysis ]
+--------------------------------------------------------------------&lt;/b&gt;
+
+TAKEOFF AND LANDING REPORT NOZ 413 ENAL-ENGM 26NOV26
+TLR-1 SEQ-194816292 26NOV26 0938Z
+A/C LN-ENP  B737-8JP CFM56-7B26  BEW/CG 42890/.....
+
+/// TAKEOFF DATA ///
+
+APT   PRWY  POAT PWIND  PQNH  PMRTW FLP MT V1 VR V2 PTOW MFPTW LIMIT
+ENAL  24   M1.0  158M08 1029  7770  5   53 31 36 44 6206 6880  FLD
+
+RMKS D-TO - SEL TEMP 53
+     BLEEDS ON
+     WET RUNWAY
+     ENG A/I ON
+
+---- ---- ------ ----- ------- --- --- --- --- --- -----------------
+RWY  OAT  WIND   QNH   MRTW    FLP V1  VR  V2  PWR CONFIG/CONDITION
+
+--------------------------- ACARS RUNWAYS --------------------------
+RWY          ACARS  LENGTH PMTOW NOTES
+06                    2164  6742
+24                    2314  7770 ILS 111.95
+
+------------- WET RWY - PTOW - CALM WIND - ENG A/I ON --------------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           6684 31 D-TO2 - BLEEDS ON         10 128 133 142  FLD
+24           7735 52 D-TO - BLEEDS ON           5 131 136 144  FLD
+
+-------- WET RWY - PTOW PLUS 2000 - CALM WIND - ENG A/I ON ---------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           6885 30 D-TO1 - BLEEDS ON         10 130 136 144  FLD
+24           6985 32 D-TO2 - BLEEDS ON          5 132 137 145  FLD
+
+------------- DRY RWY - PTOW - CALM WIND - ENG A/I ON --------------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           7657 50 D-TO - BLEEDS ON          10 135 135 143  FLD
+24           7902 56 D-TO - BLEEDS ON           5 137 137 144  AFM
+
+-------- DRY RWY - PTOW PLUS 2000 - CALM WIND - ENG A/I ON ---------
+RWY          MTOW MT CONFIG                   FLP  V1  VR  V2  LIMIT
+06           7052 34 D-TO1 - BLEEDS ON          5 136 137 145  FLD
+24           7902 52 D-TO - BLEEDS ON           5 139 139 146  AFM
+
+/// LANDING DATA ///
+
+APT   PRWY  POAT PWIND  PQNH  PMRLW FLP  PLDW  LIMIT
+ENGM  01L  M11.0 006M05 1030  6636  30   5962  AFM
+
+RMKS WET RUNWAY
+
+-------- ---- ------ ----- ------- --- ----- --- -------------------
+RWY      OAT  WIND   QNH   MRLW    FLP VREF  PWR CONFIG/CONDITION&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;
+--------------------------- ACARS RUNWAYS --------------------------
+RWY          ACARS  LENGTH PMRLW NOTES
+01L                   3600  6636 ILS 110.30
+01R                   2950  6636 ILS 111.95
+19L                   2950  6636 ILS 110.55
+19R                   3600  6636 ILS 111.30
+
+-------------- FLAPS 30 - PACKS ON - NO ENROUTE ICING --------------
+DRY RWY / WET RWY
+            01L            01R            19L            19R
+  OAT       3600 M         2950 M         2950 M         3600 M
+  -16       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+ /-11       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+  -06       6636A/6636A    6636A/6636A    6636A/6636A    6636A/6636A
+HW/10KT         0/    0        0/    0        0/    0        0/    0
+TW/10KT         0/    0        0/    0        0/    0        0/    0
+
+--------- LANDING DISTANCE - FLAPS 30 - MAX MANUAL BRAKING ---------
+                   ACTUAL            FACTORED
+  LDW     VREF     DRY      WET      DRY      WET
+  5800    140      905     1272     1269     1691
+  5900    141      915     1286     1285     1712
+/ 6000    142      925     1301     1302     1733
+  6100    143      938     1318     1321     1758
+  6200    144      951     1336     1341     1784
+HW/KT               -5       -8       -6       -9
+TW/KT               17       23       25       33
+
+END TAKEOFF AND LANDING REPORT NOZ 413 ENAL-ENGM 26NOV26
+
+&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Airport WX List///0--&gt;&lt;b&gt;[ Airport WX List ]
+--------------------------------------------------------------------&lt;/b&gt;
+ENAL --&gt; ENGM   NOZ   413 / 26NOV2026
+LIDO/WEATHER SERVICE       DATE : 26Nov2026   TIME : 09:38 UTC
+
+AIRMETs:
+  No Wx data available
+
+SIGMETs:
+  No Wx data available
+
+Tropical Cyclone SIGMETs:
+  No Wx data available
+
+Volcanic Ash SIGMETs:
+  No Wx data available
+
+Departure:
+ENAL/AES  VIGRA
+  SA  260920  15008KT CAVOK M01/M07 Q1029
+  FT  260800  2609/2618 16008KT CAVOK
+
+Destination:
+ENGM/OSL  GARDERMOEN
+  SA  260920  VRB02KT CAVOK M11/M14 Q1030 NOSIG
+  FT  260500  2606/2706 01005KT CAVOK
+              PROB40 2620/2624 BKN012
+
+Destination Alternates:
+ENTO/TRF  TORP
+  SA  260920  01007KT CAVOK M08/M10 Q1030 NOSIG
+  FT  260500  2606/2706 36008KT CAVOK
+              PROB40 2620/2706 BKN012
+
+
+  AIRPORTLIST ENDED&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///NOTAM///0--&gt;&lt;b&gt;[ NOTAM ]
+--------------------------------------------------------------------&lt;/b&gt;
+LIDO-NOTAM-BULLETIN INCLUDES NOTAM, COMP NOTAM AND AIP-REGULATION
+&lt;b&gt;VALID: 2611261217 - 2611261708&lt;/b&gt;  STD(EOBT)+TRIP+ALTN+3HRS
+NOZ 413 /26NOV      OFP-NR: 1
+ROUTE:    ENAL - ENGM   ALTN: ENTO
+N0429F350 GIGIR1F GIGIR DCT KEMIV DCT BELGU BELGU3L
+
+
+&lt;b&gt;=================================
+DEPARTURE AIRPORT - DETAILED INFO
+=================================&lt;/b&gt;
+
+&lt;b&gt;ENAL/AES     VIGRA
+------------------&lt;/b&gt;
+
++++++++++++++++++++++++++++++ AIRPORT ++++++++++++++++++++++++++++++
+
+&lt;b&gt;B1624/26   &lt;/b&gt;
+  STAND 10 AND H3 &lt;b&gt;CLSD&lt;/b&gt; DUE &lt;b&gt;WIP&lt;/b&gt;
+&lt;b&gt;B1443/26   &lt;/b&gt;
+  STAND 10 AND H3 &lt;b&gt;CLSD&lt;/b&gt; DUE TO &lt;b&gt;WIP&lt;/b&gt;
+&lt;b&gt;B0763/26   &lt;/b&gt;
+  &lt;b&gt;AD&lt;/b&gt; HR OF SER MON-THU 0500-2110, FRI 0530-2120, SAT 0545-2045, SUN
+  0645-2300
+&lt;b&gt;B0753/26   &lt;/b&gt;
+  &lt;b&gt;FUEL&lt;/b&gt; HR OF SER: MON 0430-1900, TUE-FRI 0430-2030, SAT-SUN
+  0445-2100
+
+&lt;b&gt;===================================
+DESTINATION AIRPORT - DETAILED INFO
+===================================&lt;/b&gt;
+
+&lt;b&gt;ENGM/OSL     GARDERMOEN
+-----------------------&lt;/b&gt;
+
++++++++++++++++++++++++++++++ AIRPORT ++++++++++++++++++++++++++++++
+
+&lt;b&gt;O1746/26   VALID: 26-NOV-26 0457 - 26-NOV-26 1257&lt;/b&gt;
+  SWEN1746 ENGM 11260457
+  (SNOWTAM 1746
+  ENGM
+  11260457 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+  11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+  )
+&lt;b&gt;O1745/26   VALID: 26-NOV-26 0423 - 26-NOV-26 1223&lt;/b&gt;
+  SWEN1745 ENGM 11260423
+  (SNOWTAM 1745
+  ENGM
+  11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+  11260422 01L 5/6/6 75/NR/NR NR/NR/NR WET/DRY/DRY
+  )
+&lt;b&gt;O1747/26   VALID: 26-NOV-26 0423 - 26-NOV-26 1223&lt;/b&gt;
+  SWEN1747 ENGM 11260833
+  (SNOWTAM 1747
+  ENGM
+  11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+  11260833 01L 4/6/6 100/NR/NR 03/NR/NR SLUSH/DRY/DRY
+  &lt;b&gt;RWY 01L&lt;/b&gt; &lt;b&gt;DOWNGRADED&lt;/b&gt; / &lt;b&gt;TWY A1&lt;/b&gt; SLIPPERY PORTIONS.)&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;b&gt;O1748/26   VALID: 26-NOV-26 0423 - 26-NOV-26 1223&lt;/b&gt;
+  SWEN1748 ENGM 11260841
+  (SNOWTAM 1748
+  ENGM
+  11260423 01R 6/6/6 NR/NR/NR NR/NR/NR DRY/DRY/DRY
+  11260841 01L 4/6/6 50/NR/NR 03/NR/NR SLUSH/DRY/DRY
+  &lt;b&gt;RWY 01L&lt;/b&gt; &lt;b&gt;DOWNGRADED&lt;/b&gt; / &lt;b&gt;TWY A1&lt;/b&gt; SLIPPERY PORTIONS.)
+&lt;b&gt;B0660/26   &lt;/b&gt;
+  TRIGGER NOTAM - PERM AIRAC AIP AMDT 06/2026 WEF 26 NOV 2026. ADC
+  CHANGED, HELICOPTER ROUTE CHART ADDED. FATO THR 01 RESURVEYED. &lt;b&gt;TWY&lt;/b&gt;
+  U2 ADDED, &lt;b&gt;TWY&lt;/b&gt; MARKINGS AND LGT INFO UPDATED. APCH AND &lt;b&gt;RWY&lt;/b&gt; LIGHTS
+  INFO UPDATED. EDITORIALS
+
+++++++++++++++++++++++++++++++ RUNWAY ++++++++++++++++++++++++++++++
+
+&lt;b&gt;B1553/26   &lt;/b&gt;
+  21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+  APCH LGT SYSTEM &lt;b&gt;RWY 01R&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt; DUE &lt;b&gt;WIP&lt;/b&gt;
+
++++++++++++++++++++++++ APPROACH PROCEDURES ++++++++++++++++++++++++
+
+&lt;b&gt;B1555/26   &lt;/b&gt;
+  21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+  &lt;b&gt;ILS&lt;/b&gt; &lt;b&gt;RWY 19L&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt;
+&lt;b&gt;B1554/26   &lt;/b&gt;
+  21 1900-2359, 22-26 0000-0500 2200-2359, 27 0000-0500
+  &lt;b&gt;ILS&lt;/b&gt; &lt;b&gt;RWY 01R&lt;/b&gt; &lt;b&gt;U/S&lt;/b&gt;
+
+&lt;b&gt;================================
+DESTINATION ALTERNATE AIRPORT(S)
+================================&lt;/b&gt;
+
+&lt;b&gt;ENTO/TRF     TORP
+-----------------&lt;/b&gt;
+
+NIL
+&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;&lt;!--BKMK///Company NOTAM///0--&gt;&lt;b&gt;[ Company NOTAM ]
+--------------------------------------------------------------------&lt;/b&gt;
+&lt;b&gt;==========
+CREW ALERT
+==========&lt;/b&gt;
+
+&lt;b&gt;SB007/14   &lt;/b&gt;
+  SUBJECT: AUTO COST INDEXES
+  WHEN PLANNING A COST INDEX, 2 OPTIONS ARE AVAILABLE. PILOTS MAY
+  EITHER SELECT A SPECIFIC COST INDEX NUMBER FROM THE LIST, OR THEY
+  MAY SELECT "AUTO". WHEN PLANNING AN "AUTO" COST INDEX, THE SYSTEM
+  WILL REFERENCE THE SCHEDULED "TIME ENROUTE" OPTION AND ATTEMPT TO
+  CHOOSE A COST INDEX WHICH CLOSELY MATCHES THIS VALUE. NOTE THAT
+  THE "TIME ENROUTE" OPTION IS MEANT AS A GATE TO GATE TIME (AS
+  INDICATED ON AN AIRLINE'S FLIGHT SCHEDULE, FOR EXAMPLE). IF A
+  "TIME ENROUTE" OF 2:30 IS SELECTED, THE SYSTEM WILL SUBTRACT THE
+  TAXI TIMES FROM THIS VALUE TO DETERMINE THE SCHEDULED AIR TIME. IT
+  WILL THEN DETERMINE AND USE THE COST INDEX WHICH MATCHES THIS AIR
+  TIME.
+
+&lt;b&gt;SB003/13   &lt;/b&gt;
+  SUBJECT: FLIGHT RELEASE UNITS
+  ALL FLIGHT CREW: PLEASE PAY SPECIAL ATTENTION TO THE UNITS
+  SELECTION WHEN GENERATING A FLIGHT PLAN. FAILURE TO IDENTIFY THE
+  CORRECT UNITS WHEN REFUELING PRIOR TO FLIGHT CAN RESULT IN
+  DEPARTING WITH INSUFFICIENT FUEL AND/OR AN ERRONEOUS PAYLOAD.
+
+&lt;b&gt;=============
+CREW BULLETIN
+=============&lt;/b&gt;
+
+NIL
+
+
+==================== END OF LIDO-NOTAM-BULLETIN ====================&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;Route
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_ROUTE.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_ROUTE.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;SigWx 1 of 2
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_SIGWX12.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_SIGWX12.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;SigWx 2 of 2
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_SIGWX12_B.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_SIGWX12_B.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;UAD 1 of 3
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS30000.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS30000.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;UAD 2 of 3
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS34000.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS34000.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;UAD 3 of 3
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS39000.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_WINDS39000.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;h2 style="page-break-after: always;"&gt; &lt;/h2&gt;Vertical profile
+&lt;a class="ofpmaplink" href="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_PROFILE.gif" target="_blank"&gt;&lt;img src="https://www.simbrief.com/ofp/uads/ENALENGM_UAD_1795685898_PROFILE.gif" alt="Image no longer available, please regenerate the flightplan." width="600px"&gt;&lt;/a&gt;&lt;/pre&gt;&lt;/div&gt;</plan_html>
+  </text>
+  <tracks/>
+  <database_updates>
+    <metar_taf>1795685731</metar_taf>
+    <winds>1795651200</winds>
+    <sigwx>1795674721</sigwx>
+    <sigmet>1795685821</sigmet>
+    <notams>1795685820</notams>
+    <tracks>1795639620</tracks>
+  </database_updates>
+  <files>
+    <directory>https://www.simbrief.com/ofp/flightplans/</directory>
+    <pdf>
+      <name>PDF Document</name>
+      <link>ENALENGM_PDF_1795685898.pdf</link>
+    </pdf>
+    <file>
+      <name>Aerosoft Airbus</name>
+      <link>ENALENGM_ABX_1795685898.flp</link>
+    </file>
+    <file>
+      <name>Aerosoft Airbus EFB</name>
+      <link>ENALENGM_PDF_1795685898.pdf--A3E</link>
+    </file>
+    <file>
+      <name>Aerosoft CRJ</name>
+      <link>ENALENGM_CRX_1795685898.flp</link>
+    </file>
+    <file>
+      <name>Aerosoft CRJ (Airways)</name>
+      <link>ENALENGM_CRA_1795685898.flp</link>
+    </file>
+    <file>
+      <name>Aerowinx PSX 747</name>
+      <link>ENALENGM_PSX_1795685898.route</link>
+    </file>
+    <file>
+      <name>AivlaSoft EFB</name>
+      <link>ENALENGM_EFB_1795685898.efbr</link>
+    </file>
+    <file>
+      <name>AivlaSoft EFB v2</name>
+      <link>ENALENGM_EF2_1795685898.efbr</link>
+    </file>
+    <file>
+      <name>Black Box Airbus</name>
+      <link>ENALENGM_BBS_1795685898.pln</link>
+    </file>
+    <file>
+      <name>Captain Sim (PLN)</name>
+      <link>ENALENGM_CSF_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FeelThere</name>
+      <link>ENALENGM_FTR_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>Flight1 GTN</name>
+      <link>ENALENGM_GTN_1795685898.gfp</link>
+    </file>
+    <file>
+      <name>FlightFactor 757 V2</name>
+      <link>ENALENGM_VMX_1795685898.flp--VM5</link>
+    </file>
+    <file>
+      <name>FlightFactor 767-777</name>
+      <link>ENALENGM_VMX_1795685898.flp</link>
+    </file>
+    <file>
+      <name>FlightFactor A320</name>
+      <link>ENALENGM_FFA_1795685898.in</link>
+    </file>
+    <file>
+      <name>FS Commander</name>
+      <link>ENALENGM_FSC_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FS2004</name>
+      <link>ENALENGM_FS9_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FS2020</name>
+      <link>ENALENGM_MFS_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FS2020 (No SID/STAR)</name>
+      <link>ENALENGM_MFN_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FS2024</name>
+      <link>ENALENGM_M24_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FSLabs A320</name>
+      <link>ENALENGM_FSL_1795685898.txt</link>
+    </file>
+    <file>
+      <name>FSX/P3D</name>
+      <link>ENALENGM_FSX_1795685898.pln</link>
+    </file>
+    <file>
+      <name>FSX/P3D (No SID/STAR)</name>
+      <link>ENALENGM_FSN_1795685898.pln</link>
+    </file>
+    <file>
+      <name>GeoFS Flight Plan</name>
+      <link>ENALENGM_GFS_1795685898.json</link>
+    </file>
+    <file>
+      <name>Google Earth KML</name>
+      <link>ENALENGM_KML_1795685898.kml</link>
+    </file>
+    <file>
+      <name>iFly 737NG</name>
+      <link>ENALENGM_IFY_1795685898.FLTPLAN</link>
+    </file>
+    <file>
+      <name>iFly 747 V2</name>
+      <link>ENALENGM_I74_1795685898.route</link>
+    </file>
+    <file>
+      <name>iFly Jets Advanced Series</name>
+      <link>ENALENGM_IFA_1795685898.route</link>
+    </file>
+    <file>
+      <name>iFly Jets Wind Uplink</name>
+      <link>ENALENGM_PMW_1795685898.wx--IFW</link>
+    </file>
+    <file>
+      <name>iniBuilds Flightplan</name>
+      <link>ENALENGM_INB_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>iniBuilds Flightplan (A350)</name>
+      <link>ENALENGM_INA_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>IVAO/IVAP</name>
+      <link>ENALENGM_IVO_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>IVAO/IVAP (Default.fpl)</name>
+      <link>ENALENGM_XVD_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>IVAO/XIVAP</name>
+      <link>ENALENGM_XVP_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>IXEG 737 Classic</name>
+      <link>ENALENGM_IXG_1795685898.fpl</link>
+    </file>
+    <file>
+      <name>JARDesign Airbus</name>
+      <link>ENALENGM_JAR_1795685898.txt</link>
+    </file>
+    <file>
+      <name>JeeHell A320 FMGS</name>
+      <link>ENALENGM_JHE_1795685898.xml</link>
+    </file>
+    <file>
+      <name>Just Flight 146</name>
+      <link>ENALENGM_QTY_1795685898.RTE--JFB</link>
+    </file>
+    <file>
+      <name>Just Flight F70/F100</name>
+      <link>ENALENGM_JFF_1795685898.rte</link>
+    </file>
+    <file>
+      <name>Leonardo MD80</name>
+      <link>ENALENGM_MDR_1795685898.mdr</link>
+    </file>
+    <file>
+      <name>Leonardo MD80 (ACARS)</name>
+      <link>ENALENGM_MDA_1795685898.txt</link>
+    </file>
+    <file>
+      <name>Level-D 767</name>
+      <link>ENALENGM_LVD_1795685898.rte</link>
+    </file>
+    <file>
+      <name>Majestic Q400 (v1.024)</name>
+      <link>ENALENGM_MJC_1795685898.fpr</link>
+    </file>
+    <file>
+      <name>Majestic Q400 (v1.025)</name>
+      <link>ENALENGM_MJQ_1795685898.fpr</link>
+    </file>
+    <file>
+      <name>Microsoft ATR 42/72</name>
+      <link>ENALENGM_ATM_1795685898.flp</link>
+    </file>
+    <file>
+      <name>Milviz</name>
+      <link>ENALENGM_MVZ_1795685898.xml</link>
+    </file>
+    <file>
+      <name>phpVMS ACARS</name>
+      <link>ENALENGM_VMS_1795685898.xml</link>
+    </file>
+    <file>
+      <name>PMDG 747-400X (FS2004)</name>
+      <link>ENALENGM_PMO_1795685898.rt2</link>
+    </file>
+    <file>
+      <name>PMDG Flightplan</name>
+      <link>ENALENGM_PMR_1795685898.rte</link>
+    </file>
+    <file>
+      <name>PMDG Wind Uplink</name>
+      <link>ENALENGM_PMW_1795685898.wx</link>
+    </file>
+    <file>
+      <name>PMS50 GTN750</name>
+      <link>ENALENGM_MFS_1795685898.pln--PGT</link>
+    </file>
+    <file>
+      <name>Project Magenta</name>
+      <link>ENALENGM_MGA_1795685898.sbp</link>
+    </file>
+    <file>
+      <name>ProSim 737</name>
+      <link>ENALENGM_PSM_1795685898.xml</link>
+    </file>
+    <file>
+      <name>QualityWings</name>
+      <link>ENALENGM_QTY_1795685898.RTE</link>
+    </file>
+    <file>
+      <name>Rotate MD-11</name>
+      <link>ENALENGM_JAR_1795685898.txt--RMD</link>
+    </file>
+    <file>
+      <name>Sim-Avionics</name>
+      <link>xml/ENALENGM_XML_1795685898.xml--sbr</link>
+    </file>
+    <file>
+      <name>Squawkbox</name>
+      <link>ENALENGM_SFP_1795685898.sfp</link>
+    </file>
+    <file>
+      <name>TDS GTNXi</name>
+      <link>ENALENGM_GTN_1795685898.gfp--TDG</link>
+    </file>
+    <file>
+      <name>TFDi Design 717</name>
+      <link>ENALENGM_TFD_1795685898.xml</link>
+    </file>
+    <file>
+      <name>UFMC - Universal FMC</name>
+      <link>ENALENGM_UFC_1795685898.ufmc</link>
+    </file>
+    <file>
+      <name>vasFMC</name>
+      <link>ENALENGM_VAS_1795685898.fmc</link>
+    </file>
+    <file>
+      <name>vPilot</name>
+      <link>ENALENGM_VFP_1795685898.vfp</link>
+    </file>
+    <file>
+      <name>Wilco Airbus Evo</name>
+      <link>ENALENGM_WAE_1795685898.rte</link>
+    </file>
+    <file>
+      <name>X-FMC</name>
+      <link>ENALENGM_XFM_1795685898.FPL</link>
+    </file>
+    <file>
+      <name>X-Plane 11/12</name>
+      <link>ENALENGM_XPE_1795685898.fms</link>
+    </file>
+    <file>
+      <name>X-Plane 11/12 (No SID/STAR)</name>
+      <link>ENALENGM_XPN_1795685898.fms</link>
+    </file>
+    <file>
+      <name>X-Plane 9/10</name>
+      <link>ENALENGM_XP9_1795685898.fms</link>
+    </file>
+    <file>
+      <name>Zibo Mod B737</name>
+      <link>xml/ENALENGM_XML_1795685898.xml--ZBO</link>
+    </file>
+  </files>
+  <fms_downloads>
+    <directory>https://www.simbrief.com/ofp/flightplans/</directory>
+    <pdf>
+      <name>PDF Document</name>
+      <link>ENALENGM_PDF_1795685898.pdf</link>
+    </pdf>
+    <abx>
+      <name>Aerosoft Airbus</name>
+      <link>ENALENGM_ABX_1795685898.flp</link>
+    </abx>
+    <a3e>
+      <name>Aerosoft Airbus EFB</name>
+      <link>ENALENGM_PDF_1795685898.pdf--A3E</link>
+    </a3e>
+    <crx>
+      <name>Aerosoft CRJ</name>
+      <link>ENALENGM_CRX_1795685898.flp</link>
+    </crx>
+    <cra>
+      <name>Aerosoft CRJ (Airways)</name>
+      <link>ENALENGM_CRA_1795685898.flp</link>
+    </cra>
+    <psx>
+      <name>Aerowinx PSX 747</name>
+      <link>ENALENGM_PSX_1795685898.route</link>
+    </psx>
+    <efb>
+      <name>AivlaSoft EFB</name>
+      <link>ENALENGM_EFB_1795685898.efbr</link>
+    </efb>
+    <ef2>
+      <name>AivlaSoft EFB v2</name>
+      <link>ENALENGM_EF2_1795685898.efbr</link>
+    </ef2>
+    <bbs>
+      <name>Black Box Airbus</name>
+      <link>ENALENGM_BBS_1795685898.pln</link>
+    </bbs>
+    <csf>
+      <name>Captain Sim (PLN)</name>
+      <link>ENALENGM_CSF_1795685898.pln</link>
+    </csf>
+    <ftr>
+      <name>FeelThere</name>
+      <link>ENALENGM_FTR_1795685898.fpl</link>
+    </ftr>
+    <gtn>
+      <name>Flight1 GTN</name>
+      <link>ENALENGM_GTN_1795685898.gfp</link>
+    </gtn>
+    <vm5>
+      <name>FlightFactor 757 V2</name>
+      <link>ENALENGM_VMX_1795685898.flp--VM5</link>
+    </vm5>
+    <vmx>
+      <name>FlightFactor 767-777</name>
+      <link>ENALENGM_VMX_1795685898.flp</link>
+    </vmx>
+    <ffa>
+      <name>FlightFactor A320</name>
+      <link>ENALENGM_FFA_1795685898.in</link>
+    </ffa>
+    <fsc>
+      <name>FS Commander</name>
+      <link>ENALENGM_FSC_1795685898.pln</link>
+    </fsc>
+    <fs9>
+      <name>FS2004</name>
+      <link>ENALENGM_FS9_1795685898.pln</link>
+    </fs9>
+    <mfs>
+      <name>FS2020</name>
+      <link>ENALENGM_MFS_1795685898.pln</link>
+    </mfs>
+    <mfn>
+      <name>FS2020 (No SID/STAR)</name>
+      <link>ENALENGM_MFN_1795685898.pln</link>
+    </mfn>
+    <m24>
+      <name>FS2024</name>
+      <link>ENALENGM_M24_1795685898.pln</link>
+    </m24>
+    <fsl>
+      <name>FSLabs A320</name>
+      <link>ENALENGM_FSL_1795685898.txt</link>
+    </fsl>
+    <fsx>
+      <name>FSX/P3D</name>
+      <link>ENALENGM_FSX_1795685898.pln</link>
+    </fsx>
+    <fsn>
+      <name>FSX/P3D (No SID/STAR)</name>
+      <link>ENALENGM_FSN_1795685898.pln</link>
+    </fsn>
+    <gfs>
+      <name>GeoFS Flight Plan</name>
+      <link>ENALENGM_GFS_1795685898.json</link>
+    </gfs>
+    <kml>
+      <name>Google Earth KML</name>
+      <link>ENALENGM_KML_1795685898.kml</link>
+    </kml>
+    <ify>
+      <name>iFly 737NG</name>
+      <link>ENALENGM_IFY_1795685898.FLTPLAN</link>
+    </ify>
+    <i74>
+      <name>iFly 747 V2</name>
+      <link>ENALENGM_I74_1795685898.route</link>
+    </i74>
+    <ifa>
+      <name>iFly Jets Advanced Series</name>
+      <link>ENALENGM_IFA_1795685898.route</link>
+    </ifa>
+    <ifw>
+      <name>iFly Jets Wind Uplink</name>
+      <link>ENALENGM_PMW_1795685898.wx--IFW</link>
+    </ifw>
+    <inb>
+      <name>iniBuilds Flightplan</name>
+      <link>ENALENGM_INB_1795685898.fpl</link>
+    </inb>
+    <ina>
+      <name>iniBuilds Flightplan (A350)</name>
+      <link>ENALENGM_INA_1795685898.fpl</link>
+    </ina>
+    <ivo>
+      <name>IVAO/IVAP</name>
+      <link>ENALENGM_IVO_1795685898.fpl</link>
+    </ivo>
+    <xvd>
+      <name>IVAO/IVAP (Default.fpl)</name>
+      <link>ENALENGM_XVD_1795685898.fpl</link>
+    </xvd>
+    <xvp>
+      <name>IVAO/XIVAP</name>
+      <link>ENALENGM_XVP_1795685898.fpl</link>
+    </xvp>
+    <ixg>
+      <name>IXEG 737 Classic</name>
+      <link>ENALENGM_IXG_1795685898.fpl</link>
+    </ixg>
+    <jar>
+      <name>JARDesign Airbus</name>
+      <link>ENALENGM_JAR_1795685898.txt</link>
+    </jar>
+    <jhe>
+      <name>JeeHell A320 FMGS</name>
+      <link>ENALENGM_JHE_1795685898.xml</link>
+    </jhe>
+    <jfb>
+      <name>Just Flight 146</name>
+      <link>ENALENGM_QTY_1795685898.RTE--JFB</link>
+    </jfb>
+    <jff>
+      <name>Just Flight F70/F100</name>
+      <link>ENALENGM_JFF_1795685898.rte</link>
+    </jff>
+    <mdr>
+      <name>Leonardo MD80</name>
+      <link>ENALENGM_MDR_1795685898.mdr</link>
+    </mdr>
+    <mda>
+      <name>Leonardo MD80 (ACARS)</name>
+      <link>ENALENGM_MDA_1795685898.txt</link>
+    </mda>
+    <lvd>
+      <name>Level-D 767</name>
+      <link>ENALENGM_LVD_1795685898.rte</link>
+    </lvd>
+    <mjc>
+      <name>Majestic Q400 (v1.024)</name>
+      <link>ENALENGM_MJC_1795685898.fpr</link>
+    </mjc>
+    <mjq>
+      <name>Majestic Q400 (v1.025)</name>
+      <link>ENALENGM_MJQ_1795685898.fpr</link>
+    </mjq>
+    <atm>
+      <name>Microsoft ATR 42/72</name>
+      <link>ENALENGM_ATM_1795685898.flp</link>
+    </atm>
+    <mvz>
+      <name>Milviz</name>
+      <link>ENALENGM_MVZ_1795685898.xml</link>
+    </mvz>
+    <vms>
+      <name>phpVMS ACARS</name>
+      <link>ENALENGM_VMS_1795685898.xml</link>
+    </vms>
+    <pmo>
+      <name>PMDG 747-400X (FS2004)</name>
+      <link>ENALENGM_PMO_1795685898.rt2</link>
+    </pmo>
+    <pmr>
+      <name>PMDG Flightplan</name>
+      <link>ENALENGM_PMR_1795685898.rte</link>
+    </pmr>
+    <pmw>
+      <name>PMDG Wind Uplink</name>
+      <link>ENALENGM_PMW_1795685898.wx</link>
+    </pmw>
+    <pgt>
+      <name>PMS50 GTN750</name>
+      <link>ENALENGM_MFS_1795685898.pln--PGT</link>
+    </pgt>
+    <mga>
+      <name>Project Magenta</name>
+      <link>ENALENGM_MGA_1795685898.sbp</link>
+    </mga>
+    <psm>
+      <name>ProSim 737</name>
+      <link>ENALENGM_PSM_1795685898.xml</link>
+    </psm>
+    <qty>
+      <name>QualityWings</name>
+      <link>ENALENGM_QTY_1795685898.RTE</link>
+    </qty>
+    <rmd>
+      <name>Rotate MD-11</name>
+      <link>ENALENGM_JAR_1795685898.txt--RMD</link>
+    </rmd>
+    <sbr>
+      <name>Sim-Avionics</name>
+      <link>xml/ENALENGM_XML_1795685898.xml--sbr</link>
+    </sbr>
+    <sfp>
+      <name>Squawkbox</name>
+      <link>ENALENGM_SFP_1795685898.sfp</link>
+    </sfp>
+    <tdg>
+      <name>TDS GTNXi</name>
+      <link>ENALENGM_GTN_1795685898.gfp--TDG</link>
+    </tdg>
+    <tfd>
+      <name>TFDi Design 717</name>
+      <link>ENALENGM_TFD_1795685898.xml</link>
+    </tfd>
+    <ufc>
+      <name>UFMC - Universal FMC</name>
+      <link>ENALENGM_UFC_1795685898.ufmc</link>
+    </ufc>
+    <vas>
+      <name>vasFMC</name>
+      <link>ENALENGM_VAS_1795685898.fmc</link>
+    </vas>
+    <vfp>
+      <name>vPilot</name>
+      <link>ENALENGM_VFP_1795685898.vfp</link>
+    </vfp>
+    <wae>
+      <name>Wilco Airbus Evo</name>
+      <link>ENALENGM_WAE_1795685898.rte</link>
+    </wae>
+    <xfm>
+      <name>X-FMC</name>
+      <link>ENALENGM_XFM_1795685898.FPL</link>
+    </xfm>
+    <xpe>
+      <name>X-Plane 11/12</name>
+      <link>ENALENGM_XPE_1795685898.fms</link>
+    </xpe>
+    <xpn>
+      <name>X-Plane 11/12 (No SID/STAR)</name>
+      <link>ENALENGM_XPN_1795685898.fms</link>
+    </xpn>
+    <xp9>
+      <name>X-Plane 9/10</name>
+      <link>ENALENGM_XP9_1795685898.fms</link>
+    </xp9>
+    <zbo>
+      <name>Zibo Mod B737</name>
+      <link>xml/ENALENGM_XML_1795685898.xml--ZBO</link>
+    </zbo>
+  </fms_downloads>
+  <images>
+    <directory>https://www.simbrief.com/ofp/uads/</directory>
+    <map>
+      <name>Route</name>
+      <link>ENALENGM_UAD_1795685898_ROUTE.gif</link>
+    </map>
+    <map>
+      <name>SigWx 1 of 2</name>
+      <link>ENALENGM_UAD_1795685898_SIGWX12.gif</link>
+    </map>
+    <map>
+      <name>SigWx 2 of 2</name>
+      <link>ENALENGM_UAD_1795685898_SIGWX12_B.gif</link>
+    </map>
+    <map>
+      <name>UAD 1 of 3</name>
+      <link>ENALENGM_UAD_1795685898_WINDS30000.gif</link>
+    </map>
+    <map>
+      <name>UAD 2 of 3</name>
+      <link>ENALENGM_UAD_1795685898_WINDS34000.gif</link>
+    </map>
+    <map>
+      <name>UAD 3 of 3</name>
+      <link>ENALENGM_UAD_1795685898_WINDS39000.gif</link>
+    </map>
+    <map>
+      <name>Vertical profile</name>
+      <link>ENALENGM_UAD_1795685898_PROFILE.gif</link>
+    </map>
+  </images>
+  <links>
+    <skyvector>http://skyvector.com/?fpl=N0429F350 ENAL GIGIR1F GIGIR KEMIV BELGU BELGU3L ENGM</skyvector>
+  </links>
+  <prefile>
+    <vatsim>
+      <name>VATSIM</name>
+      <site>my.vatsim.net</site>
+      <link>https://my.vatsim.net/pilots/flightplan?raw=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</link>
+      <form>&lt;form method="GET" action="https://my.vatsim.net/pilots/flightplan" target="_blank"&gt; &lt;button type="submit"&gt;Pre-file on VATSIM&lt;/button&gt; &lt;input type="hidden" name="raw" value="(FPL-NOZ413-IS -B738/M-SDE2E3GHIJ1LRWXY/LB1 -ENAL1217 -N0429F350 GIGIR DCT KEMIV DCT BELGU -ENGM0058 ENTO -PBN/A1B1C1D1O1S2T1 NAV/RNP2 DAT/V SUR/A2 DOF/261126 REG/LNENP SEL/GKFL CODE/47A31A RVR/175 OPR/NOZ PER/C CS/NORDIC RMK/XN NORWEGIAN TOUR 2026 SIMBRIEF)"&gt; &lt;input type="hidden" name="fuel_time" value="0219"&gt; &lt;/form&gt;</form>
+    </vatsim>
+    <ivao>
+      <name>IVAO</name>
+      <site>fpl.ivao.aero</site>
+      <link>https://fpl.ivao.aero/flight-plans/create?flightPlan=eyJjYWxsc2lnbiI6Ik5PWjQxMyIsImZsaWdodFJ1bGVzIjoiSSIsImZsaWdodFR5cGUiOiJTIiwiYWlyY3JhZnROdW1iZXIiOjEsImFpcmNyYWZ0SWQiOiJCNzM4IiwiYWlyY3JhZnRXYWtlVHVyYnVsZW5jZSI6Ik0iLCJhaXJjcmFmdEVxdWlwbWVudHMiOlsiUyIsIkQiLCJFMiIsIkUzIiwiRyIsIkgiLCJJIiwiSjEiLCJMIiwiUiIsIlciLCJYIiwiWSJdLCJhaXJjcmFmdFRyYW5zcG9uZGVyVHlwZXMiOlsiTCIsIkIxIl0sImRlcGFydHVyZUlkIjoiRU5BTCIsImRlcGFydHVyZVRpbWUiOjQ0MjIwLCJjcnVpc2luZ1NwZWVkVHlwZSI6Ik4iLCJjcnVpc2luZ1NwZWVkIjo0MjksImFsdGl0dWRlVHlwZSI6IkYiLCJhbHRpdHVkZSI6MzUwLCJyb3V0ZSI6IkdJR0lSIERDVCBLRU1JViBEQ1QgQkVMR1UiLCJhcnJpdmFsSWQiOiJFTkdNIiwiZWV0IjozNDgwLCJhbHRlcm5hdGl2ZUlkIjoiRU5UTyIsImFsdGVybmF0aXZlMklkIjpudWxsLCJyZW1hcmtzIjoiUEJOL0ExQjFDMUQxTzFTMlQxIE5BVi9STlAyIERBVC9WIFNVUi9BMiBET0YvMjYxMTI2IFJFRy9MTkVOUCBTRUwvR0tGTCBDT0RFLzQ3QTMxQSBSVlIvMTc1IE9QUi9OT1ogUEVSL0MgQ1MvTk9SRElDIFJNSy9YTiBOT1JXRUdJQU4gVE9VUiAyMDI2IFNJTUJSSUVGIiwiZW5kdXJhbmNlIjo4MzQwLCJwb2IiOjE1NH0=</link>
+      <form>&lt;form action="https://fpl.ivao.aero/flight-plans/create" method="GET" target="_blank"&gt;
+&lt;button type="submit"&gt;Pre-file on IVAO&lt;/button&gt;
+&lt;input type="hidden" name="flightPlan" value="eyJjYWxsc2lnbiI6Ik5PWjQxMyIsImZsaWdodFJ1bGVzIjoiSSIsImZsaWdodFR5cGUiOiJTIiwiYWlyY3JhZnROdW1iZXIiOjEsImFpcmNyYWZ0SWQiOiJCNzM4IiwiYWlyY3JhZnRXYWtlVHVyYnVsZW5jZSI6Ik0iLCJhaXJjcmFmdEVxdWlwbWVudHMiOlsiUyIsIkQiLCJFMiIsIkUzIiwiRyIsIkgiLCJJIiwiSjEiLCJMIiwiUiIsIlciLCJYIiwiWSJdLCJhaXJjcmFmdFRyYW5zcG9uZGVyVHlwZXMiOlsiTCIsIkIxIl0sImRlcGFydHVyZUlkIjoiRU5BTCIsImRlcGFydHVyZVRpbWUiOjQ0MjIwLCJjcnVpc2luZ1NwZWVkVHlwZSI6Ik4iLCJjcnVpc2luZ1NwZWVkIjo0MjksImFsdGl0dWRlVHlwZSI6IkYiLCJhbHRpdHVkZSI6MzUwLCJyb3V0ZSI6IkdJR0lSIERDVCBLRU1JViBEQ1QgQkVMR1UiLCJhcnJpdmFsSWQiOiJFTkdNIiwiZWV0IjozNDgwLCJhbHRlcm5hdGl2ZUlkIjoiRU5UTyIsImFsdGVybmF0aXZlMklkIjpudWxsLCJyZW1hcmtzIjoiUEJOL0ExQjFDMUQxTzFTMlQxIE5BVi9STlAyIERBVC9WIFNVUi9BMiBET0YvMjYxMTI2IFJFRy9MTkVOUCBTRUwvR0tGTCBDT0RFLzQ3QTMxQSBSVlIvMTc1IE9QUi9OT1ogUEVSL0MgQ1MvTk9SRElDIFJNSy9YTiBOT1JXRUdJQU4gVE9VUiAyMDI2IFNJTUJSSUVGIiwiZW5kdXJhbmNlIjo4MzQwLCJwb2IiOjE1NH0="&gt;
+&lt;/form&gt;</form>
+    </ivao>
+    <pilotedge>
+      <name>PilotEdge</name>
+      <site>www.pilotedge.net</site>
+      <link>https://www.pilotedge.net/pilot_tools/file?flightplan[type]=IFR&amp;flightplan[aircraft_identification]=NOZ413&amp;flightplan[aircraft_type]=B738&amp;flightplan[aircraft_equipment]=L&amp;flightplan[heavy]=0&amp;flightplan[airspeed]=429&amp;flightplan[departing_airport]=ENAL&amp;flightplan[arriving_airport]=ENGM&amp;flightplan[altitude]=35000&amp;flightplan[alternate_airport]=ENTO&amp;flightplan[route]=GIGIR KEMIV BELGU&amp;flightplan[remarks]=RMK/SIMBRIEF</link>
+      <form/>
+    </pilotedge>
+    <poscon>
+      <name>POSCON</name>
+      <site>hq.poscon.net</site>
+      <link>https://hq.poscon.net/flightplan/create?flightRules=I&amp;callsign=NOZ413&amp;isRegistration=N&amp;flightType=S&amp;numOfAircraft=1&amp;aircraftType=B738&amp;wakeTurbulence=M&amp;equipmentCode=S%2CD%2CE2%2CE3%2CG%2CH%2CI%2CJ1%2CL%2CR%2CW%2CX%2CY&amp;ssr=L%2CB1&amp;departureApt=ENAL&amp;dateOfFlight=261126&amp;depTime=1217&amp;speed=N0429&amp;cruiseAlt=F350&amp;route=GIGIR+DCT+KEMIV+DCT+BELGU&amp;destinationApt=ENGM&amp;ete=0058&amp;firstAlt=ENTO&amp;secondAlt=&amp;status=&amp;pbn=A1%2CB1%2CC1%2CD1%2CO1%2CS2%2CT1&amp;performanceCat=C&amp;otherInformation=PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF&amp;endurance=0219&amp;numOnBoard=154&amp;emergencyRadio=&amp;waterEquipment=&amp;remarks=XN+NORWEGIAN+TOUR+2026+SIMBRIEF</link>
+      <form/>
+    </poscon>
+    <apoc>
+      <name>APOC</name>
+      <site>pilot.apocfly.com</site>
+      <link>https://pilot.apocfly.com/flight-plans?raw=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</link>
+      <form/>
+    </apoc>
+    <isfp>
+      <name>ISFP</name>
+      <site>www.flyisfp.com</site>
+      <link>https://www.flyisfp.com/flight-plan?raw=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</link>
+      <form/>
+    </isfp>
+    <skylite>
+      <name>Skylite</name>
+      <site>portal.skylitefly.com</site>
+      <link>https://portal.skylitefly.com/flight-plan?fpl=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</link>
+      <form/>
+    </skylite>
+  </prefile>
+  <vatsim_prefile>&lt;form method="GET" action="https://my.vatsim.net/pilots/flightplan" target="_blank"&gt; &lt;button type="submit"&gt;Pre-file on VATSIM&lt;/button&gt; &lt;input type="hidden" name="raw" value="(FPL-NOZ413-IS -B738/M-SDE2E3GHIJ1LRWXY/LB1 -ENAL1217 -N0429F350 GIGIR DCT KEMIV DCT BELGU -ENGM0058 ENTO -PBN/A1B1C1D1O1S2T1 NAV/RNP2 DAT/V SUR/A2 DOF/261126 REG/LNENP SEL/GKFL CODE/47A31A RVR/175 OPR/NOZ PER/C CS/NORDIC RMK/XN NORWEGIAN TOUR 2026 SIMBRIEF)"&gt; &lt;input type="hidden" name="fuel_time" value="0219"&gt; &lt;/form&gt;</vatsim_prefile>
+  <ivao_prefile>&lt;form action="https://fpl.ivao.aero/flight-plans/create" method="GET" target="_blank"&gt;
+&lt;button type="submit"&gt;Pre-file on IVAO&lt;/button&gt;
+&lt;input type="hidden" name="flightPlan" value="eyJjYWxsc2lnbiI6Ik5PWjQxMyIsImZsaWdodFJ1bGVzIjoiSSIsImZsaWdodFR5cGUiOiJTIiwiYWlyY3JhZnROdW1iZXIiOjEsImFpcmNyYWZ0SWQiOiJCNzM4IiwiYWlyY3JhZnRXYWtlVHVyYnVsZW5jZSI6Ik0iLCJhaXJjcmFmdEVxdWlwbWVudHMiOlsiUyIsIkQiLCJFMiIsIkUzIiwiRyIsIkgiLCJJIiwiSjEiLCJMIiwiUiIsIlciLCJYIiwiWSJdLCJhaXJjcmFmdFRyYW5zcG9uZGVyVHlwZXMiOlsiTCIsIkIxIl0sImRlcGFydHVyZUlkIjoiRU5BTCIsImRlcGFydHVyZVRpbWUiOjQ0MjIwLCJjcnVpc2luZ1NwZWVkVHlwZSI6Ik4iLCJjcnVpc2luZ1NwZWVkIjo0MjksImFsdGl0dWRlVHlwZSI6IkYiLCJhbHRpdHVkZSI6MzUwLCJyb3V0ZSI6IkdJR0lSIERDVCBLRU1JViBEQ1QgQkVMR1UiLCJhcnJpdmFsSWQiOiJFTkdNIiwiZWV0IjozNDgwLCJhbHRlcm5hdGl2ZUlkIjoiRU5UTyIsImFsdGVybmF0aXZlMklkIjpudWxsLCJyZW1hcmtzIjoiUEJOL0ExQjFDMUQxTzFTMlQxIE5BVi9STlAyIERBVC9WIFNVUi9BMiBET0YvMjYxMTI2IFJFRy9MTkVOUCBTRUwvR0tGTCBDT0RFLzQ3QTMxQSBSVlIvMTc1IE9QUi9OT1ogUEVSL0MgQ1MvTk9SRElDIFJNSy9YTiBOT1JXRUdJQU4gVE9VUiAyMDI2IFNJTUJSSUVGIiwiZW5kdXJhbmNlIjo4MzQwLCJwb2IiOjE1NH0="&gt;
+&lt;/form&gt;</ivao_prefile>
+  <pilotedge_prefile>https://www.pilotedge.net/pilot_tools/file?flightplan[type]=IFR&amp;flightplan[aircraft_identification]=NOZ413&amp;flightplan[aircraft_type]=B738&amp;flightplan[aircraft_equipment]=L&amp;flightplan[heavy]=0&amp;flightplan[airspeed]=429&amp;flightplan[departing_airport]=ENAL&amp;flightplan[arriving_airport]=ENGM&amp;flightplan[altitude]=35000&amp;flightplan[alternate_airport]=ENTO&amp;flightplan[route]=GIGIR KEMIV BELGU&amp;flightplan[remarks]=RMK/SIMBRIEF</pilotedge_prefile>
+  <poscon_prefile>https://hq.poscon.net/flightplan/create?flightRules=I&amp;callsign=NOZ413&amp;isRegistration=N&amp;flightType=S&amp;numOfAircraft=1&amp;aircraftType=B738&amp;wakeTurbulence=M&amp;equipmentCode=S%2CD%2CE2%2CE3%2CG%2CH%2CI%2CJ1%2CL%2CR%2CW%2CX%2CY&amp;ssr=L%2CB1&amp;departureApt=ENAL&amp;dateOfFlight=261126&amp;depTime=1217&amp;speed=N0429&amp;cruiseAlt=F350&amp;route=GIGIR+DCT+KEMIV+DCT+BELGU&amp;destinationApt=ENGM&amp;ete=0058&amp;firstAlt=ENTO&amp;secondAlt=&amp;status=&amp;pbn=A1%2CB1%2CC1%2CD1%2CO1%2CS2%2CT1&amp;performanceCat=C&amp;otherInformation=PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF&amp;endurance=0219&amp;numOnBoard=154&amp;emergencyRadio=&amp;waterEquipment=&amp;remarks=XN+NORWEGIAN+TOUR+2026+SIMBRIEF</poscon_prefile>
+  <apoc_prefile>https://pilot.apocfly.com/flight-plans?raw=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</apoc_prefile>
+  <isfp_prefile>https://www.flyisfp.com/flight-plan?raw=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</isfp_prefile>
+  <skylite_prefile>https://portal.skylitefly.com/flight-plan?fpl=%28FPL-NOZ413-IS+-B738%2FM-SDE2E3GHIJ1LRWXY%2FLB1+-ENAL1217+-N0429F350+GIGIR+DCT+KEMIV+DCT+BELGU+-ENGM0058+ENTO+-PBN%2FA1B1C1D1O1S2T1+NAV%2FRNP2+DAT%2FV+SUR%2FA2+DOF%2F261126+REG%2FLNENP+SEL%2FGKFL+CODE%2F47A31A+RVR%2F175+OPR%2FNOZ+PER%2FC+CS%2FNORDIC+RMK%2FXN+NORWEGIAN+TOUR+2026+SIMBRIEF%29&amp;fuel_time=0219</skylite_prefile>
+  <map_data>https://www.simbrief.com/ofp/flightplans/ENALENGM_MJS_1795685898.js</map_data>
+  <api_params>
+    <airline>NOZ</airline>
+    <fltnum>413</fltnum>
+    <type>462802_1770593497871</type>
+    <orig>ENAL</orig>
+    <dest>ENGM</dest>
+    <date>1795651200</date>
+    <dephour>43200</dephour>
+    <depmin>1020</depmin>
+    <route>GIGI1F GIGIR KEMIV BELGU BELG3L</route>
+    <stehour>3600</stehour>
+    <stemin>180</stemin>
+    <reg>LN-ENP</reg>
+    <fin>ENP</fin>
+    <selcal>GKFL</selcal>
+    <pax>auto</pax>
+    <altn>ENTO</altn>
+    <fl/>
+    <cpt>....... .......</cpt>
+    <pid>462802</pid>
+    <fuelfactor>1</fuelfactor>
+    <manualpayload>auto</manualpayload>
+    <manualzfw>auto</manualzfw>
+    <taxifuel>0</taxifuel>
+    <minfob>0</minfob>
+    <minfob_units>wgt</minfob_units>
+    <minfod>0</minfod>
+    <minfod_units>wgt</minfod_units>
+    <melfuel>0</melfuel>
+    <melfuel_units>wgt</melfuel_units>
+    <atcfuel>15</atcfuel>
+    <atcfuel_units>min</atcfuel_units>
+    <wxxfuel>0</wxxfuel>
+    <wxxfuel_units>wgt</wxxfuel_units>
+    <addedfuel>0.05</addedfuel>
+    <addedfuel_units>wgt</addedfuel_units>
+    <addedfuel_label>apu</addedfuel_label>
+    <tankering>0</tankering>
+    <tankering_units>wgt</tankering_units>
+    <flightrules>i</flightrules>
+    <flighttype>s</flighttype>
+    <contpct>easa</contpct>
+    <resvrule>auto</resvrule>
+    <taxiout>15</taxiout>
+    <taxiin>8</taxiin>
+    <cargo>0</cargo>
+    <origrwy>24</origrwy>
+    <destrwy>01L</destrwy>
+    <climb>250/280/78</climb>
+    <descent>78/280/250</descent>
+    <cruisemode>CI</cruisemode>
+    <cruisesub>9</cruisesub>
+    <planformat>lido</planformat>
+    <pounds>0</pounds>
+    <navlog>1</navlog>
+    <etops>1</etops>
+    <stepclimbs>1</stepclimbs>
+    <tlr>1</tlr>
+    <notams_opt>1</notams_opt>
+    <firnot>0</firnot>
+    <maps>1</maps>
+    <turntoflt/>
+    <turntoapt/>
+    <turntotime/>
+    <turnfrflt/>
+    <turnfrapt/>
+    <turnfrtime/>
+    <fuelstats/>
+    <contlabel/>
+    <static_id/>
+    <acdata/>
+    <acdata_parsed>{"basetype":"B738","icao":"B738","reg":"LN-ENP","fin":"ENP","selcal":"GKFL","hexcode":"47A31A","name":"B737-8JP","engines":"CFM56-7B26","comments":"NORWEGIAN AIR SHUTTLE","cat":"M","per":"C","equip":"SDE2E3GHIJ1LRWXY","transponder":"LB1","pbn":"PBN\/A1B1C1D1O1S2T1","extrarmk":"NAV\/RNP2 DAT\/V SUR\/A2 RVR\/175 OPR\/NOZ CS\/NORDIC RMK\/XN NORWEGIAN TOUR 2026","wgtunits":"KGS","maxpax":"189","paxwgt":175,"bagwgt":30.865,"oew":94.556152,"mzfw":138.295813,"mtow":174.198049,"mlw":146.298583,"maxfuel":46.06774,"maxcargo":18.53424,"defaultcruise":"CI","defaultci":"9","defaultclimb":"250\/280\/78","defaultdescent":"78\/280\/250","fuelfactor":"P00","ceiling":"41000","thrust":"26300","thrust_units":"lbf","flatrating":"","cruiseoffset":"P0000","etopsthreshold":"60","etopsrange":"","planunits":"0","cargomode":"","planformat":"lido","flightrules":"","flighttype":"","altnsadv_radius":"400","altnsadv_rwy":"1800","altnsadv_units_rwy":"m","manualrmk":"","contpct":"easa","resvrule":"auto","taxifuel":"","minfob":"","minfod":"","melfuel":"","atcfuel":"15","wxxfuel":"","addedfuel":"50","tankering":"","minfob_units":"wgt","minfod_units":"wgt","melfuel_units":"wgt","atcfuel_units":"min","wxxfuel_units":"wgt","addedfuel_units":"wgt","tankering_units":"wgt","addedfuel_label":"apu"}</acdata_parsed>
+  </api_params>
+  <offset_data>6qJB3L8+haxO08nbLVNtQvIlmJ4mVRI4A4JXWiqL2uONk+Ib4i+KdbuCj43L6HnBZrBbVvnfBVzuBE2voQGFSuQwjjDsbI5CnJt2ixRzEJhNGLveGD5UfVTMbiF92aPalxUW6jamKz1yLFcOtpVKy4liHvYyuOvrMwL75rZwhGW9BBbYV45ffunu9K5l2BA4F6cHeOIhdAgimsiUFwdX5E7Wu1d0dRsLXk000HeQVleWzE/ioKVXQl69w/5eB/PDNMyjzSqHG448vlyeqk+citm7nsGbVJbnCE3PYh0xhOKNQreJ+CWsh1wB6apjaETuITrLKP8BrO5Y+nUXob9kmYo1OTY85nsbBuyVE/S5Z2/K3X1OE2Y3mnVOE1NeAodPVNVFSJMP4fxGg3lRO/Ybyw==</offset_data>
+  <offset_length>408.462802.194816292</offset_length>
+</OFP>
